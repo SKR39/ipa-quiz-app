@@ -44,6 +44,13 @@ uv run pytest
 ### 3.3 音声再生
 * 答え合わせ画面（および任意で問題画面の補助ボタン）に「発音を聞く」ボタンを配置し、`speechSynthesis` で `text` および `example.sentence` を読み上げる。
 
+### 3.4 例文IPAボーナスステージ
+* **発動条件:** 問題に正解し、かつヒント3（穴埋め例文）を使用していない場合、答え合わせ画面の例文エリアを「ボーナスステージ」として表示する。
+  * 不正解・スキップ時、およびヒント3使用済みの正解時は、最初から例文IPA・英文・和訳をすべて表示する。
+* **表示と操作:**
+  * 最初は例文全体のIPA（`example.ipa`）のみを表示し、英文（`example.sentence`）と和訳（`example.translation`）は隠す。「🔊 例文を聞く」ボタンはリスニングヒントとして最初から利用可能とする。
+  * 「表示」ボタン（または `Space` キー）で英文・和訳を開示する。ボーナスステージは任意参加であり、開かずにそのまま `Enter` キー等で次の問題へ進むこともできる。
+
 ---
 
 ## 4. データスキーマ仕様 (`data/words.json`)
@@ -71,7 +78,8 @@ uv run pytest
       "hint": "前置詞 of が弱まり、高速会話では /v/ も抜け落ちます。",
       "example": {
         "sentence": "Jazz isn't really my cup of tea.",
-        "translation": "ジャズはあまり私の好みではありません。"
+        "translation": "ジャズはあまり私の好みではありません。",
+        "ipa": "/ˈdʒæz ˈɪzənt ˈrɪli maɪ ˈkʌp əv ˈtiː/"
       }
     }
   ]
@@ -94,7 +102,7 @@ uv run pytest
 | `homophones` | string[] | 任意 | 同音異義語のリスト（例: `["write", "rite"]`） |
 | `distractors` | string[] | 必須 | 4択用の誤答選択肢（必ず3つ指定し、正解 `text` を含めないこと） |
 | `hint` | string | 必須 | 発音のポイントや音声変化の解説 |
-| `example` | object | 必須 | `sentence`（英文）と `translation`（和訳）のペア |
+| `example` | object | 必須 | `sentence`（英文）、`translation`（和訳）、`ipa`（例文全体の標準会話IPA、`/` で囲む）のセット |
 
 ### `phonetic_changes` の許可タグ（固定語彙）
 * `linking`（連結：子音と母音の結合）

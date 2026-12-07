@@ -16,6 +16,7 @@ import pytest
 from validator import ALLOWED_LEVELS, ALLOWED_PHONETIC_CHANGES
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+JS_DIR = ROOT_DIR / "js"
 
 
 class _IndexHtmlInspector(HTMLParser):
@@ -70,12 +71,21 @@ def parsed_html() -> _IndexHtmlInspector:
     return inspector
 
 
+def _all_js_sources() -> dict[str, str]:
+    return {
+        path.name: path.read_text(encoding="utf-8")
+        for path in sorted(JS_DIR.glob("*.js"))
+    }
+
+
 def test_required_project_files_exist() -> None:
     expected = [
         "index.html",
         "css/style.css",
         "js/app.js",
+        "js/dom.js",
         "js/quiz.js",
+        "js/renderer.js",
         "js/speech.js",
         "data/words.json",
     ]
@@ -98,7 +108,7 @@ def test_html_uses_github_pages_compatible_relative_paths(
         )
         assert (ROOT_DIR / rel_ref[2:]).is_file()
 
-    app_js = (ROOT_DIR / "js" / "app.js").read_text(encoding="utf-8")
+    app_js = (JS_DIR / "app.js").read_text(encoding="utf-8")
     assert 'fetch("./data/words.json"' in app_js, (
         "js/app.js must fetch './data/words.json' using a relative path"
     )
@@ -111,13 +121,14 @@ def test_html_has_no_duplicate_ids_and_matches_all_js_dom_lookups(
     duplicates = [i for i in parsed_html.ids if i in seen or seen.add(i)]  # type: ignore[func-returns-value]
     assert not duplicates, f"Duplicate id attributes in index.html: {duplicates}"
 
-    app_js = (ROOT_DIR / "js" / "app.js").read_text(encoding="utf-8")
-    js_ids = set(re.findall(r'getElementById\("([^"]+)"\)', app_js))
-    assert len(js_ids) > 0, "Expected getElementById lookups in js/app.js"
+    js_ids: set[str] = set()
+    for src in _all_js_sources().values():
+        js_ids.update(re.findall(r'getElementById\("([^"]+)"\)', src))
+    assert len(js_ids) > 0, "Expected getElementById lookups in js/*.js"
 
     missing_in_html = js_ids - set(parsed_html.ids)
     assert not missing_in_html, (
-        f"IDs referenced in js/app.js but missing from index.html: {sorted(missing_in_html)}"
+        f"IDs referenced in JS but missing from index.html: {sorted(missing_in_html)}"
     )
 
 
@@ -146,29 +157,37 @@ def _extract_js_exports(js_source: str) -> set[str]:
 
 
 def test_es_module_imports_match_target_exports() -> None:
-    app_js = (ROOT_DIR / "js" / "app.js").read_text(encoding="utf-8")
-    import_blocks = re.findall(
-        r'import\s*\{([^}]+)\}\s*from\s*"\.\/([^"]+)";',
-        app_js,
-        flags=re.MULTILINE,
-    )
-    assert len(import_blocks) >= 2, "Expected named imports from quiz.js and speech.js"
+    js_sources = _all_js_sources()
+    total_import_blocks = 0
 
-    for raw_symbols, module_rel in import_blocks:
-        target_file = ROOT_DIR / "js" / module_rel
-        assert target_file.is_file(), f"Imported JS module does not exist: {module_rel}"
-        exported_symbols = _extract_js_exports(target_file.read_text(encoding="utf-8"))
-
-        imported_symbols = {
-            part.strip().split(" as ")[0].strip()
-            for part in raw_symbols.split(",")
-            if part.strip()
-        }
-        missing_exports = imported_symbols - exported_symbols
-        assert not missing_exports, (
-            f"js/app.js imports {sorted(missing_exports)} from {module_rel}, "
-            f"but {module_rel} only exports {sorted(exported_symbols)}"
+    for filename, source in js_sources.items():
+        import_blocks = re.findall(
+            r'import\s*\{([^}]+)\}\s*from\s*"\.\/([^"]+)";',
+            source,
+            flags=re.MULTILINE,
         )
+        total_import_blocks += len(import_blocks)
+
+        for raw_symbols, module_rel in import_blocks:
+            target_file = JS_DIR / module_rel
+            assert target_file.is_file(), (
+                f"js/{filename} imports missing JS module: {module_rel}"
+            )
+            exported_symbols = _extract_js_exports(
+                target_file.read_text(encoding="utf-8")
+            )
+            imported_symbols = {
+                part.strip().split(" as ")[0].strip()
+                for part in raw_symbols.split(",")
+                if part.strip()
+            }
+            missing_exports = imported_symbols - exported_symbols
+            assert not missing_exports, (
+                f"js/{filename} imports {sorted(missing_exports)} from {module_rel}, "
+                f"but {module_rel} only exports {sorted(exported_symbols)}"
+            )
+
+    assert total_import_blocks >= 2, "Expected ES module imports across js/*.js"
 
 
 def _extract_js_object_keys(js_source: str, const_name: str) -> set[str]:
@@ -191,7 +210,7 @@ def _extract_js_object_keys(js_source: str, const_name: str) -> set[str]:
 
 
 def test_quiz_js_labels_cover_schema_and_words_json_vocabulary() -> None:
-    quiz_js = (ROOT_DIR / "js" / "quiz.js").read_text(encoding="utf-8")
+    quiz_js = (JS_DIR / "quiz.js").read_text(encoding="utf-8")
     words_data = json.loads((ROOT_DIR / "data" / "words.json").read_text(encoding="utf-8"))
 
     phonetic_keys = _extract_js_object_keys(quiz_js, "PHONETIC_CHANGE_LABELS")
@@ -210,25 +229,26 @@ def test_quiz_js_labels_cover_schema_and_words_json_vocabulary() -> None:
 
 def test_css_defines_hidden_override_and_all_js_dynamic_classes() -> None:
     css_text = (ROOT_DIR / "css" / "style.css").read_text(encoding="utf-8")
-    app_js = (ROOT_DIR / "js" / "app.js").read_text(encoding="utf-8")
 
     # Ensure [hidden] rule exists so flex/grid containers respect the hidden attribute
     assert "[hidden]" in css_text
 
-    toggled_classes = set(
-        re.findall(r'classList\.(?:add|toggle|remove)\("([^"]+)"', app_js)
-    )
-    assigned_classes = set(
-        re.findall(r'className\s*=\s*"([^"]+)"', app_js)
-    )
-    all_dynamic_classes = toggled_classes | {
-        cls for group in assigned_classes for cls in group.split()
-    }
+    all_dynamic_classes: set[str] = set()
+    for src in _all_js_sources().values():
+        toggled_classes = set(
+            re.findall(r'classList\.(?:add|toggle|remove)\("([^"]+)"', src)
+        )
+        assigned_classes = set(re.findall(r'className\s*=\s*"([^"]+)"', src))
+        all_dynamic_classes.update(toggled_classes)
+        all_dynamic_classes.update(
+            cls for group in assigned_classes for cls in group.split()
+        )
+
     assert len(all_dynamic_classes) > 0
 
     for cls in all_dynamic_classes:
         assert f".{cls}" in css_text, (
-            f"Dynamic CSS class '.{cls}' used in js/app.js is not styled in css/style.css"
+            f"Dynamic CSS class '.{cls}' used in JS is not styled in css/style.css"
         )
 
 
@@ -254,7 +274,9 @@ def test_static_http_server_delivers_all_assets() -> None:
             ("/index.html", "text/html"),
             ("/css/style.css", "text/css"),
             ("/js/app.js", "javascript"),
+            ("/js/dom.js", "javascript"),
             ("/js/quiz.js", "javascript"),
+            ("/js/renderer.js", "javascript"),
             ("/js/speech.js", "javascript"),
             ("/data/words.json", "application/json"),
         ]

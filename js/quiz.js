@@ -165,6 +165,8 @@ export class QuizSession {
     this.currentHints = [];
     this.revealedHintCount = 0;
     this.answeredState = null; // null | { isCorrect, userAnswer, gaveUp }
+    this.isBonusStage = false;
+    this.exampleRevealed = true;
 
     this.resetDeck();
   }
@@ -193,6 +195,8 @@ export class QuizSession {
     const item = this.currentItem;
     this.revealedHintCount = 0;
     this.answeredState = null;
+    this.isBonusStage = false;
+    this.exampleRevealed = true;
     if (!item) {
       this.currentChoices = [];
       this.currentHints = [];
@@ -231,12 +235,26 @@ export class QuizSession {
       this.missedItems.push(this.currentItem);
     }
 
+    const eligibleForBonus = Boolean(
+      isCorrect && this.revealedHintCount < 3 && this.currentItem.example?.ipa
+    );
+    this.isBonusStage = eligibleForBonus;
+    this.exampleRevealed = !eligibleForBonus;
+
     this.answeredState = {
       isCorrect,
       userAnswer,
       gaveUp,
     };
     return this.answeredState;
+  }
+
+  revealExample() {
+    if (!this.answeredState || this.exampleRevealed) {
+      return false;
+    }
+    this.exampleRevealed = true;
+    return true;
   }
 
   nextQuestion() {

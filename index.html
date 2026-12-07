@@ -162,15 +162,28 @@
             <p id="explanation-hint" class="explanation-hint"></p>
           </div>
 
-          <div class="example-box">
+          <div id="example-box" class="example-box">
             <div class="example-header">
-              <span class="meta-label">例文</span>
+              <div class="example-title-group">
+                <span id="example-label" class="meta-label">例文</span>
+                <span id="example-bonus-badge" class="badge badge-bonus" hidden>
+                  ✨ BONUS STAGE — この例文、読める？
+                </span>
+              </div>
               <button type="button" id="play-example-btn" class="btn-audio btn-audio-sm">
                 🔊 例文を聞く
               </button>
             </div>
-            <p id="example-sentence" class="example-sentence" lang="en"></p>
-            <p id="example-translation" class="example-translation"></p>
+            <p id="example-ipa" class="example-ipa" lang="en"></p>
+            <div id="example-bonus-actions" class="example-bonus-actions" hidden>
+              <button type="button" id="reveal-example-btn" class="btn-bonus-reveal">
+                表示（英文・和訳を見る） <kbd>Space</kbd>
+              </button>
+            </div>
+            <div id="example-reveal-content" class="example-reveal-content">
+              <p id="example-sentence" class="example-sentence" lang="en"></p>
+              <p id="example-translation" class="example-translation"></p>
+            </div>
           </div>
 
           <div class="next-actions">
@@ -199,7 +212,7 @@
     <footer class="app-footer">
       <p>
         General American (<code lang="en">en-US</code>) IPA &bull;
-        ショートカット: 4択は <kbd>1</kbd>〜<kbd>4</kbd>、次の問題は <kbd>Enter</kbd>
+        ショートカット: 4択は <kbd>1</kbd>〜<kbd>4</kbd>、ボーナス表示は <kbd>Space</kbd>、次の問題は <kbd>Enter</kbd>
       </p>
     </footer>
   </div>

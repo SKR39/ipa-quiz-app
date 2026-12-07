@@ -22,7 +22,7 @@ ALLOWED_ITEM_KEYS = {
 }
 ALLOWED_IPA_KEYS_WORD = {"standard", "fast"}
 ALLOWED_IPA_KEYS_PHRASE = {"dictionary", "standard", "fast"}
-ALLOWED_EXAMPLE_KEYS = {"sentence", "translation"}
+ALLOWED_EXAMPLE_KEYS = {"sentence", "translation", "ipa"}
 
 ALLOWED_TYPES = {"word", "phrase"}
 ALLOWED_LEVELS = {1, 2, 3}
@@ -56,6 +56,13 @@ def normalize_answer_text(raw: str) -> str:
     cleaned = re.sub(r"[.?!]+$", "", cleaned).strip()
     cleaned = re.sub(r"\s+", " ", cleaned)
     return cleaned.lower()
+
+
+def _require_non_empty_str(val: Any, context: str, *, plural: bool = False) -> str:
+    if not isinstance(val, str) or not val.strip():
+        noun = "non-empty strings" if plural else "a non-empty string"
+        raise ValidationError(f"{context} must be {noun}")
+    return val
 
 
 def validate_top_level(payload: Any) -> None:
@@ -113,10 +120,7 @@ def validate_ipa_string(ipa_str: Any, field_name: str, item_id: str) -> None:
         )
 
 
-def validate_item(item: Any) -> None:
-    if not isinstance(item, dict):
-        raise ValidationError("Each item must be a JSON object")
-
+def _validate_item_identity(item: dict[str, Any]) -> tuple[str, str]:
     item_id = item.get("id")
     if not isinstance(item_id, str) or not item_id.strip():
         raise ValidationError("Item is missing a valid string 'id'")
@@ -129,32 +133,25 @@ def validate_item(item: Any) -> None:
     if item_type not in ALLOWED_TYPES:
         raise ValidationError(f"{item_id}: invalid type {item_type!r}")
 
-    if item_type == "word":
-        if not WORD_ID_RE.match(item_id):
-            raise ValidationError(
-                f"{item_id}: word item id must match 'w_XXX' (3+ digits)"
-            )
-    else:
-        if not PHRASE_ID_RE.match(item_id):
-            raise ValidationError(
-                f"{item_id}: phrase item id must match 'p_XXX' (3+ digits)"
-            )
+    if item_type == "word" and not WORD_ID_RE.match(item_id):
+        raise ValidationError(f"{item_id}: word item id must match 'w_XXX' (3+ digits)")
+    if item_type == "phrase" and not PHRASE_ID_RE.match(item_id):
+        raise ValidationError(f"{item_id}: phrase item id must match 'p_XXX' (3+ digits)")
 
     for str_field in ("text", "pos", "meaning", "hint"):
-        val = item.get(str_field)
-        if not isinstance(val, str) or not val.strip():
-            raise ValidationError(
-                f"{item_id}: '{str_field}' must be a non-empty string"
-            )
+        _require_non_empty_str(item.get(str_field), f"{item_id}: '{str_field}'")
 
     level = item.get("level")
-    # Note: in Python isinstance(True, int) is True, so explicitly reject bool!
+    # In Python isinstance(True, int) is True, so explicitly reject bool.
     if isinstance(level, bool) or level not in ALLOWED_LEVELS:
         raise ValidationError(
             f"{item_id}: level must be an integer in {sorted(ALLOWED_LEVELS)}, got {level!r}"
         )
 
-    # IPA block validation
+    return item_id, item_type
+
+
+def _validate_ipa_block(item: dict[str, Any], item_id: str, item_type: str) -> None:
     ipa = item.get("ipa")
     if not isinstance(ipa, dict):
         raise ValidationError(f"{item_id}: 'ipa' must be an object")
@@ -188,7 +185,8 @@ def validate_item(item: Any) -> None:
                 f"{item_id}: ipa.fast must differ from ipa.standard when specified"
             )
 
-    # phonetic_changes validation
+
+def _validate_phonetic_changes(item: dict[str, Any], item_id: str, item_type: str) -> None:
     if item_type == "word":
         if item.get("phonetic_changes"):
             raise ValidationError(
@@ -196,47 +194,38 @@ def validate_item(item: Any) -> None:
             )
         if "phonetic_changes" in item and not isinstance(item["phonetic_changes"], list):
             raise ValidationError(f"{item_id}: phonetic_changes must be a list")
-    else:
-        if "phonetic_changes" not in item or not isinstance(item["phonetic_changes"], list):
-            raise ValidationError(
-                f"{item_id}: phrase items must include a phonetic_changes list"
-            )
-        changes = item["phonetic_changes"]
-        if len(changes) == 0:
-            raise ValidationError(
-                f"{item_id}: phrase items must specify at least one phonetic_changes tag"
-            )
-        if not all(isinstance(tag, str) for tag in changes):
-            raise ValidationError(
-                f"{item_id}: phonetic_changes entries must be strings"
-            )
-        if len(changes) != len(set(changes)):
-            raise ValidationError(
-                f"{item_id}: duplicate tags in phonetic_changes: {changes}"
-            )
-        invalid_tags = set(changes) - ALLOWED_PHONETIC_CHANGES
-        if invalid_tags:
-            raise ValidationError(
-                f"{item_id}: invalid phonetic_changes tags: {sorted(invalid_tags)}"
-            )
+        return
 
-    # Answer normalization & homophones validation
-    normalized_text = normalize_answer_text(item["text"])
-    if not normalized_text:
+    if "phonetic_changes" not in item or not isinstance(item["phonetic_changes"], list):
         raise ValidationError(
-            f"{item_id}: 'text' cannot become empty after normalization"
+            f"{item_id}: phrase items must include a phonetic_changes list"
+        )
+    changes = item["phonetic_changes"]
+    if len(changes) == 0:
+        raise ValidationError(
+            f"{item_id}: phrase items must specify at least one phonetic_changes tag"
+        )
+    if not all(isinstance(tag, str) for tag in changes):
+        raise ValidationError(f"{item_id}: phonetic_changes entries must be strings")
+    if len(changes) != len(set(changes)):
+        raise ValidationError(f"{item_id}: duplicate tags in phonetic_changes: {changes}")
+    invalid_tags = set(changes) - ALLOWED_PHONETIC_CHANGES
+    if invalid_tags:
+        raise ValidationError(
+            f"{item_id}: invalid phonetic_changes tags: {sorted(invalid_tags)}"
         )
 
+
+def _validate_homophones(
+    item: dict[str, Any], item_id: str, normalized_text: str
+) -> set[str]:
     homophones = item.get("homophones", [])
     if not isinstance(homophones, list):
         raise ValidationError(f"{item_id}: 'homophones' must be a list")
 
     normalized_homophones: set[str] = set()
     for h in homophones:
-        if not isinstance(h, str) or not h.strip():
-            raise ValidationError(
-                f"{item_id}: homophones entries must be non-empty strings"
-            )
+        _require_non_empty_str(h, f"{item_id}: homophones entries", plural=True)
         nh = normalize_answer_text(h)
         if not nh:
             raise ValidationError(
@@ -247,12 +236,17 @@ def validate_item(item: Any) -> None:
                 f"{item_id}: homophones must not contain the answer text {item['text']!r}"
             )
         if nh in normalized_homophones:
-            raise ValidationError(
-                f"{item_id}: duplicate homophone entry {h!r}"
-            )
+            raise ValidationError(f"{item_id}: duplicate homophone entry {h!r}")
         normalized_homophones.add(nh)
+    return normalized_homophones
 
-    # distractors validation
+
+def _validate_distractors(
+    item: dict[str, Any],
+    item_id: str,
+    normalized_text: str,
+    normalized_homophones: set[str],
+) -> None:
     distractors = item.get("distractors")
     if not isinstance(distractors, list) or len(distractors) != 3:
         raise ValidationError(
@@ -261,10 +255,7 @@ def validate_item(item: Any) -> None:
 
     normalized_distractors: list[str] = []
     for d in distractors:
-        if not isinstance(d, str) or not d.strip():
-            raise ValidationError(
-                f"{item_id}: all 3 distractors must be non-empty strings"
-            )
+        _require_non_empty_str(d, f"{item_id}: distractor {d!r}")
         nd = normalize_answer_text(d)
         if not nd:
             raise ValidationError(
@@ -273,10 +264,7 @@ def validate_item(item: Any) -> None:
         normalized_distractors.append(nd)
 
     if len(set(normalized_distractors)) != 3:
-        raise ValidationError(
-            f"{item_id}: distractors must contain 3 distinct options"
-        )
-
+        raise ValidationError(f"{item_id}: distractors must contain 3 distinct options")
     if normalized_text in normalized_distractors:
         raise ValidationError(
             f"{item_id}: distractors must not contain the correct text {item['text']!r}"
@@ -288,7 +276,8 @@ def validate_item(item: Any) -> None:
             f"{item_id}: distractors must not include homophones {sorted(homophone_collision)}"
         )
 
-    # example validation
+
+def _validate_example(item: dict[str, Any], item_id: str) -> None:
     example = item.get("example")
     if not isinstance(example, dict):
         raise ValidationError(f"{item_id}: 'example' must be an object")
@@ -299,15 +288,13 @@ def validate_item(item: Any) -> None:
             f"{item_id}: unknown example keys: {sorted(unknown_example_keys)}"
         )
 
-    sentence = example.get("sentence")
-    translation = example.get("translation")
-    if not isinstance(sentence, str) or not sentence.strip():
+    sentence = _require_non_empty_str(example.get("sentence"), f"{item_id}: example.sentence")
+    _require_non_empty_str(example.get("translation"), f"{item_id}: example.translation")
+    validate_ipa_string(example.get("ipa"), "example.ipa", item_id)
+
+    if " " in sentence.strip() and " " not in example["ipa"][1:-1]:
         raise ValidationError(
-            f"{item_id}: example.sentence must be a non-empty string"
-        )
-    if not isinstance(translation, str) or not translation.strip():
-        raise ValidationError(
-            f"{item_id}: example.translation must be a non-empty string"
+            f"{item_id}: example.ipa must transcribe the full multi-word sentence, got {example['ipa']!r}"
         )
 
     cleaned_target = item["text"].strip().rstrip(".?!")
@@ -315,6 +302,25 @@ def validate_item(item: Any) -> None:
         raise ValidationError(
             f"{item_id}: example.sentence must contain target text {cleaned_target!r} for cloze hints"
         )
+
+
+def validate_item(item: Any) -> None:
+    if not isinstance(item, dict):
+        raise ValidationError("Each item must be a JSON object")
+
+    item_id, item_type = _validate_item_identity(item)
+    _validate_ipa_block(item, item_id, item_type)
+    _validate_phonetic_changes(item, item_id, item_type)
+
+    normalized_text = normalize_answer_text(item["text"])
+    if not normalized_text:
+        raise ValidationError(
+            f"{item_id}: 'text' cannot become empty after normalization"
+        )
+
+    normalized_homophones = _validate_homophones(item, item_id, normalized_text)
+    _validate_distractors(item, item_id, normalized_text, normalized_homophones)
+    _validate_example(item, item_id)
 
 
 def validate_dataset_consistency(payload: dict[str, Any]) -> None:
@@ -367,15 +373,16 @@ def validate_dataset_consistency(payload: dict[str, Any]) -> None:
         for h in item.get("homophones", []):
             nh = normalize_answer_text(h)
             peer = word_by_norm_text.get(nh)
-            if peer is not None:
-                peer_homophones = {
-                    normalize_answer_text(ph) for ph in peer.get("homophones", [])
-                }
-                if norm_text not in peer_homophones:
-                    raise ValidationError(
-                        f"{item['id']} lists {h!r} as homophone, but {peer['id']} does not list {item['text']!r}"
-                    )
-                if item["ipa"]["standard"] != peer["ipa"]["standard"]:
-                    raise ValidationError(
-                        f"Homophones {item['id']} and {peer['id']} have different ipa.standard"
-                    )
+            if peer is None:
+                continue
+            peer_homophones = {
+                normalize_answer_text(ph) for ph in peer.get("homophones", [])
+            }
+            if norm_text not in peer_homophones:
+                raise ValidationError(
+                    f"{item['id']} lists {h!r} as homophone, but {peer['id']} does not list {item['text']!r}"
+                )
+            if item["ipa"]["standard"] != peer["ipa"]["standard"]:
+                raise ValidationError(
+                    f"Homophones {item['id']} and {peer['id']} have different ipa.standard"
+                )

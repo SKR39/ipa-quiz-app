@@ -17,7 +17,8 @@
       "hint": "/ɜːr/ は口をあまり開けず舌を少し引いて「アー」と「ウー」の中間のように響かせます。walk (/wɔːk/) との混同に注意。",
       "example": {
         "sentence": "I usually work from home on Fridays.",
-        "translation": "私は普段、金曜日は在宅で働いています。"
+        "translation": "私は普段、金曜日は在宅で働いています。",
+        "ipa": "/aɪ ˈjuːʒuəli ˈwɜːrk frəm ˈhoʊm ɑːn ˈfraɪdeɪz/"
       }
     },
     {
@@ -35,7 +36,8 @@
       "hint": "スペルの l は発音しない黙字です。口を縦に広げて /ɔː/（または /ɑː/）と発音し、r の響きを入れないのが work との違いです。",
       "example": {
         "sentence": "Let's walk to the station together.",
-        "translation": "一緒に駅まで歩きましょう。"
+        "translation": "一緒に駅まで歩きましょう。",
+        "ipa": "/ˈlets ˈwɔːk tə ðə ˈsteɪʃən təˈɡeðər/"
       }
     },
     {
@@ -53,7 +55,8 @@
       "hint": "語頭の /r/ は舌先を口内のどこにも触れさせずに丸めるか引いて発音します。gh は黙字です。",
       "example": {
         "sentence": "You made the right decision.",
-        "translation": "あなたは正しい決断をしました。"
+        "translation": "あなたは正しい決断をしました。",
+        "ipa": "/ju ˈmeɪd ðə ˈraɪt dɪˈsɪʒən/"
       }
     },
     {
@@ -71,7 +74,8 @@
       "hint": "語頭の /l/ は舌先を上の前歯の裏の歯茎にしっかり当ててから離します。",
       "example": {
         "sentence": "Please turn off the light before leaving.",
-        "translation": "出かける前に明かりを消してください。"
+        "translation": "出かける前に明かりを消してください。",
+        "ipa": "/ˈpliːz ˈtɜːrn ɔːf ðə ˈlaɪt bɪˈfɔːr ˈliːvɪŋ/"
       }
     },
     {
@@ -89,7 +93,8 @@
       "hint": "スペルの s は完全に発音しない黙字で、第2音節の母音は曖昧母音 /ə/ になります。",
       "example": {
         "sentence": "They spent their vacation on a small island.",
-        "translation": "彼らは小さな島で休暇を過ごしました。"
+        "translation": "彼らは小さな島で休暇を過ごしました。",
+        "ipa": "/ðeɪ ˈspent ðer veɪˈkeɪʃən ɑːn ə ˈsmɔːl ˈaɪlənd/"
       }
     },
     {
@@ -107,7 +112,8 @@
       "hint": "語頭の k と途中の gh はどちらも黙字で、night とまったく同じ発音になります。",
       "example": {
         "sentence": "The brave knight protected the castle.",
-        "translation": "勇敢な騎士がその城を守りました。"
+        "translation": "勇敢な騎士がその城を守りました。",
+        "ipa": "/ðə ˈbreɪv ˈnaɪt prəˈtektɪd ðə ˈkæsəl/"
       }
     },
     {
@@ -125,7 +131,8 @@
       "hint": "二重母音 /aʊ/ の後に /ər/ が続き、flower（花）と同音異義語になります。floor (/flɔːr/) と混同しないよう注意。",
       "example": {
         "sentence": "Mix the flour and eggs in a large bowl.",
-        "translation": "大きなボウルで小麦粉と卵を混ぜてください。"
+        "translation": "大きなボウルで小麦粉と卵を混ぜてください。",
+        "ipa": "/ˈmɪks ðə ˈflaʊər ənd ˈeɡz ɪn ə ˈlɑːrdʒ ˈboʊl/"
       }
     },
     {
@@ -143,7 +150,8 @@
       "hint": "後半の第2音節にアクセントがあり、末尾の p は発音しない黙字です。",
       "example": {
         "sentence": "Could I get a receipt for this purchase?",
-        "translation": "この買い物の領収書をいただけますか？"
+        "translation": "この買い物の領収書をいただけますか？",
+        "ipa": "/kʊd aɪ ˈɡeɾ ə rɪˈsiːt fər ðɪs ˈpɜːrtʃəs/"
       }
     },
     {
@@ -161,7 +169,8 @@
       "hint": "b は発音しない黙字です。アメリカ英語では母音に挟まれた t が弾き音 /ɾ/ になり「サァラル」に近い響きになります。",
       "example": {
         "sentence": "There is a subtle difference between the two colors.",
-        "translation": "その2つの色の間には微妙な違いがあります。"
+        "translation": "その2つの色の間には微妙な違いがあります。",
+        "ipa": "/ðer ɪz ə ˈsʌɾəl ˈdɪfrəns bɪˈtwiːn ðə ˈtuː ˈkʌlərz/"
       }
     },
     {
@@ -179,7 +188,8 @@
       "hint": "スペルは u ですが発音は /e/ で、berry（ベリーの実）と同音異義語です。",
       "example": {
         "sentence": "Dogs often bury bones in the backyard.",
-        "translation": "犬はよく裏庭に骨を埋めます。"
+        "translation": "犬はよく裏庭に骨を埋めます。",
+        "ipa": "/ˈdɔːɡz ˈɔːfən ˈberi ˈboʊnz ɪn ðə ˌbækˈjɑːrd/"
       }
     },
     {
@@ -197,7 +207,8 @@
       "hint": "「コンフォータブル」ではなく、or の母音が脱落して /ˈkʌmf-tər-bəl/ の3音節でリズミカルに発音されます。",
       "example": {
         "sentence": "This chair is very comfortable to sit in.",
-        "translation": "この椅子はとても座り心地がよいです。"
+        "translation": "この椅子はとても座り心地がよいです。",
+        "ipa": "/ðɪs ˈtʃer ɪz ˈveri ˈkʌmftərbəl tə ˈsɪɾ ɪn/"
       }
     },
     {
@@ -215,7 +226,8 @@
       "hint": "5文字のスペルですが発音はアルファベットの Q（/kjuː/）と同じ1音節で、cue と同音異義語です。",
       "example": {
         "sentence": "There was a long queue outside the theater.",
-        "translation": "劇場の外には長い行列ができていました。"
+        "translation": "劇場の外には長い行列ができていました。",
+        "ipa": "/ðer wəz ə ˈlɔːŋ ˈkjuː ˌaʊtˈsaɪd ðə ˈθiːəɾər/"
       }
     },
     {
@@ -233,7 +245,8 @@
       "hint": "ch が /k/ の音になり、続く oi が /waɪər/ と響く英語屈指の難読スペル語です。",
       "example": {
         "sentence": "She sings in the local church choir.",
-        "translation": "彼女は地元の教会の聖歌隊で歌っています。"
+        "translation": "彼女は地元の教会の聖歌隊で歌っています。",
+        "ipa": "/ʃi ˈsɪŋz ɪn ðə ˈloʊkəl ˈtʃɜːrtʃ ˈkwaɪər/"
       }
     },
     {
@@ -251,7 +264,8 @@
       "hint": "スペルに r はありませんが /ˈkɜːrnəl/ と発音され、kernel（核・穀粒）と同音異義語になります。",
       "example": {
         "sentence": "The colonel gave orders to the soldiers.",
-        "translation": "大佐は兵士たちに命令を下しました。"
+        "translation": "大佐は兵士たちに命令を下しました。",
+        "ipa": "/ðə ˈkɜːrnəl ˈɡeɪv ˈɔːrdərz tə ðə ˈsoʊldʒərz/"
       }
     },
     {
@@ -269,7 +283,8 @@
       "hint": "無声音の /θ/ で始まり末尾は /oʊ/ で終わります。through (/θruː/) や though (/ðoʊ/) との見分け・聞き分けが重要です。",
       "example": {
         "sentence": "The team did a thorough check of the system.",
-        "translation": "チームはシステムの徹底的な点検を行いました。"
+        "translation": "チームはシステムの徹底的な点検を行いました。",
+        "ipa": "/ðə ˈtiːm ˈdɪɾ ə ˈθɜːroʊ ˈtʃek əv ðə ˈsɪstəm/"
       }
     },
     {
@@ -290,7 +305,8 @@
       "hint": "前置詞 of が弱形 /əv/ になり、高速会話では子音 /t/ の前で /v/ も脱落して /ə/ になります。",
       "example": {
         "sentence": "Jazz isn't really my cup of tea.",
-        "translation": "ジャズはあまり私の好みではありません。"
+        "translation": "ジャズはあまり私の好みではありません。",
+        "ipa": "/ˈdʒæz ˈɪzənt ˈrɪli maɪ ˈkʌp əv ˈtiː/"
       }
     },
     {
@@ -311,7 +327,8 @@
       "hint": "check の /k/ と it が連結し、さらに it の /t/ が母音に挟まれて弾き音 /ɾ/ に変化して1語のように繋がります。",
       "example": {
         "sentence": "You should check it out when you have time.",
-        "translation": "時間があるときにぜひチェックしてみて。"
+        "translation": "時間があるときにぜひチェックしてみて。",
+        "ipa": "/ju ʃəd ˈtʃek ɪɾ ˈaʊt wen jə ˈhæv ˈtaɪm/"
       }
     },
     {
@@ -332,7 +349,8 @@
       "hint": "did の語末 /d/ と you の語頭 /j/ が同化して /dʒ/（「ヂュ」）になり、高速会話では母音も /ə/ に弱まります。",
       "example": {
         "sentence": "Did you finish the report yesterday?",
-        "translation": "昨日レポートは終わりましたか？"
+        "translation": "昨日レポートは終わりましたか？",
+        "ipa": "/ˈdɪdʒu ˈfɪnɪʃ ðə rɪˈpɔːrt ˈjestərdeɪ/"
       }
     },
     {
@@ -353,7 +371,8 @@
       "hint": "to が弱形 /tə/ になり、さらに高速会話（wanna）では /n/ の後ろの /t/ が完全に脱落して /ˈwɑːnə/ になります。",
       "example": {
         "sentence": "Do you want to grab some coffee?",
-        "translation": "コーヒーでも買いに行きませんか？"
+        "translation": "コーヒーでも買いに行きませんか？",
+        "ipa": "/də jə ˈwɑːntə ˈɡræb səm ˈkɔːfi/"
       }
     },
     {
@@ -374,7 +393,8 @@
       "hint": "助動詞的な going to は標準会話で to が /tə/ に弱まり、高速会話（gonna）では /ˈɡənə/ まで大きく縮約されます。",
       "example": {
         "sentence": "I'm going to call her back later.",
-        "translation": "あとで彼女に折り返し電話するつもりです。"
+        "translation": "あとで彼女に折り返し電話するつもりです。",
+        "ipa": "/aɪm ˈɡoʊɪŋ tə ˈkɔːl ər ˈbæk ˈleɪɾər/"
       }
     },
     {
@@ -395,7 +415,8 @@
       "hint": "kind の /d/ と弱化した of (/əv/) が連結し、高速会話（kinda）では語末の /v/ が脱落して /ˈkaɪndə/ になります。",
       "example": {
         "sentence": "It's kind of chilly outside tonight.",
-        "translation": "今夜は外がちょっと肌寒いですね。"
+        "translation": "今夜は外がちょっと肌寒いですね。",
+        "ipa": "/ɪts ˈkaɪnd əv ˈtʃɪli ˌaʊtˈsaɪd təˈnaɪt/"
       }
     },
     {
@@ -416,7 +437,8 @@
       "hint": "out の /t/ が of の母音と連結して弾き音 /ɾ/ に変化し、高速会話（outta）では /v/ も落ちて /ˈaʊɾə/ と聞こえます。",
       "example": {
         "sentence": "We ran out of milk this morning.",
-        "translation": "今朝牛乳を切らしてしまいました。"
+        "translation": "今朝牛乳を切らしてしまいました。",
+        "ipa": "/wi ˈræn ˈaʊɾ əv ˈmɪlk ðɪs ˈmɔːrnɪŋ/"
       }
     },
     {
@@ -437,7 +459,8 @@
       "hint": "not と at の2つの /t/ がどちらも前後の母音と連結して弾き音 /ɾ/ に変わり、「ナーラロー」のように滑らかに繋がります。",
       "example": {
         "sentence": "I wasn't tired, not at all.",
-        "translation": "私は少しも疲れていませんでした。"
+        "translation": "私は少しも疲れていませんでした。",
+        "ipa": "/aɪ ˈwʌzənt ˈtaɪərd nɑːɾ əɾ ˈɔːl/"
       }
     },
     {
@@ -458,7 +481,8 @@
       "hint": "後続する無声音 /t/ の影響（逆行同化）を受けて have の有声音 /v/ が無声音 /f/ に変わり、to も /tə/ に弱化します。",
       "example": {
         "sentence": "I have to catch the early train tomorrow.",
-        "translation": "明日は早い電車に乗らなければなりません。"
+        "translation": "明日は早い電車に乗らなければなりません。",
+        "ipa": "/aɪ ˈhæf tə ˈkætʃ ði ˈɜːrli ˈtreɪn təˈmɑːroʊ/"
       }
     },
     {
@@ -479,7 +503,8 @@
       "hint": "got の /t/ と you の /j/ が同化して /tʃ/（「チュ」）になり、カジュアルな高速会話（gotcha）では /ˈɡɑːtʃə/ になります。",
       "example": {
         "sentence": "Don't worry, I got you covered.",
-        "translation": "心配しないで、私がフォローするから。"
+        "translation": "心配しないで、私がフォローするから。",
+        "ipa": "/ˈdoʊnt ˈwɜːri aɪ ˈɡɑːtʃu ˈkʌvərd/"
       }
     },
     {
@@ -500,7 +525,8 @@
       "hint": "let の語末 /t/ が両唇鼻音 /m/ の前で脱落して /ˈlemi/（lemme）になり、高速会話ではさらに /ˈlemə/ まで弱化します。",
       "example": {
         "sentence": "Please let me know if your schedule changes.",
-        "translation": "予定が変わったら知らせてください。"
+        "translation": "予定が変わったら知らせてください。",
+        "ipa": "/ˈpliːz ˈlemi ˈnoʊ ɪf jər ˈskedʒuːl ˈtʃeɪndʒɪz/"
       }
     },
     {
@@ -521,7 +547,8 @@
       "hint": "of が /əv/ に弱化して前後の語と連結し、高速会話では first の /t/ が脱落しつつ of の /v/ が all の頭に繋がります。",
       "example": {
         "sentence": "First of all, thank you all for coming today.",
-        "translation": "まず初めに、本日はお集まりいただきありがとうございます。"
+        "translation": "まず初めに、本日はお集まりいただきありがとうございます。",
+        "ipa": "/ˈfɜːrst əv ˈɔːl ˈθæŋk ju ˈɔːl fər ˈkʌmɪŋ təˈdeɪ/"
       }
     },
     {
@@ -542,7 +569,8 @@
       "hint": "助動詞の後ろの have は /h/ が脱落して /əv/（could've）になり、高速会話（coulda）では /d/ の弾き音化と /v/ 脱落で /ˈkʊɾə/ になります。",
       "example": {
         "sentence": "We could have taken a taxi instead.",
-        "translation": "代わりにタクシーに乗ることもできたのに。"
+        "translation": "代わりにタクシーに乗ることもできたのに。",
+        "ipa": "/wi ˈkʊd əv ˈteɪkən ə ˈtæksi ɪnˈsted/"
       }
     },
     {
@@ -563,7 +591,8 @@
       "hint": "冠詞 a は弱形 /ə/ になり、高速会話では give の /v/ が /m/ の前で脱落して gimme (/ˈɡɪmi/) と発音されます。",
       "example": {
         "sentence": "Oh, give me a break, that can't be true!",
-        "translation": "おいおい勘弁してよ、そんなの本当のはずがない！"
+        "translation": "おいおい勘弁してよ、そんなの本当のはずがない！",
+        "ipa": "/ˈoʊ ˈɡɪv mi ə ˈbreɪk ˈðæt ˈkænt bi ˈtruː/"
       }
     },
     {
@@ -584,7 +613,8 @@
       "hint": "標準会話では what の /t/ が弾き音 /ɾ/ になり are・you が弱化します。高速会話では are が脱落して /t/+/j/ が /tʃ/ に同化し「ワチャ・ドゥーイン」と響きます。",
       "example": {
         "sentence": "Hey, what are you doing this weekend?",
-        "translation": "ねえ、今週末は何をしているの？"
+        "translation": "ねえ、今週末は何をしているの？",
+        "ipa": "/ˈheɪ ˈwʌɾ ər jə ˈduːɪŋ ðɪs ˈwiːkend/"
       }
     }
   ]

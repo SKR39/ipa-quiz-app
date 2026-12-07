@@ -1,3 +1,6 @@
+/* ==========================================================================
+   1. Design Tokens & Base Reset
+   ========================================================================== */
 :root {
   --bg: #f4f6fb;
   --surface: #ffffff;
@@ -7,18 +10,32 @@
   --border-strong: #c5cee2;
   --text: #182132;
   --text-muted: #5b677d;
+
   --primary: #3b5bdb;
   --primary-hover: #2f4ac0;
   --primary-soft: #edf2ff;
+  --primary-border-soft: #b8c7fa;
+  --primary-chip-bg: #e3eaff;
+  --primary-chip-text: #2742a8;
+  --focus-ring: rgba(59, 91, 219, 0.16);
+
+  --ipa-stage-bg-end: #f7f9ff;
+  --ipa-stage-border: #dbe2fb;
+  --ipa-stage-text: #162247;
+
   --success: #1b8a5a;
   --success-bg: #eafaf1;
   --success-border: #9be0be;
+  --success-text: #0f5738;
+
   --danger: #c92a2a;
   --danger-bg: #fff3f3;
   --danger-border: #f5b4b4;
+
   --warning-bg: #fff9db;
   --warning-border: #f3d97c;
   --warning-text: #7c5800;
+
   --radius-lg: 16px;
   --radius-md: 11px;
   --radius-sm: 8px;
@@ -49,13 +66,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* ==========================================================================
+   2. Layout & Header
+   ========================================================================== */
 .app-shell {
   max-width: 780px;
   margin: 0 auto;
   padding: 24px 16px 48px;
 }
 
-/* Header */
 .app-header {
   margin-bottom: 18px;
 }
@@ -95,7 +114,9 @@ body {
   color: var(--text-muted);
 }
 
-/* Controls Panel */
+/* ==========================================================================
+   3. Controls Panel & Notices
+   ========================================================================== */
 .controls-panel {
   display: flex;
   flex-wrap: wrap;
@@ -166,7 +187,6 @@ body {
   cursor: pointer;
 }
 
-/* Notices */
 .notice-card {
   padding: 24px;
   text-align: center;
@@ -182,7 +202,9 @@ body {
   color: var(--danger);
 }
 
-/* Status Bar */
+/* ==========================================================================
+   4. Status Bar & Badges
+   ========================================================================== */
 .status-bar {
   display: flex;
   justify-content: space-between;
@@ -228,7 +250,9 @@ body {
   font-weight: 600;
 }
 
-/* Main Card */
+/* ==========================================================================
+   5. Quiz Card & IPA Stage
+   ========================================================================== */
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -255,8 +279,8 @@ body {
 .ipa-stage {
   margin: 16px 0 20px;
   padding: 28px 20px;
-  background: linear-gradient(180deg, var(--surface-accent) 0%, #f7f9ff 100%);
-  border: 1px solid #dbe2fb;
+  background: linear-gradient(180deg, var(--surface-accent) 0%, var(--ipa-stage-bg-end) 100%);
+  border: 1px solid var(--ipa-stage-border);
   border-radius: var(--radius-md);
   text-align: center;
 }
@@ -267,11 +291,13 @@ body {
   font-size: clamp(1.9rem, 5vw, 2.75rem);
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: #162247;
+  color: var(--ipa-stage-text);
   word-break: break-word;
 }
 
-/* Hints */
+/* ==========================================================================
+   6. Progressive Hints
+   ========================================================================== */
 .hint-section {
   margin-bottom: 20px;
 }
@@ -301,11 +327,6 @@ body {
   background: var(--primary-soft);
   border-color: var(--primary);
   color: var(--primary);
-}
-
-.btn-hint:disabled {
-  opacity: 0.55;
-  cursor: default;
 }
 
 .hint-caption {
@@ -349,7 +370,9 @@ body {
   color: var(--text);
 }
 
-/* 4-Choice Grid */
+/* ==========================================================================
+   7. Answer Inputs (4-Choice & Text)
+   ========================================================================== */
 .choices-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -405,7 +428,7 @@ body {
 .choice-btn.is-correct {
   background: var(--success-bg);
   border-color: var(--success);
-  color: #0f5738;
+  color: var(--success-text);
 }
 
 .choice-btn.is-correct .choice-key {
@@ -430,7 +453,6 @@ body {
   opacity: 0.55;
 }
 
-/* Text Input Mode */
 .text-answer-form {
   display: flex;
   flex-wrap: wrap;
@@ -452,7 +474,7 @@ body {
 .text-answer-input:focus {
   outline: none;
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(59, 91, 219, 0.16);
+  box-shadow: 0 0 0 3px var(--focus-ring);
 }
 
 .text-answer-input:disabled {
@@ -476,7 +498,9 @@ body {
   font-weight: 600;
 }
 
-/* Buttons */
+/* ==========================================================================
+   8. Buttons
+   ========================================================================== */
 .btn-primary,
 .btn-secondary,
 .btn-audio,
@@ -488,8 +512,19 @@ body {
   transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
-.btn-primary {
+.btn-primary,
+.btn-secondary {
   height: 46px;
+}
+
+.btn-primary:disabled,
+.btn-secondary:disabled,
+.btn-hint:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.btn-primary {
   padding: 0 20px;
   border: none;
   background: var(--primary);
@@ -501,13 +536,7 @@ body {
   background: var(--primary-hover);
 }
 
-.btn-primary:disabled {
-  opacity: 0.55;
-  cursor: default;
-}
-
 .btn-secondary {
-  height: 46px;
   padding: 0 16px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
@@ -517,11 +546,6 @@ body {
 
 .btn-secondary:hover:not(:disabled) {
   background: var(--surface-muted);
-}
-
-.btn-secondary:disabled {
-  opacity: 0.55;
-  cursor: default;
 }
 
 .btn-audio {
@@ -569,7 +593,9 @@ body {
   color: var(--text);
 }
 
-/* Result Panel */
+/* ==========================================================================
+   9. Result & Explanation Panel
+   ========================================================================== */
 .result-panel {
   margin-top: 22px;
   padding-top: 22px;
@@ -602,7 +628,7 @@ body {
 .result-banner.is-correct {
   background: var(--success-bg);
   border: 1px solid var(--success-border);
-  color: #0f5738;
+  color: var(--success-text);
 }
 
 .result-banner.is-wrong {
@@ -653,7 +679,6 @@ body {
   letter-spacing: 0.03em;
 }
 
-/* 3-Stage IPA Comparison */
 .ipa-comparison {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
@@ -670,7 +695,7 @@ body {
 
 .ipa-stage-card.is-prompted {
   background: var(--primary-soft);
-  border-color: #b8c7fa;
+  border-color: var(--primary-border-soft);
 }
 
 .ipa-stage-label {
@@ -700,7 +725,6 @@ body {
   word-break: break-word;
 }
 
-/* Explanation & Phonetic Tags */
 .explanation-box {
   padding: 14px 16px;
   background: var(--surface-muted);
@@ -721,8 +745,8 @@ body {
   align-items: center;
   padding: 2px 9px;
   border-radius: 999px;
-  background: #e3eaff;
-  color: #2742a8;
+  background: var(--primary-chip-bg);
+  color: var(--primary-chip-text);
   font-size: 0.77rem;
   font-weight: 700;
 }
@@ -732,19 +756,94 @@ body {
   font-size: 0.93rem;
 }
 
-/* Example Box */
 .example-box {
   padding: 14px 16px;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background: var(--surface);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.example-box.is-bonus {
+  border-color: var(--warning-border);
+  background: linear-gradient(180deg, #fffdf4 0%, var(--surface) 100%);
 }
 
 .example-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 6px;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.example-title-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge-bonus {
+  background: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+  color: var(--warning-text);
+  font-size: 0.77rem;
+  padding: 2px 10px;
+}
+
+.example-ipa {
+  margin: 0 0 10px;
+  padding: 10px 13px;
+  background: var(--surface-accent);
+  border: 1px solid var(--ipa-stage-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ipa);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--ipa-stage-text);
+  word-break: break-word;
+}
+
+.example-box.is-bonus .example-ipa {
+  font-size: 1.2rem;
+}
+
+.example-bonus-actions {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.btn-bonus-reveal {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background: var(--primary-soft);
+  border: 1.5px solid var(--primary-border-soft);
+  border-radius: var(--radius-sm);
+  color: var(--primary);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.08s ease;
+}
+
+.btn-bonus-reveal:hover {
+  background: var(--primary-chip-bg);
+  border-color: var(--primary);
+}
+
+.btn-bonus-reveal:active {
+  transform: translateY(1px);
+}
+
+.example-reveal-content {
+  animation: fadeIn 0.16s ease-out;
 }
 
 .example-sentence {
@@ -769,7 +868,9 @@ body {
   min-width: 170px;
 }
 
-/* Complete Card */
+/* ==========================================================================
+   10. Complete Card & Footer
+   ========================================================================== */
 .complete-card {
   text-align: center;
   padding: 40px 24px;
@@ -801,7 +902,6 @@ body {
   gap: 12px;
 }
 
-/* Footer */
 .app-footer {
   margin-top: 22px;
   text-align: center;
@@ -820,6 +920,9 @@ kbd {
   border-radius: 4px;
 }
 
+/* ==========================================================================
+   11. Responsive
+   ========================================================================== */
 @media (max-width: 600px) {
   .card {
     padding: 18px 15px;

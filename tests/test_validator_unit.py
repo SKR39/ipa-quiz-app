@@ -32,6 +32,7 @@ def make_valid_word(item_id: str = "w_001", text: str = "knight", level: int = 1
         "example": {
             "sentence": f"The brave {text} protected the castle.",
             "translation": "勇敢な騎士がその城を守りました。",
+            "ipa": "/ðə ˈbreɪv ˈnaɪt prəˈtektɪd ðə ˈkæsəl/",
         },
     }
 
@@ -56,6 +57,7 @@ def make_valid_phrase(item_id: str = "p_001", text: str = "cup of tea", level: i
         "example": {
             "sentence": f"Jazz isn't really my {text}.",
             "translation": "ジャズはあまり私の好みではありません。",
+            "ipa": "/ˈdʒæz ˈɪzənt ˈrɪli maɪ ˈkʌp əv ˈtiː/",
         },
     }
 
@@ -302,6 +304,24 @@ def test_item_rejects_unknown_example_key() -> None:
     item = make_valid_word()
     item["example"]["audio"] = "knight.mp3"
     with pytest.raises(ValidationError, match="unknown example keys"):
+        validate_item(item)
+
+
+@pytest.mark.parametrize(
+    ("bad_example_ipa", "error_pattern"),
+    [
+        (None, "example.ipa must be a string"),
+        ("ðə ˈbreɪv ˈnaɪt", "wrapped in slashes"),
+        ("/ðə ˈbreɪv, ˈnaɪt!/", "invalid IPA characters"),
+        ("/ˈnaɪt/", "full multi-word sentence"),
+    ],
+)
+def test_item_rejects_invalid_example_ipa(
+    bad_example_ipa: Any, error_pattern: str
+) -> None:
+    item = make_valid_word()
+    item["example"]["ipa"] = bad_example_ipa
+    with pytest.raises(ValidationError, match=error_pattern):
         validate_item(item)
 
 
