@@ -1,0 +1,14 @@
+# Python / pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / WSL2
+*:Zone.Identifier
+.DS_Store
+Thumbs.db
