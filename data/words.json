@@ -13,7 +13,11 @@
         "standard": "/wɜːrk/"
       },
       "homophones": [],
-      "distractors": ["walk", "woke", "weak"],
+      "distractors": [
+        "walk",
+        "woke",
+        "weak"
+      ],
       "hint": "/ɜːr/ は口をあまり開けず舌を少し引いて「アー」と「ウー」の中間のように響かせます。walk (/wɔːk/) との混同に注意。",
       "example": {
         "sentence": "I usually work from home on Fridays.",
@@ -32,7 +36,11 @@
         "standard": "/wɔːk/"
       },
       "homophones": [],
-      "distractors": ["work", "wake", "woke"],
+      "distractors": [
+        "work",
+        "wake",
+        "woke"
+      ],
       "hint": "スペルの l は発音しない黙字です。口を縦に広げて /ɔː/（または /ɑː/）と発音し、r の響きを入れないのが work との違いです。",
       "example": {
         "sentence": "Let's walk to the station together.",
@@ -50,8 +58,15 @@
       "ipa": {
         "standard": "/raɪt/"
       },
-      "homophones": ["write", "rite"],
-      "distractors": ["light", "rate", "late"],
+      "homophones": [
+        "write",
+        "rite"
+      ],
+      "distractors": [
+        "light",
+        "rate",
+        "late"
+      ],
       "hint": "語頭の /r/ は舌先を口内のどこにも触れさせずに丸めるか引いて発音します。gh は黙字です。",
       "example": {
         "sentence": "You made the right decision.",
@@ -70,7 +85,11 @@
         "standard": "/laɪt/"
       },
       "homophones": [],
-      "distractors": ["right", "late", "let"],
+      "distractors": [
+        "right",
+        "late",
+        "let"
+      ],
       "hint": "語頭の /l/ は舌先を上の前歯の裏の歯茎にしっかり当ててから離します。",
       "example": {
         "sentence": "Please turn off the light before leaving.",
@@ -89,7 +108,11 @@
         "standard": "/ˈaɪlənd/"
       },
       "homophones": [],
-      "distractors": ["iceland", "inland", "ireland"],
+      "distractors": [
+        "iceland",
+        "inland",
+        "ireland"
+      ],
       "hint": "スペルの s は完全に発音しない黙字で、第2音節の母音は曖昧母音 /ə/ になります。",
       "example": {
         "sentence": "They spent their vacation on a small island.",
@@ -107,8 +130,14 @@
       "ipa": {
         "standard": "/naɪt/"
       },
-      "homophones": ["night"],
-      "distractors": ["knit", "neat", "kite"],
+      "homophones": [
+        "night"
+      ],
+      "distractors": [
+        "knit",
+        "neat",
+        "kite"
+      ],
       "hint": "語頭の k と途中の gh はどちらも黙字で、night とまったく同じ発音になります。",
       "example": {
         "sentence": "The brave knight protected the castle.",
@@ -126,8 +155,14 @@
       "ipa": {
         "standard": "/ˈflaʊər/"
       },
-      "homophones": ["flower"],
-      "distractors": ["floor", "flow", "flair"],
+      "homophones": [
+        "flower"
+      ],
+      "distractors": [
+        "floor",
+        "flow",
+        "flair"
+      ],
       "hint": "二重母音 /aʊ/ の後に /ər/ が続き、flower（花）と同音異義語になります。floor (/flɔːr/) と混同しないよう注意。",
       "example": {
         "sentence": "Mix the flour and eggs in a large bowl.",
@@ -146,7 +181,11 @@
         "standard": "/rɪˈsiːt/"
       },
       "homophones": [],
-      "distractors": ["recipe", "repeat", "respect"],
+      "distractors": [
+        "recipe",
+        "repeat",
+        "respect"
+      ],
       "hint": "後半の第2音節にアクセントがあり、末尾の p は発音しない黙字です。",
       "example": {
         "sentence": "Could I get a receipt for this purchase?",
@@ -165,7 +204,11 @@
         "standard": "/ˈsʌɾəl/"
       },
       "homophones": [],
-      "distractors": ["settle", "shuttle", "saddle"],
+      "distractors": [
+        "settle",
+        "shuttle",
+        "saddle"
+      ],
       "hint": "b は発音しない黙字です。アメリカ英語では母音に挟まれた t が弾き音 /ɾ/ になり「サァラル」に近い響きになります。",
       "example": {
         "sentence": "There is a subtle difference between the two colors.",
@@ -183,8 +226,14 @@
       "ipa": {
         "standard": "/ˈberi/"
       },
-      "homophones": ["berry"],
-      "distractors": ["blurry", "hurry", "marry"],
+      "homophones": [
+        "berry"
+      ],
+      "distractors": [
+        "blurry",
+        "hurry",
+        "marry"
+      ],
       "hint": "スペルは u ですが発音は /e/ で、berry（ベリーの実）と同音異義語です。",
       "example": {
         "sentence": "Dogs often bury bones in the backyard.",
@@ -203,7 +252,11 @@
         "standard": "/ˈkʌmftərbəl/"
       },
       "homophones": [],
-      "distractors": ["confirmable", "comparable", "convertible"],
+      "distractors": [
+        "confirmable",
+        "comparable",
+        "convertible"
+      ],
       "hint": "「コンフォータブル」ではなく、or の母音が脱落して /ˈkʌmf-tər-bəl/ の3音節でリズミカルに発音されます。",
       "example": {
         "sentence": "This chair is very comfortable to sit in.",
@@ -221,8 +274,14 @@
       "ipa": {
         "standard": "/kjuː/"
       },
-      "homophones": ["cue"],
-      "distractors": ["queen", "quiz", "quote"],
+      "homophones": [
+        "cue"
+      ],
+      "distractors": [
+        "queen",
+        "quiz",
+        "quote"
+      ],
       "hint": "5文字のスペルですが発音はアルファベットの Q（/kjuː/）と同じ1音節で、cue と同音異義語です。",
       "example": {
         "sentence": "There was a long queue outside the theater.",
@@ -240,8 +299,14 @@
       "ipa": {
         "standard": "/ˈkwaɪər/"
       },
-      "homophones": ["quire"],
-      "distractors": ["chair", "chore", "core"],
+      "homophones": [
+        "quire"
+      ],
+      "distractors": [
+        "chair",
+        "chore",
+        "core"
+      ],
       "hint": "ch が /k/ の音になり、続く oi が /waɪər/ と響く英語屈指の難読スペル語です。",
       "example": {
         "sentence": "She sings in the local church choir.",
@@ -259,8 +324,14 @@
       "ipa": {
         "standard": "/ˈkɜːrnəl/"
       },
-      "homophones": ["kernel"],
-      "distractors": ["colonial", "column", "coronal"],
+      "homophones": [
+        "kernel"
+      ],
+      "distractors": [
+        "colonial",
+        "column",
+        "coronal"
+      ],
       "hint": "スペルに r はありませんが /ˈkɜːrnəl/ と発音され、kernel（核・穀粒）と同音異義語になります。",
       "example": {
         "sentence": "The colonel gave orders to the soldiers.",
@@ -279,7 +350,11 @@
         "standard": "/ˈθɜːroʊ/"
       },
       "homophones": [],
-      "distractors": ["through", "though", "thought"],
+      "distractors": [
+        "through",
+        "though",
+        "thought"
+      ],
       "hint": "無声音の /θ/ で始まり末尾は /oʊ/ で終わります。through (/θruː/) や though (/ðoʊ/) との見分け・聞き分けが重要です。",
       "example": {
         "sentence": "The team did a thorough check of the system.",
@@ -299,9 +374,16 @@
         "standard": "/kʌp əv tiː/",
         "fast": "/kʌp ə tiː/"
       },
-      "phonetic_changes": ["weak_form", "elision"],
+      "phonetic_changes": [
+        "weak_form",
+        "elision"
+      ],
       "homophones": [],
-      "distractors": ["cap of tea", "cup on tea", "cut of tea"],
+      "distractors": [
+        "cap of tea",
+        "cup on tea",
+        "cut of tea"
+      ],
       "hint": "前置詞 of が弱形 /əv/ になり、高速会話では子音 /t/ の前で /v/ も脱落して /ə/ になります。",
       "example": {
         "sentence": "Jazz isn't really my cup of tea.",
@@ -321,9 +403,16 @@
         "standard": "/tʃek ɪɾ aʊt/",
         "fast": "/ˈtʃekɪɾaʊt/"
       },
-      "phonetic_changes": ["linking", "flapping"],
+      "phonetic_changes": [
+        "linking",
+        "flapping"
+      ],
       "homophones": [],
-      "distractors": ["check in out", "shake it out", "take it out"],
+      "distractors": [
+        "check in out",
+        "shake it out",
+        "take it out"
+      ],
       "hint": "check の /k/ と it が連結し、さらに it の /t/ が母音に挟まれて弾き音 /ɾ/ に変化して1語のように繋がります。",
       "example": {
         "sentence": "You should check it out when you have time.",
@@ -343,9 +432,16 @@
         "standard": "/ˈdɪdʒu/",
         "fast": "/ˈdɪdʒə/"
       },
-      "phonetic_changes": ["assimilation", "weak_form"],
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
       "homophones": [],
-      "distractors": ["do you", "did she", "need you"],
+      "distractors": [
+        "do you",
+        "did she",
+        "need you"
+      ],
       "hint": "did の語末 /d/ と you の語頭 /j/ が同化して /dʒ/（「ヂュ」）になり、高速会話では母音も /ə/ に弱まります。",
       "example": {
         "sentence": "Did you finish the report yesterday?",
@@ -365,9 +461,16 @@
         "standard": "/ˈwɑːntə/",
         "fast": "/ˈwɑːnə/"
       },
-      "phonetic_changes": ["elision", "weak_form"],
+      "phonetic_changes": [
+        "elision",
+        "weak_form"
+      ],
       "homophones": [],
-      "distractors": ["went to", "wait to", "won't do"],
+      "distractors": [
+        "went to",
+        "wait to",
+        "won't do"
+      ],
       "hint": "to が弱形 /tə/ になり、さらに高速会話（wanna）では /n/ の後ろの /t/ が完全に脱落して /ˈwɑːnə/ になります。",
       "example": {
         "sentence": "Do you want to grab some coffee?",
@@ -387,9 +490,17 @@
         "standard": "/ˈɡoʊɪŋ tə/",
         "fast": "/ˈɡənə/"
       },
-      "phonetic_changes": ["weak_form", "elision", "assimilation"],
+      "phonetic_changes": [
+        "weak_form",
+        "elision",
+        "assimilation"
+      ],
       "homophones": [],
-      "distractors": ["go into", "growing to", "got into"],
+      "distractors": [
+        "go into",
+        "growing to",
+        "got into"
+      ],
       "hint": "助動詞的な going to は標準会話で to が /tə/ に弱まり、高速会話（gonna）では /ˈɡənə/ まで大きく縮約されます。",
       "example": {
         "sentence": "I'm going to call her back later.",
@@ -409,9 +520,17 @@
         "standard": "/ˈkaɪnd əv/",
         "fast": "/ˈkaɪndə/"
       },
-      "phonetic_changes": ["linking", "weak_form", "elision"],
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
       "homophones": [],
-      "distractors": ["mind of", "find out", "kind on"],
+      "distractors": [
+        "mind of",
+        "find out",
+        "kind on"
+      ],
       "hint": "kind の /d/ と弱化した of (/əv/) が連結し、高速会話（kinda）では語末の /v/ が脱落して /ˈkaɪndə/ になります。",
       "example": {
         "sentence": "It's kind of chilly outside tonight.",
@@ -431,9 +550,18 @@
         "standard": "/ˈaʊɾ əv/",
         "fast": "/ˈaʊɾə/"
       },
-      "phonetic_changes": ["flapping", "linking", "weak_form", "elision"],
+      "phonetic_changes": [
+        "flapping",
+        "linking",
+        "weak_form",
+        "elision"
+      ],
       "homophones": [],
-      "distractors": ["all of", "order of", "ought to"],
+      "distractors": [
+        "all of",
+        "order of",
+        "ought to"
+      ],
       "hint": "out の /t/ が of の母音と連結して弾き音 /ɾ/ に変化し、高速会話（outta）では /v/ も落ちて /ˈaʊɾə/ と聞こえます。",
       "example": {
         "sentence": "We ran out of milk this morning.",
@@ -453,9 +581,17 @@
         "standard": "/nɑːɾ əɾ ˈɔːl/",
         "fast": "/ˌnɑːɾəˈɾɔːl/"
       },
-      "phonetic_changes": ["linking", "flapping", "weak_form"],
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form"
+      ],
       "homophones": [],
-      "distractors": ["not a lot", "none at all", "now at all"],
+      "distractors": [
+        "not a lot",
+        "none at all",
+        "now at all"
+      ],
       "hint": "not と at の2つの /t/ がどちらも前後の母音と連結して弾き音 /ɾ/ に変わり、「ナーラロー」のように滑らかに繋がります。",
       "example": {
         "sentence": "I wasn't tired, not at all.",
@@ -475,9 +611,16 @@
         "standard": "/ˈhæf tə/",
         "fast": "/ˈhæftə/"
       },
-      "phonetic_changes": ["assimilation", "weak_form"],
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
       "homophones": [],
-      "distractors": ["had to", "half two", "love to"],
+      "distractors": [
+        "had to",
+        "half two",
+        "love to"
+      ],
       "hint": "後続する無声音 /t/ の影響（逆行同化）を受けて have の有声音 /v/ が無声音 /f/ に変わり、to も /tə/ に弱化します。",
       "example": {
         "sentence": "I have to catch the early train tomorrow.",
@@ -497,9 +640,16 @@
         "standard": "/ˈɡɑːtʃu/",
         "fast": "/ˈɡɑːtʃə/"
       },
-      "phonetic_changes": ["assimilation", "weak_form"],
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
       "homophones": [],
-      "distractors": ["get you", "got to", "caught up"],
+      "distractors": [
+        "get you",
+        "got to",
+        "caught up"
+      ],
       "hint": "got の /t/ と you の /j/ が同化して /tʃ/（「チュ」）になり、カジュアルな高速会話（gotcha）では /ˈɡɑːtʃə/ になります。",
       "example": {
         "sentence": "Don't worry, I got you covered.",
@@ -519,9 +669,16 @@
         "standard": "/ˈlemi noʊ/",
         "fast": "/ˈlemə noʊ/"
       },
-      "phonetic_changes": ["elision", "weak_form"],
+      "phonetic_changes": [
+        "elision",
+        "weak_form"
+      ],
       "homophones": [],
-      "distractors": ["let him go", "make me know", "let we know"],
+      "distractors": [
+        "let him go",
+        "make me know",
+        "let we know"
+      ],
       "hint": "let の語末 /t/ が両唇鼻音 /m/ の前で脱落して /ˈlemi/（lemme）になり、高速会話ではさらに /ˈlemə/ まで弱化します。",
       "example": {
         "sentence": "Please let me know if your schedule changes.",
@@ -541,9 +698,17 @@
         "standard": "/ˈfɜːrst əv ɔːl/",
         "fast": "/ˈfɜːrs ə ˈvɔːl/"
       },
-      "phonetic_changes": ["linking", "weak_form", "elision"],
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
       "homophones": [],
-      "distractors": ["most of all", "best of all", "first at all"],
+      "distractors": [
+        "most of all",
+        "best of all",
+        "first at all"
+      ],
       "hint": "of が /əv/ に弱化して前後の語と連結し、高速会話では first の /t/ が脱落しつつ of の /v/ が all の頭に繋がります。",
       "example": {
         "sentence": "First of all, thank you all for coming today.",
@@ -563,9 +728,18 @@
         "standard": "/ˈkʊd əv/",
         "fast": "/ˈkʊɾə/"
       },
-      "phonetic_changes": ["elision", "linking", "weak_form", "flapping"],
+      "phonetic_changes": [
+        "elision",
+        "linking",
+        "weak_form",
+        "flapping"
+      ],
       "homophones": [],
-      "distractors": ["could of", "would have", "should half"],
+      "distractors": [
+        "could of",
+        "would have",
+        "should half"
+      ],
       "hint": "助動詞の後ろの have は /h/ が脱落して /əv/（could've）になり、高速会話（coulda）では /d/ の弾き音化と /v/ 脱落で /ˈkʊɾə/ になります。",
       "example": {
         "sentence": "We could have taken a taxi instead.",
@@ -585,9 +759,17 @@
         "standard": "/ˈɡɪv mi ə ˈbreɪk/",
         "fast": "/ˈɡɪmi ə ˈbreɪk/"
       },
-      "phonetic_changes": ["elision", "weak_form", "linking"],
+      "phonetic_changes": [
+        "elision",
+        "weak_form",
+        "linking"
+      ],
       "homophones": [],
-      "distractors": ["give me a bake", "get me a break", "give him a break"],
+      "distractors": [
+        "give me a bake",
+        "get me a break",
+        "give him a break"
+      ],
       "hint": "冠詞 a は弱形 /ə/ になり、高速会話では give の /v/ が /m/ の前で脱落して gimme (/ˈɡɪmi/) と発音されます。",
       "example": {
         "sentence": "Oh, give me a break, that can't be true!",
@@ -607,14 +789,5337 @@
         "standard": "/ˈwʌɾ ər jə ˈduːɪŋ/",
         "fast": "/ˈwʌtʃə ˈduːɪn/"
       },
-      "phonetic_changes": ["flapping", "weak_form", "assimilation", "elision"],
+      "phonetic_changes": [
+        "flapping",
+        "weak_form",
+        "assimilation",
+        "elision"
+      ],
       "homophones": [],
-      "distractors": ["what were you doing", "where are you going", "what do you mean"],
+      "distractors": [
+        "what were you doing",
+        "where are you going",
+        "what do you mean"
+      ],
       "hint": "標準会話では what の /t/ が弾き音 /ɾ/ になり are・you が弱化します。高速会話では are が脱落して /t/+/j/ が /tʃ/ に同化し「ワチャ・ドゥーイン」と響きます。",
       "example": {
         "sentence": "Hey, what are you doing this weekend?",
         "translation": "ねえ、今週末は何をしているの？",
         "ipa": "/ˈheɪ ˈwʌɾ ər jə ˈduːɪŋ ðɪs ˈwiːkend/"
+      }
+    },
+    {
+      "id": "w_016",
+      "type": "word",
+      "text": "know",
+      "pos": "verb",
+      "meaning": "知っている",
+      "level": 1,
+      "ipa": {
+        "standard": "/noʊ/"
+      },
+      "homophones": [
+        "no"
+      ],
+      "distractors": [
+        "now",
+        "new",
+        "knew"
+      ],
+      "hint": "語頭の k は黙字で発音しません。w も単体では読まず二重母音 /oʊ/ になります。",
+      "example": {
+        "sentence": "Do you know the answer to this question?",
+        "translation": "この質問の答えを知っていますか。",
+        "ipa": "/du ju ˈnoʊ ði ˈænsər tə ðɪs ˈkwestʃən/"
+      }
+    },
+    {
+      "id": "w_017",
+      "type": "word",
+      "text": "hour",
+      "pos": "noun",
+      "meaning": "1時間",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈaʊər/"
+      },
+      "homophones": [
+        "our"
+      ],
+      "distractors": [
+        "her",
+        "are",
+        "how"
+      ],
+      "hint": "語頭の h は発音しない黙字です。そのため母音で始まり、冠詞は an になります。",
+      "example": {
+        "sentence": "The train arrives in an hour.",
+        "translation": "電車は1時間後に到着します。",
+        "ipa": "/ðə ˈtreɪn əˈraɪvz ɪn ən ˈaʊər/"
+      }
+    },
+    {
+      "id": "w_018",
+      "type": "word",
+      "text": "listen",
+      "pos": "verb",
+      "meaning": "耳を傾ける / 聴く",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈlɪsən/"
+      },
+      "homophones": [],
+      "distractors": [
+        "lesson",
+        "lessen",
+        "list"
+      ],
+      "hint": "スペル中の t は発音しない黙字です。後半は曖昧母音 /ə/ で軽く /sən/ と結びます。",
+      "example": {
+        "sentence": "Please listen carefully to the instructions.",
+        "translation": "指示をよく聞いてください。",
+        "ipa": "/ˈpliːz ˈlɪsən ˈkerfəli tə ði ɪnˈstrʌkʃənz/"
+      }
+    },
+    {
+      "id": "w_019",
+      "type": "word",
+      "text": "often",
+      "pos": "adverb",
+      "meaning": "しばしば / よく",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈɔːfən/",
+        "fast": "/ˈɔːftən/"
+      },
+      "homophones": [],
+      "distractors": [
+        "open",
+        "offer",
+        "after"
+      ],
+      "hint": "標準的には t を発音せず /ˈɔːfən/ と読みます（地域や話者により /t/ を入れることもあります）。",
+      "example": {
+        "sentence": "We often go hiking on weekends.",
+        "translation": "私たちは週末によくハイキングに行きます。",
+        "ipa": "/wi ˈɔːfən ɡoʊ ˈhaɪkɪŋ ɑːn ˈwiːkendz/"
+      }
+    },
+    {
+      "id": "w_020",
+      "type": "word",
+      "text": "answer",
+      "pos": "noun",
+      "meaning": "答え / 返答",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈænsər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "anger",
+        "anchor",
+        "enter"
+      ],
+      "hint": "w は発音しない黙字です。アメリカ英語では最初の母音が明るい /æ/ になります。",
+      "example": {
+        "sentence": "She gave a clear answer right away.",
+        "translation": "彼女はすぐに明確な答えを返しました。",
+        "ipa": "/ʃi ˈɡeɪv ə ˈklɪr ˈænsər ˈraɪt əˈweɪ/"
+      }
+    },
+    {
+      "id": "w_021",
+      "type": "word",
+      "text": "half",
+      "pos": "noun",
+      "meaning": "半分",
+      "level": 1,
+      "ipa": {
+        "standard": "/hæf/"
+      },
+      "homophones": [],
+      "distractors": [
+        "have",
+        "hat",
+        "halve"
+      ],
+      "hint": "l は発音しない黙字です。語尾は有声音の /v/（halve）ではなく無声音の /f/ です。",
+      "example": {
+        "sentence": "Cut the apple in half before serving.",
+        "translation": "出す前にリンゴを半分に切ってください。",
+        "ipa": "/ˈkʌt ði ˈæpəl ɪn ˈhæf bɪˈfɔːr ˈsɜːrvɪŋ/"
+      }
+    },
+    {
+      "id": "w_022",
+      "type": "word",
+      "text": "talk",
+      "pos": "verb",
+      "meaning": "話す",
+      "level": 1,
+      "ipa": {
+        "standard": "/tɔːk/"
+      },
+      "homophones": [],
+      "distractors": [
+        "take",
+        "took",
+        "tall"
+      ],
+      "hint": "walk と同様に l は黙字で発音しません。母音は /ɔː/（または /ɑː/）です。",
+      "example": {
+        "sentence": "Can we talk about the schedule later?",
+        "translation": "あとで予定について話せますか。",
+        "ipa": "/kæn wi ˈtɔːk əˈbaʊt ðə ˈskedʒuːl ˈleɪtər/"
+      }
+    },
+    {
+      "id": "w_023",
+      "type": "word",
+      "text": "should",
+      "pos": "verb",
+      "meaning": "〜すべきである",
+      "level": 1,
+      "ipa": {
+        "standard": "/ʃʊd/"
+      },
+      "homophones": [],
+      "distractors": [
+        "would",
+        "could",
+        "shut"
+      ],
+      "hint": "l は発音しない黙字で、母音は短い /ʊ/（oo の短母音）になります。",
+      "example": {
+        "sentence": "You should get some rest tonight.",
+        "translation": "今夜は少し休んだほうがいいですよ。",
+        "ipa": "/ju ʃʊd ˈɡet sʌm ˈrest təˈnaɪt/"
+      }
+    },
+    {
+      "id": "w_024",
+      "type": "word",
+      "text": "would",
+      "pos": "verb",
+      "meaning": "〜だろう / 〜したいものだ",
+      "level": 1,
+      "ipa": {
+        "standard": "/wʊd/"
+      },
+      "homophones": [
+        "wood"
+      ],
+      "distractors": [
+        "could",
+        "should",
+        "word"
+      ],
+      "hint": "l は黙字で、名詞の wood（木）とまったく同じ /wʊd/ と発音します。",
+      "example": {
+        "sentence": "I would love to visit Kyoto someday.",
+        "translation": "いつか京都を訪れてみたいです。",
+        "ipa": "/aɪ wʊd ˈlʌv tə ˈvɪzɪt kiˈoʊtoʊ ˈsʌmdeɪ/"
+      }
+    },
+    {
+      "id": "w_025",
+      "type": "word",
+      "text": "could",
+      "pos": "verb",
+      "meaning": "〜できた / 〜かもしれない",
+      "level": 1,
+      "ipa": {
+        "standard": "/kʊd/"
+      },
+      "homophones": [],
+      "distractors": [
+        "would",
+        "should",
+        "good"
+      ],
+      "hint": "would / should と同じパターンで l は黙字。語頭の /k/ は無声音、/gʊd/ (good) と混同注意。",
+      "example": {
+        "sentence": "Could you open the window a little?",
+        "translation": "窓を少し開けていただけますか。",
+        "ipa": "/kʊd ju ˈoʊpən ðə ˈwɪndoʊ ə ˈlɪɾəl/"
+      }
+    },
+    {
+      "id": "w_026",
+      "type": "word",
+      "text": "busy",
+      "pos": "adjective",
+      "meaning": "忙しい",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈbɪzi/"
+      },
+      "homophones": [],
+      "distractors": [
+        "dizzy",
+        "buzz",
+        "easy"
+      ],
+      "hint": "スペルは u ですが発音は /ɪ/（イ）です。s は濁って /z/ になります。",
+      "example": {
+        "sentence": "Monday mornings are always very busy.",
+        "translation": "月曜日の朝はいつもとても忙しいです。",
+        "ipa": "/ˈmʌndeɪ ˈmɔːrnɪŋz ɑːr ˈɔːlweɪz ˈveri ˈbɪzi/"
+      }
+    },
+    {
+      "id": "w_027",
+      "type": "word",
+      "text": "said",
+      "pos": "verb",
+      "meaning": "言った（say の過去形）",
+      "level": 1,
+      "ipa": {
+        "standard": "/sed/"
+      },
+      "homophones": [],
+      "distractors": [
+        "sad",
+        "say",
+        "side"
+      ],
+      "hint": "ai と書きますが /eɪ/ ではなく短い /e/（エ）と発音します。sad (/sæd/) との違いに注意。",
+      "example": {
+        "sentence": "He said the meeting was postponed.",
+        "translation": "彼は会議が延期されたと言いました。",
+        "ipa": "/hi ˈsed ðə ˈmiːɾɪŋ wəz poʊstˈpoʊnd/"
+      }
+    },
+    {
+      "id": "w_028",
+      "type": "word",
+      "text": "wear",
+      "pos": "verb",
+      "meaning": "着ている / 身につけている",
+      "level": 1,
+      "ipa": {
+        "standard": "/wer/"
+      },
+      "homophones": [
+        "where",
+        "ware"
+      ],
+      "distractors": [
+        "were",
+        "war",
+        "wire"
+      ],
+      "hint": "where（どこ）と同音です。ear を含みますが /ɪr/ ではなく /er/（エア）になります。",
+      "example": {
+        "sentence": "I usually wear a jacket in autumn.",
+        "translation": "私は秋には普段ジャケットを着ます。",
+        "ipa": "/aɪ ˈjuːʒuəli ˈwer ə ˈdʒækɪt ɪn ˈɔːtəm/"
+      }
+    },
+    {
+      "id": "w_029",
+      "type": "word",
+      "text": "heart",
+      "pos": "noun",
+      "meaning": "心臓 / 心",
+      "level": 1,
+      "ipa": {
+        "standard": "/hɑːrt/"
+      },
+      "homophones": [
+        "hart"
+      ],
+      "distractors": [
+        "hurt",
+        "hard",
+        "heat"
+      ],
+      "hint": "ear の綴りですが /ɑːr/ と発音します。hurt (/hɜːrt/) と母音を明確に区別しましょう。",
+      "example": {
+        "sentence": "Regular exercise is good for your heart.",
+        "translation": "定期的な運動は心臓に良いです。",
+        "ipa": "/ˈreɡjələr ˈeksərsaɪz ɪz ˈɡʊd fər jər ˈhɑːrt/"
+      }
+    },
+    {
+      "id": "w_030",
+      "type": "word",
+      "text": "hurt",
+      "pos": "verb",
+      "meaning": "傷つける / 痛む",
+      "level": 1,
+      "ipa": {
+        "standard": "/hɜːrt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "heart",
+        "hard",
+        "hat"
+      ],
+      "hint": "ur は舌を引いた /ɜːr/ の音。heart (/hɑːrt/) の大きく開く /ɑː/ との対比がポイントです。",
+      "example": {
+        "sentence": "My shoulders hurt after carrying that box.",
+        "translation": "あの箱を運んだあと肩が痛みます。",
+        "ipa": "/maɪ ˈʃoʊldərz ˈhɜːrt ˈæftər ˈkæriɪŋ ðæt ˈbɑːks/"
+      }
+    },
+    {
+      "id": "w_031",
+      "type": "word",
+      "text": "think",
+      "pos": "verb",
+      "meaning": "考える / 思う",
+      "level": 1,
+      "ipa": {
+        "standard": "/θɪŋk/"
+      },
+      "homophones": [],
+      "distractors": [
+        "sink",
+        "thank",
+        "thing"
+      ],
+      "hint": "語頭は舌先を歯に軽く当てて息を出す無声歯摩擦音 /θ/ です。nk は /ŋk/ と発音します。",
+      "example": {
+        "sentence": "I think we need a better plan.",
+        "translation": "もっと良い計画が必要だと思います。",
+        "ipa": "/aɪ ˈθɪŋk wi ˈniːd ə ˈbeɾər ˈplæn/"
+      }
+    },
+    {
+      "id": "w_032",
+      "type": "word",
+      "text": "seat",
+      "pos": "noun",
+      "meaning": "座席",
+      "level": 1,
+      "ipa": {
+        "standard": "/siːt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "sit",
+        "sheet",
+        "set"
+      ],
+      "hint": "長母音 /iː/ です。sit (/sɪt/) の短母音や sheet (/ʃiːt/) の /ʃ/ との違いに注意。",
+      "example": {
+        "sentence": "Please take a seat by the window.",
+        "translation": "窓側の席におかけください。",
+        "ipa": "/ˈpliːz ˈteɪk ə ˈsiːt baɪ ðə ˈwɪndoʊ/"
+      }
+    },
+    {
+      "id": "w_033",
+      "type": "word",
+      "text": "debt",
+      "pos": "noun",
+      "meaning": "借金 / 負債",
+      "level": 2,
+      "ipa": {
+        "standard": "/det/"
+      },
+      "homophones": [],
+      "distractors": [
+        "date",
+        "dead",
+        "bet"
+      ],
+      "hint": "スペルの b は発音しない黙字です。doubt (/daʊt/) と同じ仲間です。",
+      "example": {
+        "sentence": "He finally paid off all his debt.",
+        "translation": "彼はついにすべての借金を完済しました。",
+        "ipa": "/hi ˈfaɪnəli ˈpeɪd ˈɔːf ˈɔːl hɪz ˈdet/"
+      }
+    },
+    {
+      "id": "w_034",
+      "type": "word",
+      "text": "doubt",
+      "pos": "noun",
+      "meaning": "疑い / 疑問",
+      "level": 2,
+      "ipa": {
+        "standard": "/daʊt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "out",
+        "dot",
+        "about"
+      ],
+      "hint": "b は発音しない黙字で、ou は二重母音 /aʊ/ になります。",
+      "example": {
+        "sentence": "There is no doubt about her talent.",
+        "translation": "彼女の才能には疑いの余地がありません。",
+        "ipa": "/ðer ɪz ˈnoʊ ˈdaʊt əˈbaʊt hər ˈtælənt/"
+      }
+    },
+    {
+      "id": "w_035",
+      "type": "word",
+      "text": "climb",
+      "pos": "verb",
+      "meaning": "登る",
+      "level": 2,
+      "ipa": {
+        "standard": "/klaɪm/"
+      },
+      "homophones": [],
+      "distractors": [
+        "calm",
+        "claim",
+        "crime"
+      ],
+      "hint": "語末の mb は /m/ だけを発音し、b は黙字になります。母音は /aɪ/ です。",
+      "example": {
+        "sentence": "They plan to climb the mountain tomorrow.",
+        "translation": "彼らは明日その山に登る予定です。",
+        "ipa": "/ðeɪ ˈplæn tə ˈklaɪm ðə ˈmaʊntən təˈmɑːroʊ/"
+      }
+    },
+    {
+      "id": "w_036",
+      "type": "word",
+      "text": "thumb",
+      "pos": "noun",
+      "meaning": "親指",
+      "level": 2,
+      "ipa": {
+        "standard": "/θʌm/"
+      },
+      "homophones": [],
+      "distractors": [
+        "some",
+        "dumb",
+        "tomb"
+      ],
+      "hint": "語頭は無声音の /θ/、語末の b は黙字です。tomb (/tuːm/) とは母音が異なります。",
+      "example": {
+        "sentence": "She hurt her thumb while cooking.",
+        "translation": "彼女は料理中に親指を痛めました。",
+        "ipa": "/ʃi ˈhɜːrt hər ˈθʌm waɪl ˈkʊkɪŋ/"
+      }
+    },
+    {
+      "id": "w_037",
+      "type": "word",
+      "text": "salmon",
+      "pos": "noun",
+      "meaning": "鮭 / サーモン",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈsæmən/"
+      },
+      "homophones": [],
+      "distractors": [
+        "lemon",
+        "summon",
+        "sermon"
+      ],
+      "hint": "l は発音しない黙字です。後半は弱まって /mən/ になります。",
+      "example": {
+        "sentence": "Grilled salmon is my favorite dish here.",
+        "translation": "グリルサーモンはここの私のお気に入り料理です。",
+        "ipa": "/ˈɡrɪld ˈsæmən ɪz maɪ ˈfeɪvərɪt ˈdɪʃ ˈhɪr/"
+      }
+    },
+    {
+      "id": "w_038",
+      "type": "word",
+      "text": "muscle",
+      "pos": "noun",
+      "meaning": "筋肉",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈmʌsəl/"
+      },
+      "homophones": [
+        "mussel"
+      ],
+      "distractors": [
+        "missile",
+        "puzzle",
+        "muzzle"
+      ],
+      "hint": "スペル中の c は発音しない黙字です。語尾は成節子音風の /səl/ になります。",
+      "example": {
+        "sentence": "Stretching helps prevent muscle pain.",
+        "translation": "ストレッチは筋肉痛の予防に役立ちます。",
+        "ipa": "/ˈstretʃɪŋ ˈhelps prɪˈvent ˈmʌsəl ˈpeɪn/"
+      }
+    },
+    {
+      "id": "w_039",
+      "type": "word",
+      "text": "castle",
+      "pos": "noun",
+      "meaning": "城",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈkæsəl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cattle",
+        "cancel",
+        "kettle"
+      ],
+      "hint": "t は発音しない黙字です。アメリカ英語では最初の母音は /æ/ になります。",
+      "example": {
+        "sentence": "The old castle stands on top of the hill.",
+        "translation": "その古い城は丘の上に建っています。",
+        "ipa": "/ði ˈoʊld ˈkæsəl ˈstændz ɑːn ˈtɑːp əv ðə ˈhɪl/"
+      }
+    },
+    {
+      "id": "w_040",
+      "type": "word",
+      "text": "whistle",
+      "pos": "noun",
+      "meaning": "口笛 / ホイッスル",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈwɪsəl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "whisper",
+        "wrestle",
+        "thistle"
+      ],
+      "hint": "castle や listen と同様に t は黙字です。語頭の wh は通常 /w/ と発音します。",
+      "example": {
+        "sentence": "The referee blew the whistle loudly.",
+        "translation": "審判は大きく笛を吹きました。",
+        "ipa": "/ðə ˌrefəˈriː ˈbluː ðə ˈwɪsəl ˈlaʊdli/"
+      }
+    },
+    {
+      "id": "w_041",
+      "type": "word",
+      "text": "Wednesday",
+      "pos": "noun",
+      "meaning": "水曜日",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈwenzdeɪ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "Tuesday",
+        "Thursday",
+        "weekday"
+      ],
+      "hint": "最初の d と 2つ目の e は発音しません。カタカナの「ウェンズデイ」に近い /ˈwenzdeɪ/ です。",
+      "example": {
+        "sentence": "The deadline is next Wednesday afternoon.",
+        "translation": "締め切りは来週の水曜日の午後です。",
+        "ipa": "/ðə ˈdedlaɪn ɪz ˈnekst ˈwenzdeɪ ˌæftərˈnuːn/"
+      }
+    },
+    {
+      "id": "w_042",
+      "type": "word",
+      "text": "February",
+      "pos": "noun",
+      "meaning": "2月",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈfebrueri/",
+        "fast": "/ˈfebjueri/"
+      },
+      "homophones": [],
+      "distractors": [
+        "January",
+        "factory",
+        "library"
+      ],
+      "hint": "日常会話では最初の r を落とす /ˈfebjueri/ も非常に一般的ですが、標準形では /r/ を保ちます。",
+      "example": {
+        "sentence": "February is the shortest month of the year.",
+        "translation": "2月は1年で最も短い月です。",
+        "ipa": "/ˈfebrueri ɪz ðə ˈʃɔːrtəst ˈmʌnθ əv ðə ˈjɪr/"
+      }
+    },
+    {
+      "id": "w_043",
+      "type": "word",
+      "text": "vegetable",
+      "pos": "noun",
+      "meaning": "野菜",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈvedʒtəbəl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "visible",
+        "valuable",
+        "vehicle"
+      ],
+      "hint": "4音節ではなく3音節で、2つ目の e は発音せず /ˈvedʒtəbəl/ のように縮みます。",
+      "example": {
+        "sentence": "Try to eat at least one vegetable per meal.",
+        "translation": "毎食少なくとも1つは野菜を食べるようにしましょう。",
+        "ipa": "/ˈtraɪ tu ˈiːt æt ˈliːst ˈwʌn ˈvedʒtəbəl pər ˈmiːl/"
+      }
+    },
+    {
+      "id": "w_044",
+      "type": "word",
+      "text": "chocolate",
+      "pos": "noun",
+      "meaning": "チョコレート",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈtʃɔːklət/"
+      },
+      "homophones": [],
+      "distractors": [
+        "calculate",
+        "checkered",
+        "bracelet"
+      ],
+      "hint": "3音節ではなく2音節です。真ん中の o は落ちて /ˈtʃɔːklət/（または /ˈtʃɑːklət/）になります。",
+      "example": {
+        "sentence": "Would you like some dark chocolate?",
+        "translation": "ダークチョコレートはいかがですか。",
+        "ipa": "/wʊd ju ˈlaɪk sʌm ˈdɑːrk ˈtʃɔːklət/"
+      }
+    },
+    {
+      "id": "w_045",
+      "type": "word",
+      "text": "camera",
+      "pos": "noun",
+      "meaning": "カメラ",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈkæmrə/",
+        "fast": "/ˈkæmərə/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cinema",
+        "comma",
+        "carpet"
+      ],
+      "hint": "真ん中の e が脱落して2音節 /ˈkæmrə/ になるのが自然なアメリカ英語の発音です。",
+      "example": {
+        "sentence": "This phone has a really good camera.",
+        "translation": "このスマホはとても良いカメラを搭載しています。",
+        "ipa": "/ðɪs ˈfoʊn hæz ə ˈrɪli ˈɡʊd ˈkæmrə/"
+      }
+    },
+    {
+      "id": "w_046",
+      "type": "word",
+      "text": "different",
+      "pos": "adjective",
+      "meaning": "異なった / 別の",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈdɪfrənt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "difficult",
+        "definite",
+        "distant"
+      ],
+      "hint": "真ん中の e が落ちて2音節 /ˈdɪfrənt/ で発音されることがほとんどです。",
+      "example": {
+        "sentence": "Everyone has a different opinion on this.",
+        "translation": "これについてはみんな異なる意見を持っています。",
+        "ipa": "/ˈevriwʌn hæz ə ˈdɪfrənt əˈpɪnjən ɑːn ˈðɪs/"
+      }
+    },
+    {
+      "id": "w_047",
+      "type": "word",
+      "text": "business",
+      "pos": "noun",
+      "meaning": "仕事 / ビジネス",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈbɪznəs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "busy",
+        "witness",
+        "fitness"
+      ],
+      "hint": "スペル中の i は読まず2音節 /ˈbɪznəs/ になります。busy (/ˈbɪzi/) と同じ語源です。",
+      "example": {
+        "sentence": "She is traveling to Osaka on business.",
+        "translation": "彼女は仕事で大阪へ出張しています。",
+        "ipa": "/ʃi ɪz ˈtrævəlɪŋ tu oʊˈsɑːkə ɑːn ˈbɪznəs/"
+      }
+    },
+    {
+      "id": "w_048",
+      "type": "word",
+      "text": "iron",
+      "pos": "noun",
+      "meaning": "鉄 / アイロン",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈaɪərn/"
+      },
+      "homophones": [],
+      "distractors": [
+        "icon",
+        "lion",
+        "earn"
+      ],
+      "hint": "r の位置が前後するメタセシス（音位転換）のような発音で、「アイアン」に近く /ˈaɪərn/ となります。",
+      "example": {
+        "sentence": "Spinach is a great source of iron.",
+        "translation": "ほうれん草は鉄分の優れた供給源です。",
+        "ipa": "/ˈspɪnɪtʃ ɪz ə ˈɡreɪt ˈsɔːrs əv ˈaɪərn/"
+      }
+    },
+    {
+      "id": "w_049",
+      "type": "word",
+      "text": "honest",
+      "pos": "adjective",
+      "meaning": "正直な",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈɑːnəst/"
+      },
+      "homophones": [],
+      "distractors": [
+        "earnest",
+        "owner",
+        "host"
+      ],
+      "hint": "語頭の h は黙字です。アメリカ英語では最初の母音が /ɑː/ になります。",
+      "example": {
+        "sentence": "To be honest, I forgot the meeting.",
+        "translation": "正直に言うと、会議を忘れていました。",
+        "ipa": "/tə bi ˈɑːnəst aɪ fərˈɡɑːt ðə ˈmiːɾɪŋ/"
+      }
+    },
+    {
+      "id": "w_050",
+      "type": "word",
+      "text": "ache",
+      "pos": "noun",
+      "meaning": "痛み / うずき",
+      "level": 3,
+      "ipa": {
+        "standard": "/eɪk/"
+      },
+      "homophones": [],
+      "distractors": [
+        "each",
+        "edge",
+        "age"
+      ],
+      "hint": "ch は /tʃ/ ではなく硬い /k/ と発音します。headache や stomachache でも同様です。",
+      "example": {
+        "sentence": "I have a dull ache in my lower back.",
+        "translation": "腰に鈍い痛みがあります。",
+        "ipa": "/aɪ hæv ə ˈdʌl ˈeɪk ɪn maɪ ˈloʊər ˈbæk/"
+      }
+    },
+    {
+      "id": "w_051",
+      "type": "word",
+      "text": "aisle",
+      "pos": "noun",
+      "meaning": "通路（飛行機・スーパーなど）",
+      "level": 3,
+      "ipa": {
+        "standard": "/aɪl/"
+      },
+      "homophones": [
+        "isle",
+        "I'll"
+      ],
+      "distractors": [
+        "all",
+        "oil",
+        "ill"
+      ],
+      "hint": "s は黙字で、島を意味する isle や I'll と同音の /aɪl/ です。",
+      "example": {
+        "sentence": "Milk is in aisle four near the back.",
+        "translation": "牛乳は奥の方の4番通路にあります。",
+        "ipa": "/ˈmɪlk ɪz ɪn ˈaɪl ˈfɔːr ˈnɪr ðə ˈbæk/"
+      }
+    },
+    {
+      "id": "w_052",
+      "type": "word",
+      "text": "chaos",
+      "pos": "noun",
+      "meaning": "大混乱 / カオス",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈkeɪɑːs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "chase",
+        "choice",
+        "chorus"
+      ],
+      "hint": "ギリシャ語由来のため ch は /k/。母音は /eɪ/ と /ɑː/ が連続して2音節になります。",
+      "example": {
+        "sentence": "The heavy snow caused chaos on the roads.",
+        "translation": "大雪によって道路は大混乱になりました。",
+        "ipa": "/ðə ˈhevi ˈsnoʊ ˈkɔːzd ˈkeɪɑːs ɑːn ðə ˈroʊdz/"
+      }
+    },
+    {
+      "id": "w_053",
+      "type": "word",
+      "text": "gauge",
+      "pos": "noun",
+      "meaning": "計器 / 基準",
+      "level": 3,
+      "ipa": {
+        "standard": "/ɡeɪdʒ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "garage",
+        "gouge",
+        "cage"
+      ],
+      "hint": "au と書きますが /ɡɔːdʒ/ ではなく /ɡeɪdʒ/（ゲイジ）と発音します。",
+      "example": {
+        "sentence": "Check the fuel gauge before we leave.",
+        "translation": "出発する前に燃料計を確認してください。",
+        "ipa": "/ˈtʃek ðə ˈfjuːəl ˈɡeɪdʒ bɪˈfɔːr wi ˈliːv/"
+      }
+    },
+    {
+      "id": "w_054",
+      "type": "word",
+      "text": "genre",
+      "pos": "noun",
+      "meaning": "ジャンル / 様式",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈʒɑːnrə/"
+      },
+      "homophones": [],
+      "distractors": [
+        "general",
+        "gender",
+        "genius"
+      ],
+      "hint": "フランス語由来で、語頭は有声後部歯茎摩擦音 /ʒ/（ジュ）になります。",
+      "example": {
+        "sentence": "Mystery is my favorite movie genre.",
+        "translation": "ミステリーは私の一番好きな映画のジャンルです。",
+        "ipa": "/ˈmɪstəri ɪz maɪ ˈfeɪvərɪt ˈmuːvi ˈʒɑːnrə/"
+      }
+    },
+    {
+      "id": "w_055",
+      "type": "word",
+      "text": "yacht",
+      "pos": "noun",
+      "meaning": "ヨット",
+      "level": 3,
+      "ipa": {
+        "standard": "/jɑːt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "youth",
+        "yet",
+        "yard"
+      ],
+      "hint": "オランダ語由来で ch は発音しません。母音は /ɑː/ で「ヤット」に近いです。",
+      "example": {
+        "sentence": "A white yacht was anchored in the bay.",
+        "translation": "白いヨットが湾に停泊していました。",
+        "ipa": "/ə ˈwaɪt ˈjɑːt wəz ˈæŋkərd ɪn ðə ˈbeɪ/"
+      }
+    },
+    {
+      "id": "w_056",
+      "type": "word",
+      "text": "corps",
+      "pos": "noun",
+      "meaning": "軍団 / 団体",
+      "level": 3,
+      "ipa": {
+        "standard": "/kɔːr/"
+      },
+      "homophones": [
+        "core"
+      ],
+      "distractors": [
+        "corpse",
+        "crop",
+        "course"
+      ],
+      "hint": "語末の p と s の両方が黙字です。corpse（死体 /kɔːrps/）と混同しやすい代表語です。",
+      "example": {
+        "sentence": "She joined the Peace Corps after college.",
+        "translation": "彼女は大学卒業後に平和部隊に参加しました。",
+        "ipa": "/ʃi ˈdʒɔɪnd ðə ˈpiːs ˈkɔːr ˈæftər ˈkɑːlɪdʒ/"
+      }
+    },
+    {
+      "id": "w_057",
+      "type": "word",
+      "text": "debris",
+      "pos": "noun",
+      "meaning": "破片 / がれき",
+      "level": 3,
+      "ipa": {
+        "standard": "/dəˈbriː/"
+      },
+      "homophones": [],
+      "distractors": [
+        "degree",
+        "device",
+        "design"
+      ],
+      "hint": "フランス語由来で語末の s は読まず、第2音節に強勢があります。",
+      "example": {
+        "sentence": "Workers cleared the debris from the street.",
+        "translation": "作業員たちが通りからがれきを撤去しました。",
+        "ipa": "/ˈwɜːrkərz ˈklɪrd ðə dəˈbriː frəm ðə ˈstriːt/"
+      }
+    },
+    {
+      "id": "w_058",
+      "type": "word",
+      "text": "rendezvous",
+      "pos": "noun",
+      "meaning": "待ち合わせ / ランデブー",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈrɑːndɪvuː/"
+      },
+      "homophones": [],
+      "distractors": [
+        "revenue",
+        "review",
+        "rescue"
+      ],
+      "hint": "フランス語由来のため z と語末の s は黙字になります。",
+      "example": {
+        "sentence": "The cafe was our usual rendezvous spot.",
+        "translation": "そのカフェは私たちのいつもの待ち合わせ場所でした。",
+        "ipa": "/ðə kæˈfeɪ wəz ˈaʊər ˈjuːʒuəl ˈrɑːndɪvuː ˈspɑːt/"
+      }
+    },
+    {
+      "id": "w_059",
+      "type": "word",
+      "text": "pharaoh",
+      "pos": "noun",
+      "meaning": "ファラオ（古代エジプト王）",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈferoʊ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "farewell",
+        "arrow",
+        "fear"
+      ],
+      "hint": "ph は /f/、最後の h は黙字で「フェアロウ」のように発音します。",
+      "example": {
+        "sentence": "The museum displays treasures from a pharaoh.",
+        "translation": "その博物館はファラオの財宝を展示しています。",
+        "ipa": "/ðə mjuˈziːəm dɪˈspleɪz ˈtreʒərz frəm ə ˈferoʊ/"
+      }
+    },
+    {
+      "id": "w_060",
+      "type": "word",
+      "text": "mnemonic",
+      "pos": "noun",
+      "meaning": "記憶術 / 語呂合わせ",
+      "level": 3,
+      "ipa": {
+        "standard": "/nɪˈmɑːnɪk/"
+      },
+      "homophones": [],
+      "distractors": [
+        "demonic",
+        "ceramic",
+        "monarch"
+      ],
+      "hint": "語頭の m は黙字です。n から発音を始め、第2音節に強勢を置きます。",
+      "example": {
+        "sentence": "I use a simple mnemonic to remember dates.",
+        "translation": "日付を覚えるために簡単な記憶術を使っています。",
+        "ipa": "/aɪ ˈjuːz ə ˈsɪmpəl nɪˈmɑːnɪk tə rɪˈmembər ˈdeɪts/"
+      }
+    },
+    {
+      "id": "w_061",
+      "type": "word",
+      "text": "pneumonia",
+      "pos": "noun",
+      "meaning": "肺炎",
+      "level": 3,
+      "ipa": {
+        "standard": "/nuːˈmoʊnjə/"
+      },
+      "homophones": [],
+      "distractors": [
+        "ammonia",
+        "insomnia",
+        "harmony"
+      ],
+      "hint": "語頭の p は発音しない黙字です。eu は /uː/（または /juː/）になります。",
+      "example": {
+        "sentence": "He recovered completely from pneumonia.",
+        "translation": "彼は肺炎から完全に回復しました。",
+        "ipa": "/hi rɪˈkʌvərd kəmˈpliːtli frəm nuːˈmoʊnjə/"
+      }
+    },
+    {
+      "id": "w_062",
+      "type": "word",
+      "text": "psychology",
+      "pos": "noun",
+      "meaning": "心理学",
+      "level": 3,
+      "ipa": {
+        "standard": "/saɪˈkɑːlədʒi/"
+      },
+      "homophones": [],
+      "distractors": [
+        "physiology",
+        "sociology",
+        "biology"
+      ],
+      "hint": "語頭の p は黙字で /s/ から始まります。ch は /k/、強勢は第2音節です。",
+      "example": {
+        "sentence": "She is studying psychology at university.",
+        "translation": "彼女は大学で心理学を専攻しています。",
+        "ipa": "/ʃi ɪz ˈstʌdiɪŋ saɪˈkɑːlədʒi æt ˌjuːnɪˈvɜːrsəɾi/"
+      }
+    },
+    {
+      "id": "w_063",
+      "type": "word",
+      "text": "hyperbole",
+      "pos": "noun",
+      "meaning": "誇張法",
+      "level": 3,
+      "ipa": {
+        "standard": "/haɪˈpɜːrbəli/"
+      },
+      "homophones": [],
+      "distractors": [
+        "parabola",
+        "harmony",
+        "bicycle"
+      ],
+      "hint": "語末の e を発音する4音節語です。「ハイパーボウル」ではなく /haɪˈpɜːrbəli/ となります。",
+      "example": {
+        "sentence": "Saying it took forever is pure hyperbole.",
+        "translation": "永遠にかかったと言うのは純粋な誇張表現です。",
+        "ipa": "/ˈseɪɪŋ ɪt ˈtʊk fərˈevər ɪz ˈpjʊr haɪˈpɜːrbəli/"
+      }
+    },
+    {
+      "id": "w_064",
+      "type": "word",
+      "text": "epitome",
+      "pos": "noun",
+      "meaning": "典型 / 縮図",
+      "level": 3,
+      "ipa": {
+        "standard": "/ɪˈpɪɾəmi/"
+      },
+      "homophones": [],
+      "distractors": [
+        "episode",
+        "epilogue",
+        "anatomy"
+      ],
+      "hint": "語末の e を /i/ と読む4音節語。アメリカ英語では t が弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "That building is the epitome of modern design.",
+        "translation": "あの建物は現代デザインの典型です。",
+        "ipa": "/ðæt ˈbɪldɪŋ ɪz ði ɪˈpɪɾəmi əv ˈmɑːdərn dɪˈzaɪn/"
+      }
+    },
+    {
+      "id": "w_065",
+      "type": "word",
+      "text": "indict",
+      "pos": "verb",
+      "meaning": "起訴する",
+      "level": 3,
+      "ipa": {
+        "standard": "/ɪnˈdaɪt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "indicate",
+        "edict",
+        "dictate"
+      ],
+      "hint": "スペルの c は黙字で発音しません。第2音節は /daɪt/ になります。",
+      "example": {
+        "sentence": "The grand jury voted to indict the suspect.",
+        "translation": "大陪審は容疑者を起訴することを可決しました。",
+        "ipa": "/ðə ˈɡrænd ˈdʒʊri ˈvoʊɾəd tu ɪnˈdaɪt ðə ˈsʌspekt/"
+      }
+    },
+    {
+      "id": "w_066",
+      "type": "word",
+      "text": "world",
+      "pos": "noun",
+      "meaning": "世界",
+      "level": 1,
+      "ipa": {
+        "standard": "/wɜːrld/"
+      },
+      "homophones": [],
+      "distractors": [
+        "word",
+        "wild",
+        "walled"
+      ],
+      "hint": "or の綴りですが /ɔːr/ ではなく /ɜːr/（work と同じ母音）に l と d が続きます。",
+      "example": {
+        "sentence": "People around the world watched the game.",
+        "translation": "世界中の人々がその試合を観戦しました。",
+        "ipa": "/ˈpiːpəl əˈraʊnd ðə ˈwɜːrld ˈwɑːtʃt ðə ˈɡeɪm/"
+      }
+    },
+    {
+      "id": "w_067",
+      "type": "word",
+      "text": "word",
+      "pos": "noun",
+      "meaning": "単語 / 言葉",
+      "level": 1,
+      "ipa": {
+        "standard": "/wɜːrd/"
+      },
+      "homophones": [],
+      "distractors": [
+        "world",
+        "ward",
+        "weird"
+      ],
+      "hint": "wor- で始まる語は /wɜːr/ になることが多く、ward (/wɔːrd/) と母音が異なります。",
+      "example": {
+        "sentence": "What does this English word mean?",
+        "translation": "この英単語はどういう意味ですか。",
+        "ipa": "/ˈwʌt dʌz ðɪs ˈɪŋɡlɪʃ ˈwɜːrd ˈmiːn/"
+      }
+    },
+    {
+      "id": "w_068",
+      "type": "word",
+      "text": "water",
+      "pos": "noun",
+      "meaning": "水",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈwɔːɾər/",
+        "fast": "/ˈwɑːɾər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "waiter",
+        "weather",
+        "winter"
+      ],
+      "hint": "アメリカ英語では母音間の t が弾き音 /ɾ/ になり「ワーラー」のように聞こえます。",
+      "example": {
+        "sentence": "Could I have a glass of water, please?",
+        "translation": "お水を1杯いただけますか。",
+        "ipa": "/kʊd aɪ ˈhæv ə ˈɡlæs əv ˈwɔːɾər ˈpliːz/"
+      }
+    },
+    {
+      "id": "w_069",
+      "type": "word",
+      "text": "better",
+      "pos": "adjective",
+      "meaning": "より良い",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈbeɾər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "bitter",
+        "butter",
+        "letter"
+      ],
+      "hint": "tt は1つの弾き音 /ɾ/ になり、/ˈbetər/ よりも軽く「ベラー」に近く発音されます。",
+      "example": {
+        "sentence": "I feel much better after a good sleep.",
+        "translation": "よく寝たあと、ずっと気分が良くなりました。",
+        "ipa": "/aɪ ˈfiːl ˈmʌtʃ ˈbeɾər ˈæftər ə ˈɡʊd ˈsliːp/"
+      }
+    },
+    {
+      "id": "w_070",
+      "type": "word",
+      "text": "woman",
+      "pos": "noun",
+      "meaning": "女性（単数）",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈwʊmən/"
+      },
+      "homophones": [],
+      "distractors": [
+        "women",
+        "human",
+        "warmth"
+      ],
+      "hint": "単数形は /ˈwʊmən/（ウマン）、複数形 women (/ˈwɪmɪn/) と最初の母音が異なります。",
+      "example": {
+        "sentence": "That woman is our new project manager.",
+        "translation": "あの女性が私たちの新しいプロジェクトマネージャーです。",
+        "ipa": "/ðæt ˈwʊmən ɪz ˈaʊər ˈnuː ˈprɑːdʒekt ˈmænɪdʒər/"
+      }
+    },
+    {
+      "id": "w_071",
+      "type": "word",
+      "text": "women",
+      "pos": "noun",
+      "meaning": "女性たち（複数）",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈwɪmɪn/"
+      },
+      "homophones": [],
+      "distractors": [
+        "woman",
+        "winning",
+        "window"
+      ],
+      "hint": "スペルは o ですが発音は /ˈwɪmɪn/（ウィミン）に変化する代表的な不規則発音です。",
+      "example": {
+        "sentence": "Several women spoke at the conference.",
+        "translation": "数名の女性がその会議で登壇しました。",
+        "ipa": "/ˈsevrəl ˈwɪmɪn ˈspoʊk æt ðə ˈkɑːnfərəns/"
+      }
+    },
+    {
+      "id": "w_072",
+      "type": "word",
+      "text": "blood",
+      "pos": "noun",
+      "meaning": "血液",
+      "level": 1,
+      "ipa": {
+        "standard": "/blʌd/"
+      },
+      "homophones": [],
+      "distractors": [
+        "blue",
+        "flood",
+        "blade"
+      ],
+      "hint": "oo と綴りますが /uː/ や /ʊ/ ではなく短い /ʌ/（ア）になります。flood (/flʌd/) も同じ型です。",
+      "example": {
+        "sentence": "The doctor checked my blood pressure.",
+        "translation": "医師が私の血圧を測りました。",
+        "ipa": "/ðə ˈdɑːktər ˈtʃekt maɪ ˈblʌd ˈpreʃər/"
+      }
+    },
+    {
+      "id": "w_073",
+      "type": "word",
+      "text": "break",
+      "pos": "verb",
+      "meaning": "壊す / 休憩する",
+      "level": 1,
+      "ipa": {
+        "standard": "/breɪk/"
+      },
+      "homophones": [
+        "brake"
+      ],
+      "distractors": [
+        "brick",
+        "brook",
+        "freak"
+      ],
+      "hint": "ea の綴りですが /iː/ や /e/ ではなく二重母音 /eɪ/ です。brake（ブレーキ）と同音です。",
+      "example": {
+        "sentence": "Let's take a short break for coffee.",
+        "translation": "コーヒーを飲んで少し休憩しましょう。",
+        "ipa": "/ˈlets ˈteɪk ə ˈʃɔːrt ˈbreɪk fər ˈkɔːfi/"
+      }
+    },
+    {
+      "id": "w_074",
+      "type": "word",
+      "text": "great",
+      "pos": "adjective",
+      "meaning": "素晴らしい / 偉大な",
+      "level": 1,
+      "ipa": {
+        "standard": "/ɡreɪt/"
+      },
+      "homophones": [
+        "grate"
+      ],
+      "distractors": [
+        "greet",
+        "grade",
+        "grit"
+      ],
+      "hint": "break と同じく ea を /eɪ/ と読む例外語です。greet (/ɡriːt/) と混同しないようにしましょう。",
+      "example": {
+        "sentence": "You did a great job on the presentation.",
+        "translation": "プレゼンテーション、素晴らしい出来でしたね。",
+        "ipa": "/ju ˈdɪd ə ˈɡreɪt ˈdʒɑːb ɑːn ðə ˌprezənˈteɪʃən/"
+      }
+    },
+    {
+      "id": "w_075",
+      "type": "word",
+      "text": "friend",
+      "pos": "noun",
+      "meaning": "友人",
+      "level": 1,
+      "ipa": {
+        "standard": "/frend/"
+      },
+      "homophones": [],
+      "distractors": [
+        "fried",
+        "trend",
+        "fiend"
+      ],
+      "hint": "ie と書きますが /iː/ ではなく短い /e/ です。",
+      "example": {
+        "sentence": "I met an old friend at the station.",
+        "translation": "駅で昔の友人に会いました。",
+        "ipa": "/aɪ ˈmet ən ˈoʊld ˈfrend æt ðə ˈsteɪʃən/"
+      }
+    },
+    {
+      "id": "w_076",
+      "type": "word",
+      "text": "knife",
+      "pos": "noun",
+      "meaning": "ナイフ / 包丁",
+      "level": 1,
+      "ipa": {
+        "standard": "/naɪf/"
+      },
+      "homophones": [],
+      "distractors": [
+        "life",
+        "wife",
+        "nice"
+      ],
+      "hint": "語頭の k は黙字で /n/ から発音します。複数形 knives では /v/ に濁ります。",
+      "example": {
+        "sentence": "Be careful with that sharp knife.",
+        "translation": "そのよく切れるナイフに気をつけてください。",
+        "ipa": "/bi ˈkerfəl wɪθ ðæt ˈʃɑːrp ˈnaɪf/"
+      }
+    },
+    {
+      "id": "w_077",
+      "type": "word",
+      "text": "write",
+      "pos": "verb",
+      "meaning": "書く",
+      "level": 1,
+      "ipa": {
+        "standard": "/raɪt/"
+      },
+      "homophones": [
+        "right",
+        "rite"
+      ],
+      "distractors": [
+        "white",
+        "rate",
+        "ride"
+      ],
+      "hint": "語頭の w は黙字で、right（正しい・右）とまったく同じ /raɪt/ です。",
+      "example": {
+        "sentence": "Please write your name at the top.",
+        "translation": "一番上に名前を書いてください。",
+        "ipa": "/ˈpliːz ˈraɪt jər ˈneɪm æt ðə ˈtɑːp/"
+      }
+    },
+    {
+      "id": "w_078",
+      "type": "word",
+      "text": "build",
+      "pos": "verb",
+      "meaning": "建てる / 築く",
+      "level": 1,
+      "ipa": {
+        "standard": "/bɪld/"
+      },
+      "homophones": [
+        "billed"
+      ],
+      "distractors": [
+        "bold",
+        "bald",
+        "guild"
+      ],
+      "hint": "スペル中の u は発音しない黙字で、短い /ɪ/ になります。",
+      "example": {
+        "sentence": "They want to build a bridge across the river.",
+        "translation": "彼らは川に橋を架けたいと考えています。",
+        "ipa": "/ðeɪ ˈwɑːnt tə ˈbɪld ə ˈbrɪdʒ əˈkrɔːs ðə ˈrɪvər/"
+      }
+    },
+    {
+      "id": "w_079",
+      "type": "word",
+      "text": "laugh",
+      "pos": "verb",
+      "meaning": "笑う",
+      "level": 1,
+      "ipa": {
+        "standard": "/læf/"
+      },
+      "homophones": [],
+      "distractors": [
+        "love",
+        "leaf",
+        "rough"
+      ],
+      "hint": "アメリカ英語では /læf/ と明るい /æ/ に gh = /f/ が続きます。",
+      "example": {
+        "sentence": "His jokes always make everyone laugh.",
+        "translation": "彼の冗談はいつもみんなを笑わせます。",
+        "ipa": "/hɪz ˈdʒoʊks ˈɔːlweɪz ˈmeɪk ˈevriwʌn ˈlæf/"
+      }
+    },
+    {
+      "id": "w_080",
+      "type": "word",
+      "text": "earth",
+      "pos": "noun",
+      "meaning": "地球 / 土",
+      "level": 1,
+      "ipa": {
+        "standard": "/ɜːrθ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "worth",
+        "birth",
+        "north"
+      ],
+      "hint": "ear は /ɜːr/、語尾は無声音の /θ/ です。worth (/wɜːrθ/) と語頭の子音が異なります。",
+      "example": {
+        "sentence": "The earth orbits around the sun.",
+        "translation": "地球は太陽の周りを公転しています。",
+        "ipa": "/ði ˈɜːrθ ˈɔːrbɪts əˈraʊnd ðə ˈsʌn/"
+      }
+    },
+    {
+      "id": "w_081",
+      "type": "word",
+      "text": "sugar",
+      "pos": "noun",
+      "meaning": "砂糖",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈʃʊɡər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cigar",
+        "singer",
+        "shutter"
+      ],
+      "hint": "語頭の s は /s/ ではなく /ʃ/（シュ）と発音する珍しい例です。sure も同じ型です。",
+      "example": {
+        "sentence": "Do you take sugar in your tea?",
+        "translation": "紅茶に砂糖は入れますか。",
+        "ipa": "/du ju ˈteɪk ˈʃʊɡər ɪn jər ˈtiː/"
+      }
+    },
+    {
+      "id": "w_082",
+      "type": "word",
+      "text": "clothes",
+      "pos": "noun",
+      "meaning": "衣服 / 服",
+      "level": 2,
+      "ipa": {
+        "standard": "/kloʊðz/",
+        "fast": "/kloʊz/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cloth",
+        "close",
+        "clouds"
+      ],
+      "hint": "日常会話では th を落として close（閉める）と同じ /kloʊz/ になることがよくあります。",
+      "example": {
+        "sentence": "I need to pack warm clothes for the trip.",
+        "translation": "旅行のために暖かい服を荷造りする必要があります。",
+        "ipa": "/aɪ ˈniːd tə ˈpæk ˈwɔːrm ˈkloʊðz fər ðə ˈtrɪp/"
+      }
+    },
+    {
+      "id": "w_083",
+      "type": "word",
+      "text": "foreign",
+      "pos": "adjective",
+      "meaning": "外国の / 異質の",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈfɔːrən/"
+      },
+      "homophones": [],
+      "distractors": [
+        "forest",
+        "forget",
+        "former"
+      ],
+      "hint": "g は黙字、後半の ei は弱まって /ən/ になります。",
+      "example": {
+        "sentence": "Learning a foreign language takes patience.",
+        "translation": "外国語を学ぶには忍耐が必要です。",
+        "ipa": "/ˈlɜːrnɪŋ ə ˈfɔːrən ˈlæŋɡwɪdʒ ˈteɪks ˈpeɪʃəns/"
+      }
+    },
+    {
+      "id": "w_084",
+      "type": "word",
+      "text": "mortgage",
+      "pos": "noun",
+      "meaning": "住宅ローン / 抵当",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈmɔːrɡɪdʒ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "package",
+        "message",
+        "garbage"
+      ],
+      "hint": "真ん中の t は発音しない黙字で、2音節 /ˈmɔːrɡɪdʒ/ になります。",
+      "example": {
+        "sentence": "They applied for a thirty-year mortgage.",
+        "translation": "彼らは30年の住宅ローンを申し込みました。",
+        "ipa": "/ðeɪ əˈplaɪd fər ə ˈθɜːrɾi ˈjɪr ˈmɔːrɡɪdʒ/"
+      }
+    },
+    {
+      "id": "w_085",
+      "type": "word",
+      "text": "sword",
+      "pos": "noun",
+      "meaning": "剣 / 刀",
+      "level": 2,
+      "ipa": {
+        "standard": "/sɔːrd/"
+      },
+      "homophones": [
+        "soared"
+      ],
+      "distractors": [
+        "word",
+        "short",
+        "sworn"
+      ],
+      "hint": "w は発音しない黙字で、word (/wɜːrd/) とはまったく異なる /sɔːrd/ です。",
+      "example": {
+        "sentence": "The museum displayed an ancient iron sword.",
+        "translation": "博物館には古代の鉄の剣が展示されていました。",
+        "ipa": "/ðə mjuˈziːəm dɪˈspleɪd ən ˈeɪnʃənt ˈaɪərn ˈsɔːrd/"
+      }
+    },
+    {
+      "id": "w_086",
+      "type": "word",
+      "text": "stomach",
+      "pos": "noun",
+      "meaning": "胃 / お腹",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈstʌmək/"
+      },
+      "homophones": [],
+      "distractors": [
+        "spinach",
+        "sandwich",
+        "summit"
+      ],
+      "hint": "o は /ʌ/、語末の ch は /tʃ/ ではなく /k/ と発音します。",
+      "example": {
+        "sentence": "My stomach feels much better now.",
+        "translation": "今はお腹の調子がずっと良くなりました。",
+        "ipa": "/maɪ ˈstʌmək ˈfiːlz ˈmʌtʃ ˈbeɾər ˈnaʊ/"
+      }
+    },
+    {
+      "id": "w_087",
+      "type": "word",
+      "text": "tongue",
+      "pos": "noun",
+      "meaning": "舌 / 言語",
+      "level": 2,
+      "ipa": {
+        "standard": "/tʌŋ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "tone",
+        "tune",
+        "long"
+      ],
+      "hint": "o は /ʌ/、語末の gue は鼻音 /ŋ/ のみで u と e は黙字です。",
+      "example": {
+        "sentence": "Japanese is her native tongue.",
+        "translation": "日本語は彼女の母語です。",
+        "ipa": "/ˌdʒæpəˈniːz ɪz hər ˈneɪɾɪv ˈtʌŋ/"
+      }
+    },
+    {
+      "id": "w_088",
+      "type": "word",
+      "text": "cough",
+      "pos": "noun",
+      "meaning": "咳（せき）",
+      "level": 2,
+      "ipa": {
+        "standard": "/kɔːf/"
+      },
+      "homophones": [],
+      "distractors": [
+        "tough",
+        "though",
+        "coffee"
+      ],
+      "hint": "ough が /ɔːf/ になるパターンです。tough (/tʌf/) や though (/ðoʊ/) との違いに注意。",
+      "example": {
+        "sentence": "He has had a bad cough since Monday.",
+        "translation": "彼は月曜日からひどい咳が出ています。",
+        "ipa": "/hi hæz ˈhæd ə ˈbæd ˈkɔːf sɪns ˈmʌndeɪ/"
+      }
+    },
+    {
+      "id": "w_089",
+      "type": "word",
+      "text": "though",
+      "pos": "adverb",
+      "meaning": "〜だけれども / でも",
+      "level": 2,
+      "ipa": {
+        "standard": "/ðoʊ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "thought",
+        "through",
+        "tough"
+      ],
+      "hint": "有声の /ð/ で始まり、gh は黙字で二重母音 /oʊ/ になります。thought (/θɔːt/) と混同注意。",
+      "example": {
+        "sentence": "It was cold, though the sun was shining.",
+        "translation": "太陽は出ていましたが、寒かったです。",
+        "ipa": "/ɪt wəz ˈkoʊld ˈðoʊ ðə ˈsʌn wəz ˈʃaɪnɪŋ/"
+      }
+    },
+    {
+      "id": "w_090",
+      "type": "word",
+      "text": "tough",
+      "pos": "adjective",
+      "meaning": "厳しい / 頑丈な",
+      "level": 2,
+      "ipa": {
+        "standard": "/tʌf/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cough",
+        "though",
+        "touch"
+      ],
+      "hint": "ough が /ʌf/ になるパターンです。rough / enough も同じ仲間です。",
+      "example": {
+        "sentence": "That was a tough decision to make.",
+        "translation": "それは下すのが難しい決断でした。",
+        "ipa": "/ðæt wəz ə ˈtʌf dɪˈsɪʒən tə ˈmeɪk/"
+      }
+    },
+    {
+      "id": "w_091",
+      "type": "word",
+      "text": "schedule",
+      "pos": "noun",
+      "meaning": "予定 / スケジュール",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈskedʒuːl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "school",
+        "sketch",
+        "scholar"
+      ],
+      "hint": "アメリカ英語では sch を /sk/、du を /dʒuː/ と発音します（英音は /ˈʃedjuːl/）。",
+      "example": {
+        "sentence": "Everything is running right on schedule.",
+        "translation": "すべて予定通りに進んでいます。",
+        "ipa": "/ˈevriθɪŋ ɪz ˈrʌnɪŋ ˈraɪt ɑːn ˈskedʒuːl/"
+      }
+    },
+    {
+      "id": "w_092",
+      "type": "word",
+      "text": "cupboard",
+      "pos": "noun",
+      "meaning": "食器棚",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈkʌbərd/"
+      },
+      "homophones": [],
+      "distractors": [
+        "keyboard",
+        "cardboard",
+        "clipboard"
+      ],
+      "hint": "cup + board ですが p は黙字になり、b の後ろも /bərd/ と弱まります。",
+      "example": {
+        "sentence": "The plates are in the kitchen cupboard.",
+        "translation": "お皿はキッチンの食器棚に入っています。",
+        "ipa": "/ðə ˈpleɪts ɑːr ɪn ðə ˈkɪtʃən ˈkʌbərd/"
+      }
+    },
+    {
+      "id": "w_093",
+      "type": "word",
+      "text": "plumber",
+      "pos": "noun",
+      "meaning": "配管工",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈplʌmər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "number",
+        "lumber",
+        "summer"
+      ],
+      "hint": "climb や thumb と同様に mb の b は発音しない黙字です。",
+      "example": {
+        "sentence": "We called a plumber to fix the sink.",
+        "translation": "シンクを修理するために配管工を呼びました。",
+        "ipa": "/wi ˈkɔːld ə ˈplʌmər tə ˈfɪks ðə ˈsɪŋk/"
+      }
+    },
+    {
+      "id": "w_094",
+      "type": "word",
+      "text": "rhythm",
+      "pos": "noun",
+      "meaning": "リズム / 律動",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈrɪðəm/"
+      },
+      "homophones": [],
+      "distractors": [
+        "rhyme",
+        "reason",
+        "ribbon"
+      ],
+      "hint": "最初の h は黙字、th は有声音の /ð/ になります。母音字が y だけでも2音節です。",
+      "example": {
+        "sentence": "This song has a very catchy rhythm.",
+        "translation": "この曲はとても覚えやすいリズムを持っています。",
+        "ipa": "/ðɪs ˈsɔːŋ hæz ə ˈveri ˈkætʃi ˈrɪðəm/"
+      }
+    },
+    {
+      "id": "w_095",
+      "type": "word",
+      "text": "circuit",
+      "pos": "noun",
+      "meaning": "回路 / サーキット",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈsɜːrkət/"
+      },
+      "homophones": [],
+      "distractors": [
+        "circle",
+        "circus",
+        "biscuit"
+      ],
+      "hint": "後半の ui は二重母音ではなく弱母音 /ə/（または /ɪ/）で「サーキット」になります。",
+      "example": {
+        "sentence": "An electrical circuit needs a power source.",
+        "translation": "電気回路には電源が必要です。",
+        "ipa": "/æn ɪˈlektrɪkəl ˈsɜːrkət ˈniːdz ə ˈpaʊər ˈsɔːrs/"
+      }
+    },
+    {
+      "id": "w_096",
+      "type": "word",
+      "text": "biscuit",
+      "pos": "noun",
+      "meaning": "ビスケット",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈbɪskət/"
+      },
+      "homophones": [],
+      "distractors": [
+        "basket",
+        "bucket",
+        "circuit"
+      ],
+      "hint": "c の後ろの u は発音しない黙字で、後半は /kət/ と弱くなります。",
+      "example": {
+        "sentence": "She had a warm biscuit with butter.",
+        "translation": "彼女はバターを塗った温かいビスケットを食べました。",
+        "ipa": "/ʃi ˈhæd ə ˈwɔːrm ˈbɪskət wɪθ ˈbʌɾər/"
+      }
+    },
+    {
+      "id": "w_097",
+      "type": "word",
+      "text": "guitar",
+      "pos": "noun",
+      "meaning": "ギター",
+      "level": 2,
+      "ipa": {
+        "standard": "/ɡɪˈtɑːr/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cigar",
+        "gather",
+        "glitter"
+      ],
+      "hint": "gu は硬い /ɡ/ で u は黙字です。強勢は後ろの /ˈtɑːr/ にあります。",
+      "example": {
+        "sentence": "He started playing the guitar in high school.",
+        "translation": "彼は高校時代にギターを弾き始めました。",
+        "ipa": "/hi ˈstɑːrɾəd ˈpleɪɪŋ ðə ɡɪˈtɑːr ɪn ˈhaɪ ˈskuːl/"
+      }
+    },
+    {
+      "id": "w_098",
+      "type": "word",
+      "text": "guarantee",
+      "pos": "noun",
+      "meaning": "保証 / 保証書",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˌɡerənˈtiː/"
+      },
+      "homophones": [],
+      "distractors": [
+        "gallery",
+        "gravity",
+        "guardian"
+      ],
+      "hint": "guitar と同じく gu の u は発音しません。主強勢は最後の -tee に置きます。",
+      "example": {
+        "sentence": "The product comes with a two-year guarantee.",
+        "translation": "その製品には2年間の保証が付いています。",
+        "ipa": "/ðə ˈprɑːdʌkt ˈkʌmz wɪθ ə ˈtuː ˈjɪr ˌɡerənˈtiː/"
+      }
+    },
+    {
+      "id": "w_099",
+      "type": "word",
+      "text": "bourgeois",
+      "pos": "adjective",
+      "meaning": "中産階級の / ブルジョワの",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈbʊrʒwɑː/"
+      },
+      "homophones": [],
+      "distractors": [
+        "gorgeous",
+        "courageous",
+        "baroque"
+      ],
+      "hint": "フランス語由来で、geo は /ʒwɑː/、語末の s は黙字になります。",
+      "example": {
+        "sentence": "The novel satirizes bourgeois values.",
+        "translation": "その小説は中産階級の価値観を風刺しています。",
+        "ipa": "/ðə ˈnɑːvəl ˈsætəraɪzəz ˈbʊrʒwɑː ˈvæljuːz/"
+      }
+    },
+    {
+      "id": "w_100",
+      "type": "word",
+      "text": "camouflage",
+      "pos": "noun",
+      "meaning": "カモフラージュ / 迷彩",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈkæməflɑːʒ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "collage",
+        "mirage",
+        "sabotage"
+      ],
+      "hint": "語末の -age は /ɪdʒ/ ではなくフランス語風の /ɑːʒ/（アージュ）になります。",
+      "example": {
+        "sentence": "Some insects use green leaves as camouflage.",
+        "translation": "一部の昆虫は緑の葉をカモフラージュとして使います。",
+        "ipa": "/ˈsʌm ˈɪnsekts ˈjuːz ˈɡriːn ˈliːvz æz ˈkæməflɑːʒ/"
+      }
+    },
+    {
+      "id": "w_101",
+      "type": "word",
+      "text": "chassis",
+      "pos": "noun",
+      "meaning": "車台 / シャーシ",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈtʃæsi/"
+      },
+      "homophones": [],
+      "distractors": [
+        "classic",
+        "chasm",
+        "chaos"
+      ],
+      "hint": "フランス語由来で語末の s は黙字です。アメリカ英語では語頭を /tʃ/ または /ʃ/ で発音します。",
+      "example": {
+        "sentence": "The mechanic inspected the car's chassis.",
+        "translation": "整備士が車の車台を点検しました。",
+        "ipa": "/ðə məˈkænɪk ɪnˈspektəd ðə ˈkɑːrz ˈtʃæsi/"
+      }
+    },
+    {
+      "id": "w_102",
+      "type": "word",
+      "text": "conscience",
+      "pos": "noun",
+      "meaning": "良心",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈkɑːnʃəns/"
+      },
+      "homophones": [],
+      "distractors": [
+        "conscious",
+        "science",
+        "consent"
+      ],
+      "hint": "science と綴りが似ていますが /saɪ/ ではなく /ʃəns/（コンシャンス）と発音します。",
+      "example": {
+        "sentence": "He acted according to his own conscience.",
+        "translation": "彼は自分自身の良心に従って行動しました。",
+        "ipa": "/hi ˈæktəd əˈkɔːrdɪŋ tu hɪz ˈoʊn ˈkɑːnʃəns/"
+      }
+    },
+    {
+      "id": "w_103",
+      "type": "word",
+      "text": "conscious",
+      "pos": "adjective",
+      "meaning": "意識している / 自覚している",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈkɑːnʃəs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "conscience",
+        "cautious",
+        "anxious"
+      ],
+      "hint": "名詞 conscience (/ˈkɑːnʃəns/) と n の有無で対になります。",
+      "example": {
+        "sentence": "Consumers are becoming more health conscious.",
+        "translation": "消費者はますます健康を意識するようになっています。",
+        "ipa": "/kənˈsuːmərz ɑːr bɪˈkʌmɪŋ ˈmɔːr ˈhelθ ˈkɑːnʃəs/"
+      }
+    },
+    {
+      "id": "w_104",
+      "type": "word",
+      "text": "draught",
+      "pos": "noun",
+      "meaning": "すきま風 / 生ビール（英綴り）",
+      "level": 3,
+      "ipa": {
+        "standard": "/dræft/"
+      },
+      "homophones": [
+        "draft"
+      ],
+      "distractors": [
+        "drought",
+        "doubt",
+        "drift"
+      ],
+      "hint": "draft と同音の /dræft/ です。drought（干ばつ /draʊt/）と綴り・発音とも混同注意。",
+      "example": {
+        "sentence": "I felt a cold draught near the door.",
+        "translation": "ドアの近くで冷たいすきま風を感じました。",
+        "ipa": "/aɪ ˈfelt ə ˈkoʊld ˈdræft ˈnɪr ðə ˈdɔːr/"
+      }
+    },
+    {
+      "id": "w_105",
+      "type": "word",
+      "text": "drought",
+      "pos": "noun",
+      "meaning": "干ばつ / 日照り",
+      "level": 3,
+      "ipa": {
+        "standard": "/draʊt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "draught",
+        "doubt",
+        "shout"
+      ],
+      "hint": "ough は /aʊ/、gh は黙字で /draʊt/ になります。draught (/dræft/) とは別語です。",
+      "example": {
+        "sentence": "The region suffered from a severe drought.",
+        "translation": "その地域は深刻な干ばつに見舞われました。",
+        "ipa": "/ðə ˈriːdʒən ˈsʌfərd frəm ə sɪˈvɪr ˈdraʊt/"
+      }
+    },
+    {
+      "id": "w_106",
+      "type": "word",
+      "text": "entrepreneur",
+      "pos": "noun",
+      "meaning": "起業家",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˌɑːntrəprəˈnɜːr/"
+      },
+      "homophones": [],
+      "distractors": [
+        "interpreter",
+        "engineer",
+        "enterprise"
+      ],
+      "hint": "フランス語由来で、語頭は /ɑːn/、語末は /ˈnɜːr/ に主強勢があります。",
+      "example": {
+        "sentence": "She became a successful tech entrepreneur.",
+        "translation": "彼女は成功したIT起業家になりました。",
+        "ipa": "/ʃi bɪˈkeɪm ə səkˈsesfəl ˈtek ˌɑːntrəprəˈnɜːr/"
+      }
+    },
+    {
+      "id": "w_107",
+      "type": "word",
+      "text": "fatigue",
+      "pos": "noun",
+      "meaning": "疲労 / 倦怠感",
+      "level": 3,
+      "ipa": {
+        "standard": "/fəˈtiːɡ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "figure",
+        "league",
+        "intrigue"
+      ],
+      "hint": "第2音節に強勢があり、-igue は /iːɡ/（ティグではなくティーグ）と発音します。",
+      "example": {
+        "sentence": "Driver fatigue is a major cause of accidents.",
+        "translation": "運転手の疲労は事故の大きな原因です。",
+        "ipa": "/ˈdraɪvər fəˈtiːɡ ɪz ə ˈmeɪdʒər ˈkɔːz əv ˈæksɪdənts/"
+      }
+    },
+    {
+      "id": "w_108",
+      "type": "word",
+      "text": "faux",
+      "pos": "adjective",
+      "meaning": "偽の / イミテーションの",
+      "level": 3,
+      "ipa": {
+        "standard": "/foʊ/"
+      },
+      "homophones": [
+        "foe"
+      ],
+      "distractors": [
+        "fox",
+        "few",
+        "fall"
+      ],
+      "hint": "フランス語由来で x は黙字、au は /oʊ/ となり foe（敵）と同音です。",
+      "example": {
+        "sentence": "This bag is made of faux leather.",
+        "translation": "このバッグは合成皮革（フェイクレザー）製です。",
+        "ipa": "/ðɪs ˈbæɡ ɪz ˈmeɪd əv ˈfoʊ ˈleðər/"
+      }
+    },
+    {
+      "id": "w_109",
+      "type": "word",
+      "text": "heir",
+      "pos": "noun",
+      "meaning": "相続人 / 後継者",
+      "level": 3,
+      "ipa": {
+        "standard": "/er/"
+      },
+      "homophones": [
+        "air",
+        "ere"
+      ],
+      "distractors": [
+        "hair",
+        "here",
+        "her"
+      ],
+      "hint": "語頭の h は黙字のため、air（空気）と完全に同音の /er/ です。",
+      "example": {
+        "sentence": "He is the sole heir to the family fortune.",
+        "translation": "彼は一族の財産の唯一の相続人です。",
+        "ipa": "/hi ɪz ðə ˈsoʊl ˈer tə ðə ˈfæmli ˈfɔːrtʃən/"
+      }
+    },
+    {
+      "id": "w_110",
+      "type": "word",
+      "text": "liaison",
+      "pos": "noun",
+      "meaning": "連絡係 / 連携（音声の連結）",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈliːəzɑːn/",
+        "fast": "/liˈeɪzɑːn/"
+      },
+      "homophones": [],
+      "distractors": [
+        "lesson",
+        "reason",
+        "horizon"
+      ],
+      "hint": "フランス語由来で、3音節 /ˈliːəzɑːn/ または /liˈeɪzɑːn/ と発音します。",
+      "example": {
+        "sentence": "She acts as a liaison between the two teams.",
+        "translation": "彼女は2つのチーム間の連絡係を務めています。",
+        "ipa": "/ʃi ˈækts æz ə ˈliːəzɑːn bɪˈtwiːn ðə ˈtuː ˈtiːmz/"
+      }
+    },
+    {
+      "id": "w_111",
+      "type": "word",
+      "text": "lingerie",
+      "pos": "noun",
+      "meaning": "女性用下着 / ランジェリー",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˌlɑːnʒəˈreɪ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "laundry",
+        "library",
+        "luxury"
+      ],
+      "hint": "フランス語由来の影響で、アメリカ英語では /ˌlɑːnʒəˈreɪ/ のように発音されます。",
+      "example": {
+        "sentence": "The department store opened a new lingerie section.",
+        "translation": "その百貨店は新しいランジェリー売り場を開設しました。",
+        "ipa": "/ðə dɪˈpɑːrtmənt ˈstɔːr ˈoʊpənd ə ˈnuː ˌlɑːnʒəˈreɪ ˈsekʃən/"
+      }
+    },
+    {
+      "id": "w_112",
+      "type": "word",
+      "text": "niche",
+      "pos": "noun",
+      "meaning": "隙間 / ニッチ市場",
+      "level": 3,
+      "ipa": {
+        "standard": "/niːʃ/",
+        "fast": "/nɪtʃ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "nice",
+        "niece",
+        "itch"
+      ],
+      "hint": "フランス語風の /niːʃ/ が標準的ですが、アメリカ英語では /nɪtʃ/ も使われます。",
+      "example": {
+        "sentence": "The startup found a profitable niche market.",
+        "translation": "そのスタートアップは収益性の高いニッチ市場を見つけました。",
+        "ipa": "/ðə ˈstɑːrtʌp ˈfaʊnd ə ˈprɑːfɪɾəbəl ˈniːʃ ˈmɑːrkət/"
+      }
+    },
+    {
+      "id": "w_113",
+      "type": "word",
+      "text": "pseudonym",
+      "pos": "noun",
+      "meaning": "ペンネーム / 偽名",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈsuːdənɪm/"
+      },
+      "homophones": [],
+      "distractors": [
+        "synonym",
+        "antonym",
+        "acronym"
+      ],
+      "hint": "語頭の p は黙字で /s/ から発音します。eu は /uː/ になります。",
+      "example": {
+        "sentence": "The author published her first novel under a pseudonym.",
+        "translation": "その作家はペンネームで処女作を出版しました。",
+        "ipa": "/ði ˈɔːθər ˈpʌblɪʃt hər ˈfɜːrst ˈnɑːvəl ˈʌndər ə ˈsuːdənɪm/"
+      }
+    },
+    {
+      "id": "w_114",
+      "type": "word",
+      "text": "quinoa",
+      "pos": "noun",
+      "meaning": "キヌア",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˈkiːnwɑː/"
+      },
+      "homophones": [],
+      "distractors": [
+        "koala",
+        "kimono",
+        "cinema"
+      ],
+      "hint": "qu は /k/、inoa は /iːnwɑː/ と発音し「キーンワー」に近い音になります。",
+      "example": {
+        "sentence": "Quinoa is often used as a healthy grain.",
+        "translation": "キヌアはヘルシーな穀物としてよく使われます。",
+        "ipa": "/ˈkiːnwɑː ɪz ˈɔːfən ˈjuːzd æz ə ˈhelθi ˈɡreɪn/"
+      }
+    },
+    {
+      "id": "w_115",
+      "type": "word",
+      "text": "silhouette",
+      "pos": "noun",
+      "meaning": "シルエット / 輪郭",
+      "level": 3,
+      "ipa": {
+        "standard": "/ˌsɪluˈet/"
+      },
+      "homophones": [],
+      "distractors": [
+        "cigarette",
+        "etiquette",
+        "souvenir"
+      ],
+      "hint": "h は黙字で、第3音節 -ette に主強勢があります。",
+      "example": {
+        "sentence": "We saw the silhouette of the mountain at sunset.",
+        "translation": "日没時に山のシルエットが見えました。",
+        "ipa": "/wi ˈsɔː ðə ˌsɪluˈet əv ðə ˈmaʊntən æt ˈsʌnset/"
+      }
+    },
+    {
+      "id": "p_016",
+      "type": "phrase",
+      "text": "a lot of",
+      "pos": "phrase",
+      "meaning": "たくさんの〜",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/eɪ lɑːt ɑːv/",
+        "standard": "/ə lɑːɾəv/",
+        "fast": "/ə lɑːɾə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "flapping",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "a bit of",
+        "a part of",
+        "a list of"
+      ],
+      "hint": "lot の /t/ が次の of と連結して弾き音 /ɾ/ になり、高速会話では of の /v/ も脱落します。",
+      "example": {
+        "sentence": "We have a lot of work to finish today.",
+        "translation": "今日は終わらせるべき仕事がたくさんあります。",
+        "ipa": "/wi ˈhæv ə ˈlɑːɾəv ˈwɜːrk tə ˈfɪnɪʃ təˈdeɪ/"
+      }
+    },
+    {
+      "id": "p_017",
+      "type": "phrase",
+      "text": "sort of",
+      "pos": "phrase",
+      "meaning": "ある意味 / ちょっとそんな感じ",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/sɔːrt ɑːv/",
+        "standard": "/sɔːrɾəv/",
+        "fast": "/sɔːrə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "flapping",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "part of",
+        "short of",
+        "full of"
+      ],
+      "hint": "sort の /t/ と of が連結し /ɾəv/ になります。口語では sorta (/ˈsɔːrɾə/) のように短縮されます。",
+      "example": {
+        "sentence": "I sort of expected that to happen.",
+        "translation": "そうなるだろうとある程度予想していました。",
+        "ipa": "/aɪ ˈsɔːrɾəv ɪkˈspektəd ˈðæt tə ˈhæpən/"
+      }
+    },
+    {
+      "id": "p_018",
+      "type": "phrase",
+      "text": "get it",
+      "pos": "verb phrase",
+      "meaning": "理解する / 手に入れる",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɡet ɪt/",
+        "standard": "/ɡeɾɪt/",
+        "fast": "/ɡeɾɪ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "got it",
+        "take it",
+        "let it"
+      ],
+      "hint": "get の語末 /t/ が母音 /ɪ/ に挟まれて弾き音 /ɾ/ に変化し「ゲリッ」のように聞こえます。",
+      "example": {
+        "sentence": "Oh, now I get it!",
+        "translation": "ああ、今わかりました！",
+        "ipa": "/ˈoʊ ˈnaʊ aɪ ˈɡeɾɪt/"
+      }
+    },
+    {
+      "id": "p_019",
+      "type": "phrase",
+      "text": "got it",
+      "pos": "verb phrase",
+      "meaning": "了解した / 分かった",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɡɑːt ɪt/",
+        "standard": "/ɡɑːɾɪt/",
+        "fast": "/ɡɑːɾɪ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "get it",
+        "forgot it",
+        "bought it"
+      ],
+      "hint": "get it と同様に /t/ が弾き音 /ɾ/ になり「ガリッ」のように発音されます。",
+      "example": {
+        "sentence": "Got it, I will send the file right now.",
+        "translation": "了解です、今すぐファイルを送ります。",
+        "ipa": "/ˈɡɑːɾɪt aɪ wɪl ˈsend ðə ˈfaɪl ˈraɪt ˈnaʊ/"
+      }
+    },
+    {
+      "id": "p_020",
+      "type": "phrase",
+      "text": "put it on",
+      "pos": "verb phrase",
+      "meaning": "身につける / 着る",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/pʊt ɪt ɑːn/",
+        "standard": "/pʊɾɪɾɑːn/",
+        "fast": "/pʊɾɪɾən/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "put it off",
+        "take it on",
+        "turn it on"
+      ],
+      "hint": "put と it の両方の /t/ が母音に挟まれ、2連続で弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "It's chilly outside, so put it on.",
+        "translation": "外は肌寒いので、それを着てください。",
+        "ipa": "/ɪts ˈtʃɪli ˌaʊtˈsaɪd soʊ ˈpʊɾɪɾɑːn/"
+      }
+    },
+    {
+      "id": "p_021",
+      "type": "phrase",
+      "text": "take it easy",
+      "pos": "verb phrase",
+      "meaning": "気楽にやる / 落ち着く",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/teɪk ɪt iːzi/",
+        "standard": "/teɪkɪɾiːzi/",
+        "fast": "/teɪkɪɾiːz/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "make it easy",
+        "keep it simple",
+        "take a break"
+      ],
+      "hint": "take と it が連結し、さらに it の /t/ が easy の /iː/ とつながって弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "Just take it easy and rest this weekend.",
+        "translation": "今週末は気楽にしてゆっくり休んでください。",
+        "ipa": "/dʒʌst ˈteɪkɪɾiːzi ænd ˈrest ðɪs ˈwiːkend/"
+      }
+    },
+    {
+      "id": "p_022",
+      "type": "phrase",
+      "text": "come on",
+      "pos": "verb phrase",
+      "meaning": "さあ / お願いだから / まさか",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/kʌm ɑːn/",
+        "standard": "/kʌmɑːn/",
+        "fast": "/kəmɑːn/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "come in",
+        "go on",
+        "move on"
+      ],
+      "hint": "come の /m/ と on の /ɑː/ が連結し、速く言うと最初の母音が /ə/ に弱まります。",
+      "example": {
+        "sentence": "Come on, we are going to be late!",
+        "translation": "さあ急いで、遅刻しちゃうよ！",
+        "ipa": "/kʌˈmɑːn wi ɑːr ˈɡoʊɪŋ tə bi ˈleɪt/"
+      }
+    },
+    {
+      "id": "p_023",
+      "type": "phrase",
+      "text": "look at",
+      "pos": "verb phrase",
+      "meaning": "〜を見る",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/lʊk æt/",
+        "standard": "/lʊkət/",
+        "fast": "/lʊkə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "look for",
+        "look up",
+        "look in"
+      ],
+      "hint": "at が弱形 /ət/ になって look の /k/ と連結します。後ろに子音が続くと /t/ も脱落しがちです。",
+      "example": {
+        "sentence": "Look at that sunset over the ocean.",
+        "translation": "海の上のあの夕日を見てください。",
+        "ipa": "/ˈlʊkət ðæt ˈsʌnset ˈoʊvər ði ˈoʊʃən/"
+      }
+    },
+    {
+      "id": "p_024",
+      "type": "phrase",
+      "text": "turn it off",
+      "pos": "verb phrase",
+      "meaning": "（電源や光を）消す",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/tɜːrn ɪt ɔːf/",
+        "standard": "/tɜːrnɪɾɔːf/",
+        "fast": "/tɜːrnɪɾəf/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "turn it on",
+        "take it off",
+        "put it off"
+      ],
+      "hint": "turn の /n/ と it がつながり、it の /t/ が off の前で弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "Don't forget to turn it off before leaving.",
+        "translation": "出る前にそれを消すのを忘れないでください。",
+        "ipa": "/ˈdoʊnt fərˈɡet tə ˈtɜːrnɪɾɔːf bɪˈfɔːr ˈliːvɪŋ/"
+      }
+    },
+    {
+      "id": "p_025",
+      "type": "phrase",
+      "text": "pick it up",
+      "pos": "verb phrase",
+      "meaning": "拾う / 迎えに行く",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/pɪk ɪt ʌp/",
+        "standard": "/pɪkɪɾʌp/",
+        "fast": "/pɪkɪɾəp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "put it up",
+        "pack it up",
+        "pick it out"
+      ],
+      "hint": "pick の /k/ と it が連結し、it の /t/ が up の前で弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "Could you pick it up on your way home?",
+        "translation": "帰り道にそれを取ってきてもらえますか。",
+        "ipa": "/kʊd ju ˈpɪkɪɾʌp ɑːn jər ˈweɪ ˈhoʊm/"
+      }
+    },
+    {
+      "id": "p_026",
+      "type": "phrase",
+      "text": "what about",
+      "pos": "phrase",
+      "meaning": "〜はどうですか",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/wʌt əbaʊt/",
+        "standard": "/wʌɾəbaʊt/",
+        "fast": "/wʌɾəbaʊ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "how about",
+        "talk about",
+        "think about"
+      ],
+      "hint": "what の /t/ が about の曖昧母音 /ə/ に挟まれて弾き音 /ɾ/ になり「ワラバウト」とつながります。",
+      "example": {
+        "sentence": "What about meeting at three o'clock?",
+        "translation": "3時に会うのはどうですか。",
+        "ipa": "/ˈwʌɾəbaʊt ˈmiːɾɪŋ æt ˈθriː əˈklɑːk/"
+      }
+    },
+    {
+      "id": "p_027",
+      "type": "phrase",
+      "text": "how are you",
+      "pos": "clause",
+      "meaning": "お元気ですか",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/haʊ ɑːr juː/",
+        "standard": "/haʊ ər jə/",
+        "fast": "/haʊərjə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "who are you",
+        "where are you",
+        "how old are you"
+      ],
+      "hint": "are が弱形 /ər/、you が /jə/ になり、全体がひと続きに連結します。",
+      "example": {
+        "sentence": "Hi Ken, how are you doing today?",
+        "translation": "やあケン、今日の調子はどうですか。",
+        "ipa": "/ˈhaɪ ˈken ˈhaʊ ər jə ˈduːɪŋ təˈdeɪ/"
+      }
+    },
+    {
+      "id": "p_028",
+      "type": "phrase",
+      "text": "nice to meet you",
+      "pos": "clause",
+      "meaning": "はじめまして",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/naɪs tuː miːt juː/",
+        "standard": "/naɪs tə miːtʃu/",
+        "fast": "/naɪs tə miːtʃə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "assimilation"
+      ],
+      "homophones": [],
+      "distractors": [
+        "good to see you",
+        "glad to help you",
+        "nice to know you"
+      ],
+      "hint": "to が弱形 /tə/ になり、meet の /t/ と you の /j/ が同化して /tʃ/（チュ）に変わります。",
+      "example": {
+        "sentence": "It's very nice to meet you in person.",
+        "translation": "直接お会いできてとても嬉しいです。",
+        "ipa": "/ɪts ˈveri ˈnaɪs tə ˈmiːtʃu ɪn ˈpɜːrsən/"
+      }
+    },
+    {
+      "id": "p_029",
+      "type": "phrase",
+      "text": "see you later",
+      "pos": "clause",
+      "meaning": "またあとで",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/siː juː leɪtər/",
+        "standard": "/siː jə leɪɾər/",
+        "fast": "/siːə leɪɾər/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "see you soon",
+        "talk to you later",
+        "call you later"
+      ],
+      "hint": "you が弱形 /jə/ になり、later の t が弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "I have to run now, see you later!",
+        "translation": "もう行かなきゃ、またあとでね！",
+        "ipa": "/aɪ ˈhæv tə ˈrʌn ˈnaʊ ˈsiː jə ˈleɪɾər/"
+      }
+    },
+    {
+      "id": "p_030",
+      "type": "phrase",
+      "text": "thank you",
+      "pos": "clause",
+      "meaning": "ありがとう",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/θæŋk juː/",
+        "standard": "/θæŋkju/",
+        "fast": "/θæŋkjə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "excuse me",
+        "I am sorry",
+        "no problem"
+      ],
+      "hint": "thank の /k/ と you の /j/ が滑らかに連結し、you は /ju/ や /jə/ に弱まります。",
+      "example": {
+        "sentence": "Thank you so much for your help.",
+        "translation": "助けてくれて本当にありがとうございます。",
+        "ipa": "/ˈθæŋkju ˈsoʊ ˈmʌtʃ fər jər ˈhelp/"
+      }
+    },
+    {
+      "id": "p_031",
+      "type": "phrase",
+      "text": "for a while",
+      "pos": "phrase",
+      "meaning": "しばらくの間",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/fɔːr eɪ waɪl/",
+        "standard": "/fərə waɪl/",
+        "fast": "/frə waɪl/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "in a while",
+        "after a while",
+        "once in a while"
+      ],
+      "hint": "for と a がともに弱形になり /fərə/ と連結します。高速会話では /frə/ まで縮みます。",
+      "example": {
+        "sentence": "Let's sit here and talk for a while.",
+        "translation": "ここに座ってしばらく話しましょう。",
+        "ipa": "/ˈlets ˈsɪt ˈhɪr ænd ˈtɔːk fərə ˈwaɪl/"
+      }
+    },
+    {
+      "id": "p_032",
+      "type": "phrase",
+      "text": "in front of",
+      "pos": "phrase",
+      "meaning": "〜の前に",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɪn frʌnt ɑːv/",
+        "standard": "/ɪn frʌnəv/",
+        "fast": "/ɪn frʌnə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "next to",
+        "behind",
+        "on top of"
+      ],
+      "hint": "front の語末 /t/ が nt のあとで脱落し、of が弱形 /əv/ で連結します。",
+      "example": {
+        "sentence": "Meet me in front of the main entrance.",
+        "translation": "正面玄関の前で会いましょう。",
+        "ipa": "/ˈmiːt mi ɪn ˈfrʌnəv ðə ˈmeɪn ˈentrəns/"
+      }
+    },
+    {
+      "id": "p_033",
+      "type": "phrase",
+      "text": "would you",
+      "pos": "phrase",
+      "meaning": "〜していただけますか",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/wʊd juː/",
+        "standard": "/wʊdʒu/",
+        "fast": "/wʊdʒə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "could you",
+        "should you",
+        "did you"
+      ],
+      "hint": "would の /d/ と you の /j/ が同化して /dʒ/（ジュ）に変化します。",
+      "example": {
+        "sentence": "Would you mind closing the door?",
+        "translation": "ドアを閉めていただけますか。",
+        "ipa": "/wʊdʒu ˈmaɪnd ˈkloʊzɪŋ ðə ˈdɔːr/"
+      }
+    },
+    {
+      "id": "p_034",
+      "type": "phrase",
+      "text": "could you",
+      "pos": "phrase",
+      "meaning": "〜できますか / してもらえますか",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/kʊd juː/",
+        "standard": "/kʊdʒu/",
+        "fast": "/kʊdʒə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "would you",
+        "should you",
+        "can you"
+      ],
+      "hint": "could の /d/ と you の /j/ が同化して /kʊdʒu/・/kʊdʒə/ になります。",
+      "example": {
+        "sentence": "Could you repeat that one more time?",
+        "translation": "もう一度言っていただけますか。",
+        "ipa": "/kʊdʒu rɪˈpiːt ðæt ˈwʌn ˈmɔːr ˈtaɪm/"
+      }
+    },
+    {
+      "id": "p_035",
+      "type": "phrase",
+      "text": "don't you",
+      "pos": "phrase",
+      "meaning": "〜しないのですか / 〜ですよね",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/doʊnt juː/",
+        "standard": "/doʊntʃu/",
+        "fast": "/doʊntʃə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "didn't you",
+        "won't you",
+        "can't you"
+      ],
+      "hint": "don't の /t/ と you の /j/ が同化して /tʃ/（チュ）に変わります。",
+      "example": {
+        "sentence": "Don't you think that's a little expensive?",
+        "translation": "それは少し高いと思いませんか。",
+        "ipa": "/ˈdoʊntʃu ˈθɪŋk ðæts ə ˈlɪɾəl ɪkˈspensɪv/"
+      }
+    },
+    {
+      "id": "p_036",
+      "type": "phrase",
+      "text": "won't you",
+      "pos": "phrase",
+      "meaning": "〜しませんか / 〜してくれませんか",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/woʊnt juː/",
+        "standard": "/woʊntʃu/",
+        "fast": "/woʊntʃə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "don't you",
+        "want you",
+        "wouldn't you"
+      ],
+      "hint": "/t/ + /j/ の同化で「ウォウンチュ」のように発音されます。",
+      "example": {
+        "sentence": "Won't you join us for dinner tonight?",
+        "translation": "今夜、私たちと一緒に夕食をいかがですか。",
+        "ipa": "/ˈwoʊntʃu ˈdʒɔɪn ʌs fər ˈdɪnər təˈnaɪt/"
+      }
+    },
+    {
+      "id": "p_037",
+      "type": "phrase",
+      "text": "can't you",
+      "pos": "phrase",
+      "meaning": "〜できないのですか",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/kænt juː/",
+        "standard": "/kæntʃu/",
+        "fast": "/kæntʃə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "don't you",
+        "couldn't you",
+        "can you"
+      ],
+      "hint": "can't の /t/ と you の /j/ が結びついて /tʃ/ に同化します。",
+      "example": {
+        "sentence": "Can't you stay just a few more minutes?",
+        "translation": "あと数分だけ残れませんか。",
+        "ipa": "/ˈkæntʃu ˈsteɪ dʒʌst ə ˈfjuː ˈmɔːr ˈmɪnəts/"
+      }
+    },
+    {
+      "id": "p_038",
+      "type": "phrase",
+      "text": "used to",
+      "pos": "verb phrase",
+      "meaning": "以前はよく〜したものだ",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/juːzd tuː/",
+        "standard": "/juːstə/",
+        "fast": "/justə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "have to",
+        "need to",
+        "want to"
+      ],
+      "hint": "後ろの無声音 /t/ に引かれて /zd/ が無声化・脱落し、to の弱形と合わさって /juːstə/ になります。",
+      "example": {
+        "sentence": "I used to live near the sea.",
+        "translation": "以前は海の近くに住んでいました。",
+        "ipa": "/aɪ ˈjuːstə ˈlɪv ˈnɪr ðə ˈsiː/"
+      }
+    },
+    {
+      "id": "p_039",
+      "type": "phrase",
+      "text": "supposed to",
+      "pos": "phrase",
+      "meaning": "〜することになっている",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/səpoʊzd tuː/",
+        "standard": "/səpoʊstə/",
+        "fast": "/spoʊstə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "used to",
+        "allowed to",
+        "expected to"
+      ],
+      "hint": "used to と同様に d が脱落して /s/ に無声化し、/səˈpoʊstə/ とつながります。",
+      "example": {
+        "sentence": "We are supposed to submit the report today.",
+        "translation": "私たちは今日レポートを提出することになっています。",
+        "ipa": "/wi ɑːr səˈpoʊstə səbˈmɪt ðə rɪˈpɔːrt təˈdeɪ/"
+      }
+    },
+    {
+      "id": "p_040",
+      "type": "phrase",
+      "text": "ought to",
+      "pos": "verb phrase",
+      "meaning": "〜すべきである",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/ɔːt tuː/",
+        "standard": "/ɔːɾə/",
+        "fast": "/ɔːtə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "have to",
+        "need to",
+        "try to"
+      ],
+      "hint": "2つの /t/ が重なって1つに縮み、母音間で弾き音 /ɾ/（oughta）になることがあります。",
+      "example": {
+        "sentence": "You ought to apologize to her soon.",
+        "translation": "すぐに彼女に謝るべきですよ。",
+        "ipa": "/ju ˈɔːɾə əˈpɑːlədʒaɪz tə hər ˈsuːn/"
+      }
+    },
+    {
+      "id": "p_041",
+      "type": "phrase",
+      "text": "try to",
+      "pos": "verb phrase",
+      "meaning": "〜しようとする",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/traɪ tuː/",
+        "standard": "/traɪɾə/",
+        "fast": "/traɪtə/"
+      },
+      "phonetic_changes": [
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "want to",
+        "need to",
+        "plan to"
+      ],
+      "hint": "to が弱形 /tə/ になり、直前が母音のため弾き音 /ɾə/（tryna ではなく /traɪɾə/）に近づきます。",
+      "example": {
+        "sentence": "I'll try to call you back tonight.",
+        "translation": "今夜折り返し電話するようにします。",
+        "ipa": "/aɪl ˈtraɪɾə ˈkɔːl ju ˈbæk təˈnaɪt/"
+      }
+    },
+    {
+      "id": "p_042",
+      "type": "phrase",
+      "text": "need to",
+      "pos": "verb phrase",
+      "meaning": "〜する必要がある",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/niːd tuː/",
+        "standard": "/niːdtə/",
+        "fast": "/niːtə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "want to",
+        "have to",
+        "used to"
+      ],
+      "hint": "to が弱形 /tə/ になり、高速会話では need の /d/ が落ちて /niːtə/ になります。",
+      "example": {
+        "sentence": "We need to leave in ten minutes.",
+        "translation": "10分後に出発する必要があります。",
+        "ipa": "/wi ˈniːdtə ˈliːv ɪn ˈten ˈmɪnəts/"
+      }
+    },
+    {
+      "id": "p_043",
+      "type": "phrase",
+      "text": "part of",
+      "pos": "phrase",
+      "meaning": "〜の一部",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/pɑːrt ɑːv/",
+        "standard": "/pɑːrɾəv/",
+        "fast": "/pɑːrɾə/"
+      },
+      "phonetic_changes": [
+        "flapping",
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "sort of",
+        "kind of",
+        "most of"
+      ],
+      "hint": "part の /t/ が of と連結して弾き音 /ɾ/ になり、高速では /v/ も脱落します。",
+      "example": {
+        "sentence": "Mistakes are part of the learning process.",
+        "translation": "間違いは学習プロセスの一部です。",
+        "ipa": "/mɪˈsteɪks ɑːr ˈpɑːrɾəv ðə ˈlɜːrnɪŋ ˈprɑːses/"
+      }
+    },
+    {
+      "id": "p_044",
+      "type": "phrase",
+      "text": "most of",
+      "pos": "phrase",
+      "meaning": "〜の大部分",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/moʊst ɑːv/",
+        "standard": "/moʊstəv/",
+        "fast": "/moʊsəv/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "some of",
+        "all of",
+        "none of"
+      ],
+      "hint": "of が弱形 /əv/ になって連結し、速く言うと st の /t/ が脱落します。",
+      "example": {
+        "sentence": "Most of the tickets were already sold out.",
+        "translation": "チケットの大部分はすでに売り切れていました。",
+        "ipa": "/ˈmoʊstəv ðə ˈtɪkəts wər ɔːlˈredi ˈsoʊld ˈaʊt/"
+      }
+    },
+    {
+      "id": "p_045",
+      "type": "phrase",
+      "text": "right away",
+      "pos": "phrase",
+      "meaning": "すぐに / 直ちに",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/raɪt əweɪ/",
+        "standard": "/raɪɾəweɪ/",
+        "fast": "/raɪɾweɪ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "far away",
+        "run away",
+        "go away"
+      ],
+      "hint": "right の /t/ が away の /ə/ と連結して弾き音 /ɾ/ になり「ライラウェイ」のように聞こえます。",
+      "example": {
+        "sentence": "I will take care of that right away.",
+        "translation": "すぐに対処いたします。",
+        "ipa": "/aɪ wɪl ˈteɪk ˈker əv ðæt ˈraɪɾəweɪ/"
+      }
+    },
+    {
+      "id": "p_046",
+      "type": "phrase",
+      "text": "right now",
+      "pos": "phrase",
+      "meaning": "今すぐ / たった今",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/raɪt naʊ/",
+        "standard": "/raɪʔ naʊ/",
+        "fast": "/raɪ naʊ/"
+      },
+      "phonetic_changes": [
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "just now",
+        "from now",
+        "by now"
+      ],
+      "hint": "子音 /n/ の前で /t/ が声門閉鎖音 /ʔ/（または完全脱落）になり、t をはっきり破裂させません。",
+      "example": {
+        "sentence": "Sorry, I am a bit busy right now.",
+        "translation": "すみません、今ちょっと忙しいです。",
+        "ipa": "/ˈsɑːri aɪ æm ə ˈbɪt ˈbɪzi ˈraɪʔ ˈnaʊ/"
+      }
+    },
+    {
+      "id": "p_047",
+      "type": "phrase",
+      "text": "at least",
+      "pos": "phrase",
+      "meaning": "少なくとも",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/æt liːst/",
+        "standard": "/ət liːst/",
+        "fast": "/əʔ liːs/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "at last",
+        "at most",
+        "at first"
+      ],
+      "hint": "at が弱形 /ət/ になり、高速では語末や子音前の /t/ が落ちます。",
+      "example": {
+        "sentence": "It takes at least thirty minutes by train.",
+        "translation": "電車で少なくとも30分かかります。",
+        "ipa": "/ɪt ˈteɪks ət ˈliːst ˈθɜːrɾi ˈmɪnəts baɪ ˈtreɪn/"
+      }
+    },
+    {
+      "id": "p_048",
+      "type": "phrase",
+      "text": "all of a sudden",
+      "pos": "phrase",
+      "meaning": "突然 / 急に",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/ɔːl ɑːv eɪ sʌdən/",
+        "standard": "/ɔːləvə sʌdən/",
+        "fast": "/ɔːləsʌdən/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "all the time",
+        "once in a while",
+        "out of the blue"
+      ],
+      "hint": "all of a がすべてつながって /ɔːləvə/ のように1語のように発音されます。",
+      "example": {
+        "sentence": "All of a sudden, the lights went out.",
+        "translation": "突然、電気が消えました。",
+        "ipa": "/ˈɔːləvə ˈsʌdən ðə ˈlaɪts ˈwent ˈaʊt/"
+      }
+    },
+    {
+      "id": "p_049",
+      "type": "phrase",
+      "text": "by the way",
+      "pos": "phrase",
+      "meaning": "ところで",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/baɪ ðiː weɪ/",
+        "standard": "/baɪ ðə weɪ/",
+        "fast": "/baɪðweɪ/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "on the way",
+        "in the way",
+        "out of the way"
+      ],
+      "hint": "the が弱形 /ðə/ になり、速い会話では曖昧母音が落ちて /baɪðweɪ/ に近づきます。",
+      "example": {
+        "sentence": "By the way, have you seen my keys?",
+        "translation": "ところで、私の鍵を見ませんでしたか。",
+        "ipa": "/ˈbaɪ ðə ˈweɪ hæv ju ˈsiːn maɪ ˈkiːz/"
+      }
+    },
+    {
+      "id": "p_050",
+      "type": "phrase",
+      "text": "should have",
+      "pos": "verb phrase",
+      "meaning": "〜すべきだったのに",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ʃʊd hæv/",
+        "standard": "/ʃʊdəv/",
+        "fast": "/ʃʊɾə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision",
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "could have",
+        "would have",
+        "must have"
+      ],
+      "hint": "have の /h/ が脱落して /əv/ になり、高速会話では shoulda (/ˈʃʊɾə/) に縮みます。",
+      "example": {
+        "sentence": "I should have brought an umbrella today.",
+        "translation": "今日は傘を持ってくるべきでした。",
+        "ipa": "/aɪ ˈʃʊdəv ˈbrɔːt ən ʌmˈbrelə təˈdeɪ/"
+      }
+    },
+    {
+      "id": "p_051",
+      "type": "phrase",
+      "text": "would have",
+      "pos": "verb phrase",
+      "meaning": "〜だっただろうに",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/wʊd hæv/",
+        "standard": "/wʊdəv/",
+        "fast": "/wʊɾə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision",
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "should have",
+        "could have",
+        "might have"
+      ],
+      "hint": "h の脱落で /ˈwʊdəv/、さらに高速会話では woulda (/ˈwʊɾə/) のように聞こえます。",
+      "example": {
+        "sentence": "I would have helped if you had asked.",
+        "translation": "頼んでくれていたら手伝ったのに。",
+        "ipa": "/aɪ ˈwʊdəv ˈhelpt ɪf ju hæd ˈæskt/"
+      }
+    },
+    {
+      "id": "p_052",
+      "type": "phrase",
+      "text": "must have",
+      "pos": "verb phrase",
+      "meaning": "〜だったに違いない",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/mʌst hæv/",
+        "standard": "/mʌstəv/",
+        "fast": "/mʌstə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "might have",
+        "could have",
+        "should have"
+      ],
+      "hint": "have の /h/ が落ちて /ˈmʌstəv/ になり、さらに /v/ も落ちて musta (/ˈmʌstə/) になります。",
+      "example": {
+        "sentence": "She must have left her phone at home.",
+        "translation": "彼女はスマホを家に忘れてきたに違いありません。",
+        "ipa": "/ʃi ˈmʌstəv ˈleft hər ˈfoʊn æt ˈhoʊm/"
+      }
+    },
+    {
+      "id": "p_053",
+      "type": "phrase",
+      "text": "might have",
+      "pos": "verb phrase",
+      "meaning": "〜だったかもしれない",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/maɪt hæv/",
+        "standard": "/maɪɾəv/",
+        "fast": "/maɪɾə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision",
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "must have",
+        "could have",
+        "would have"
+      ],
+      "hint": "h 脱落後に /t/ が母音間に入り弾き音 /ɾ/ になるため /ˈmaɪɾəv/ のように発音されます。",
+      "example": {
+        "sentence": "We might have missed the last bus.",
+        "translation": "終バスに乗り遅れたかもしれません。",
+        "ipa": "/wi ˈmaɪɾəv ˈmɪst ðə ˈlæst ˈbʌs/"
+      }
+    },
+    {
+      "id": "p_054",
+      "type": "phrase",
+      "text": "tell them",
+      "pos": "verb phrase",
+      "meaning": "彼らに伝える",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/tel ðem/",
+        "standard": "/teləm/",
+        "fast": "/teɫəm/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "tell him",
+        "ask them",
+        "call them"
+      ],
+      "hint": "代名詞 them の語頭 /ð/ が脱落して /əm/ になり、tell と連結します。",
+      "example": {
+        "sentence": "Please tell them I will be right back.",
+        "translation": "すぐ戻ると彼らに伝えてください。",
+        "ipa": "/ˈpliːz ˈteləm aɪ wɪl bi ˈraɪt ˈbæk/"
+      }
+    },
+    {
+      "id": "p_055",
+      "type": "phrase",
+      "text": "ask him",
+      "pos": "verb phrase",
+      "meaning": "彼に尋ねる",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/æsk hɪm/",
+        "standard": "/æskɪm/",
+        "fast": "/æskəm/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "ask her",
+        "tell him",
+        "call him"
+      ],
+      "hint": "him の /h/ が脱落し、ask の /k/ と連結して「アスキム」のように聞こえます。",
+      "example": {
+        "sentence": "Let's ask him about the new schedule.",
+        "translation": "新しい予定について彼に聞いてみましょう。",
+        "ipa": "/ˈlets ˈæskɪm əˈbaʊt ðə ˈnuː ˈskedʒuːl/"
+      }
+    },
+    {
+      "id": "p_056",
+      "type": "phrase",
+      "text": "let her",
+      "pos": "verb phrase",
+      "meaning": "彼女に〜させる",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/let hɜːr/",
+        "standard": "/leɾər/",
+        "fast": "/leɾə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "flapping",
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "let him",
+        "tell her",
+        "help her"
+      ],
+      "hint": "her の /h/ が脱落すると let の /t/ が母音間に入り弾き音 /ɾ/ になり「レラー」と聞こえます。",
+      "example": {
+        "sentence": "Please let her know when you arrive.",
+        "translation": "到着したら彼女に知らせてください。",
+        "ipa": "/ˈpliːz ˈleɾər ˈnoʊ wen ju əˈraɪv/"
+      }
+    },
+    {
+      "id": "p_057",
+      "type": "phrase",
+      "text": "what did you",
+      "pos": "phrase",
+      "meaning": "あなたは何を〜しましたか",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/wʌt dɪd juː/",
+        "standard": "/wʌt dɪdʒu/",
+        "fast": "/wʌdʒə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "what do you",
+        "where did you",
+        "when did you"
+      ],
+      "hint": "did you が /dɪdʒu/ に同化し、高速会話では what と融合して /ˈwʌdʒə/ まで縮みます。",
+      "example": {
+        "sentence": "What did you buy at the store?",
+        "translation": "お店で何を買いましたか。",
+        "ipa": "/ˈwʌt dɪdʒu ˈbaɪ æt ðə ˈstɔːr/"
+      }
+    },
+    {
+      "id": "p_058",
+      "type": "phrase",
+      "text": "what do you",
+      "pos": "phrase",
+      "meaning": "あなたは何を〜しますか",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/wʌt duː juː/",
+        "standard": "/wʌɾəjə/",
+        "fast": "/wʌdʒə/"
+      },
+      "phonetic_changes": [
+        "flapping",
+        "weak_form",
+        "assimilation"
+      ],
+      "homophones": [],
+      "distractors": [
+        "what did you",
+        "what are you",
+        "how do you"
+      ],
+      "hint": "do you が弱まって what の /t/ と連結し「ワラヤ」/「ワジャ」のように発音されます。",
+      "example": {
+        "sentence": "What do you want for lunch today?",
+        "translation": "今日のランチは何を食べたいですか。",
+        "ipa": "/ˈwʌɾəjə ˈwɑːnt fər ˈlʌntʃ təˈdeɪ/"
+      }
+    },
+    {
+      "id": "p_059",
+      "type": "phrase",
+      "text": "how did you",
+      "pos": "phrase",
+      "meaning": "どうやってあなたは〜しましたか",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/haʊ dɪd juː/",
+        "standard": "/haʊ dɪdʒu/",
+        "fast": "/haʊdʒə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "how do you",
+        "where did you",
+        "why did you"
+      ],
+      "hint": "did + you が /dɪdʒu/ に同化し、高速会話では /haʊdʒə/ になります。",
+      "example": {
+        "sentence": "How did you learn to speak so well?",
+        "translation": "どうやってそんなに上手に話せるようになったのですか。",
+        "ipa": "/ˈhaʊ dɪdʒu ˈlɜːrn tə ˈspiːk ˈsoʊ ˈwel/"
+      }
+    },
+    {
+      "id": "p_060",
+      "type": "phrase",
+      "text": "as soon as",
+      "pos": "phrase",
+      "meaning": "〜するとすぐに",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/æz suːn æz/",
+        "standard": "/əz suːn əz/",
+        "fast": "/ə suːn əz/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "as long as",
+        "as far as",
+        "as well as"
+      ],
+      "hint": "前後の as が弱形 /əz/ になり、soon の /n/ と後ろの /əz/ が連結します。",
+      "example": {
+        "sentence": "Call me as soon as you get there.",
+        "translation": "そこに着いたらすぐに電話してください。",
+        "ipa": "/ˈkɔːl mi əz ˈsuːn əz ju ˈɡet ˈðer/"
+      }
+    },
+    {
+      "id": "p_061",
+      "type": "phrase",
+      "text": "last night",
+      "pos": "noun phrase",
+      "meaning": "昨晩 / 昨夜",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/læst naɪt/",
+        "standard": "/læs naɪʔ/",
+        "fast": "/læs naɪ/"
+      },
+      "phonetic_changes": [
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "next week",
+        "last year",
+        "tonight"
+      ],
+      "hint": "st + n の連続で last の /t/ が完全に脱落し、語末の t も声門閉鎖音 /ʔ/ になります。",
+      "example": {
+        "sentence": "Did you watch the movie last night?",
+        "translation": "昨晩その映画を見ましたか。",
+        "ipa": "/dɪdʒu ˈwɑːtʃ ðə ˈmuːvi ˈlæs ˈnaɪʔ/"
+      }
+    },
+    {
+      "id": "p_062",
+      "type": "phrase",
+      "text": "next time",
+      "pos": "noun phrase",
+      "meaning": "次回 / 今度",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/nekst taɪm/",
+        "standard": "/neks taɪm/",
+        "fast": "/nekstaɪm/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "last time",
+        "this time",
+        "on time"
+      ],
+      "hint": "next の語末 /t/ が次の time の /t/ と重なって脱落・融合します。",
+      "example": {
+        "sentence": "Better luck next time!",
+        "translation": "次はうまくいくといいですね！",
+        "ipa": "/ˈbeɾər ˈlʌk ˈneks ˈtaɪm/"
+      }
+    },
+    {
+      "id": "p_063",
+      "type": "phrase",
+      "text": "I don't know",
+      "pos": "clause",
+      "meaning": "分かりません / 知らない",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/aɪ doʊnt noʊ/",
+        "standard": "/aɪ doʊn noʊ/",
+        "fast": "/aɪdənoʊ/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "I don't think",
+        "I don't care",
+        "I didn't know"
+      ],
+      "hint": "don't の /t/ が次の /n/ に押されて脱落し、くだけた会話では I dunno (/aɪdəˈnoʊ/) になります。",
+      "example": {
+        "sentence": "Honestly, I don't know where he went.",
+        "translation": "正直なところ、彼がどこへ行ったのか分かりません。",
+        "ipa": "/ˈɑːnəstli aɪ ˈdoʊn ˈnoʊ ˈwer hi ˈwent/"
+      }
+    },
+    {
+      "id": "p_064",
+      "type": "phrase",
+      "text": "I want to",
+      "pos": "clause",
+      "meaning": "私は〜したい",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/aɪ wɑːnt tuː/",
+        "standard": "/aɪ wɑːnə/",
+        "fast": "/ə wɑːnə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "I need to",
+        "I have to",
+        "I used to"
+      ],
+      "hint": "want to が wanna (/ˈwɑːnə/) に縮み、高速会話では主語の I も /ə/ に弱まります。",
+      "example": {
+        "sentence": "I want to learn more about this topic.",
+        "translation": "このテーマについてもっと学びたいです。",
+        "ipa": "/aɪ ˈwɑːnə ˈlɜːrn ˈmɔːr əˈbaʊt ðɪs ˈtɑːpɪk/"
+      }
+    },
+    {
+      "id": "p_065",
+      "type": "phrase",
+      "text": "got to go",
+      "pos": "verb phrase",
+      "meaning": "もう行かなければならない",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ɡɑːt tuː ɡoʊ/",
+        "standard": "/ɡɑːɾə ɡoʊ/",
+        "fast": "/ɡʌnə ɡoʊ/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "have to go",
+        "need to go",
+        "ready to go"
+      ],
+      "hint": "got to が gotta (/ˈɡɑːɾə/) になり、口語ではさらに崩れることもあります。",
+      "example": {
+        "sentence": "Sorry, I've really got to go now.",
+        "translation": "すみません、本当にそろそろ行かなければなりません。",
+        "ipa": "/ˈsɑːri aɪv ˈrɪli ˈɡɑːɾə ˈɡoʊ ˈnaʊ/"
+      }
+    },
+    {
+      "id": "p_066",
+      "type": "phrase",
+      "text": "wake up",
+      "pos": "verb phrase",
+      "meaning": "目を覚ます / 起きる",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/weɪk ʌp/",
+        "standard": "/weɪkʌp/",
+        "fast": "/weɪkəp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "get up",
+        "stand up",
+        "look up"
+      ],
+      "hint": "wake の /k/ と up の /ʌ/ が連結して「ウェイカップ」のようにつながります。",
+      "example": {
+        "sentence": "I usually wake up at six thirty.",
+        "translation": "私は普段6時30分に起きます。",
+        "ipa": "/aɪ ˈjuːʒuəli ˈweɪkʌp æt ˈsɪks ˈθɜːrɾi/"
+      }
+    },
+    {
+      "id": "p_067",
+      "type": "phrase",
+      "text": "get up",
+      "pos": "verb phrase",
+      "meaning": "起床する / 立ち上がる",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɡet ʌp/",
+        "standard": "/ɡeɾʌp/",
+        "fast": "/ɡeɾəp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "wake up",
+        "give up",
+        "keep up"
+      ],
+      "hint": "get の /t/ が up の母音に挟まれ弾き音 /ɾ/ になり「ゲラップ」のように聞こえます。",
+      "example": {
+        "sentence": "It is hard to get up early in winter.",
+        "translation": "冬は早起きするのがつらいです。",
+        "ipa": "/ɪt ɪz ˈhɑːrd tə ˈɡeɾʌp ˈɜːrli ɪn ˈwɪntər/"
+      }
+    },
+    {
+      "id": "p_068",
+      "type": "phrase",
+      "text": "sit down",
+      "pos": "verb phrase",
+      "meaning": "座る",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/sɪt daʊn/",
+        "standard": "/sɪʔ daʊn/",
+        "fast": "/sɪdaʊn/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "stand up",
+        "slow down",
+        "lie down"
+      ],
+      "hint": "sit の /t/ が次の /d/ に抑えられて声門閉鎖音 /ʔ/ になったり、ほぼ脱落してつながります。",
+      "example": {
+        "sentence": "Please sit down and make yourself comfortable.",
+        "translation": "どうぞ座ってくつろいでください。",
+        "ipa": "/ˈpliːz ˈsɪʔ ˈdaʊn ænd ˈmeɪk jərˈself ˈkʌmftərbəl/"
+      }
+    },
+    {
+      "id": "p_069",
+      "type": "phrase",
+      "text": "stand up",
+      "pos": "verb phrase",
+      "meaning": "立ち上がる",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/stænd ʌp/",
+        "standard": "/stændʌp/",
+        "fast": "/stænʌp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "sit down",
+        "wake up",
+        "show up"
+      ],
+      "hint": "stand の /d/ と up の /ʌ/ が連結し、速く言うと nd の /d/ が落ちることがあります。",
+      "example": {
+        "sentence": "Everyone had to stand up on the crowded train.",
+        "translation": "満員電車ではみんな立っていなければなりませんでした。",
+        "ipa": "/ˈevriwʌn ˈhæd tə ˈstændʌp ɑːn ðə ˈkraʊdəd ˈtreɪn/"
+      }
+    },
+    {
+      "id": "p_070",
+      "type": "phrase",
+      "text": "hold on",
+      "pos": "verb phrase",
+      "meaning": "ちょっと待つ / つかまる",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/hoʊld ɑːn/",
+        "standard": "/hoʊldɑːn/",
+        "fast": "/hoʊlɑːn/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "hang on",
+        "go on",
+        "move on"
+      ],
+      "hint": "hold の /d/ と on の /ɑː/ が連結し、くだけた早口では /d/ が落ちます。",
+      "example": {
+        "sentence": "Hold on a second, I'll check my calendar.",
+        "translation": "ちょっと待ってください、カレンダーを確認します。",
+        "ipa": "/ˈhoʊldɑːn ə ˈsekənd aɪl ˈtʃek maɪ ˈkæləndər/"
+      }
+    },
+    {
+      "id": "p_071",
+      "type": "phrase",
+      "text": "hang on",
+      "pos": "verb phrase",
+      "meaning": "ちょっと待つ / しがみつく",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/hæŋ ɑːn/",
+        "standard": "/hæŋɑːn/",
+        "fast": "/hæŋən/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "hold on",
+        "put on",
+        "turn on"
+      ],
+      "hint": "語末の鼻音 /ŋ/ が /ɡ/ を入れずにそのまま on の母音 /ɑː/ へ連結します。",
+      "example": {
+        "sentence": "Hang on, I forgot my wallet upstairs.",
+        "translation": "ちょっと待って、2階に財布を忘れました。",
+        "ipa": "/ˈhæŋɑːn aɪ fərˈɡɑːt maɪ ˈwɑːlɪt ˌʌpˈsterz/"
+      }
+    },
+    {
+      "id": "p_072",
+      "type": "phrase",
+      "text": "good idea",
+      "pos": "noun phrase",
+      "meaning": "良いアイデア",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɡʊd aɪdiːə/",
+        "standard": "/ɡʊdaɪdiːə/",
+        "fast": "/ɡʊɾaɪdiə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "bad idea",
+        "great plan",
+        "good point"
+      ],
+      "hint": "good の /d/ と idea の /aɪ/ が連結し、速く言うと /d/ が軽く弾き音 /ɾ/ のようになります。",
+      "example": {
+        "sentence": "Taking the earlier train sounds like a good idea.",
+        "translation": "一本早い電車に乗るのは良い考えですね。",
+        "ipa": "/ˈteɪkɪŋ ði ˈɜːrliər ˈtreɪn ˈsaʊndz laɪk ə ˈɡʊdaɪdiːə/"
+      }
+    },
+    {
+      "id": "p_073",
+      "type": "phrase",
+      "text": "good morning",
+      "pos": "clause",
+      "meaning": "おはようございます",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɡʊd mɔːrnɪŋ/",
+        "standard": "/ɡʊʔ mɔːrnɪŋ/",
+        "fast": "/ɡəmɔːrnɪŋ/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "good evening",
+        "good afternoon",
+        "good night"
+      ],
+      "hint": "good の /d/ は /m/ の前で破裂せず、くだけた挨拶では「グモーニン」に縮みます。",
+      "example": {
+        "sentence": "Good morning, did you sleep well?",
+        "translation": "おはようございます、よく眠れましたか。",
+        "ipa": "/ɡʊʔ ˈmɔːrnɪŋ dɪdʒu ˈsliːp ˈwel/"
+      }
+    },
+    {
+      "id": "p_074",
+      "type": "phrase",
+      "text": "excuse me",
+      "pos": "clause",
+      "meaning": "すみません / 失礼します",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɪkskjuːz miː/",
+        "standard": "/ɪkskjuːz mi/",
+        "fast": "/skjuːz mi/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "thank you",
+        "pardon me",
+        "forget me"
+      ],
+      "hint": "me が弱形 /mi/ になり、カジュアルな発話では語頭の /ɪk/ が落ちて /skjuːz mi/ になります。",
+      "example": {
+        "sentence": "Excuse me, where is the nearest subway station?",
+        "translation": "すみません、一番近い地下鉄の駅はどこですか。",
+        "ipa": "/ɪkˈskjuːz mi ˈwer ɪz ðə ˈnɪrəst ˈsʌbweɪ ˈsteɪʃən/"
+      }
+    },
+    {
+      "id": "p_075",
+      "type": "phrase",
+      "text": "over there",
+      "pos": "phrase",
+      "meaning": "あそこに / あちらに",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/oʊvər ðer/",
+        "standard": "/oʊvərðer/",
+        "fast": "/oʊvəðer/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "over here",
+        "right there",
+        "up there"
+      ],
+      "hint": "over と there が強勢1つでひとまとまりになり、高速では r の響きが弱まります。",
+      "example": {
+        "sentence": "You can leave your luggage over there.",
+        "translation": "荷物はあちらに置いておけますよ。",
+        "ipa": "/ju kæn ˈliːv jər ˈlʌɡɪdʒ ˈoʊvərðer/"
+      }
+    },
+    {
+      "id": "p_076",
+      "type": "phrase",
+      "text": "over here",
+      "pos": "phrase",
+      "meaning": "こちらに / こっちに",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/oʊvər hɪr/",
+        "standard": "/oʊvərɪr/",
+        "fast": "/oʊvərɪə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "over there",
+        "right here",
+        "near here"
+      ],
+      "hint": "here の /h/ が弱まって脱落し、over の /r/ と連結して「オーヴァリア」のように聞こえます。",
+      "example": {
+        "sentence": "Come over here and look at this photo.",
+        "translation": "こっちに来てこの写真を見てください。",
+        "ipa": "/ˈkʌm ˈoʊvərɪr ænd ˈlʊkət ðɪs ˈfoʊɾoʊ/"
+      }
+    },
+    {
+      "id": "p_077",
+      "type": "phrase",
+      "text": "on time",
+      "pos": "phrase",
+      "meaning": "時間通りに",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/ɑːn taɪm/",
+        "standard": "/ɑːntaɪm/",
+        "fast": "/əntaɪm/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "in time",
+        "next time",
+        "one time"
+      ],
+      "hint": "on と time が連結し、会話では on が弱まって /ənˈtaɪm/ になります。",
+      "example": {
+        "sentence": "The flight departed right on time.",
+        "translation": "その便は定刻通りに出発しました。",
+        "ipa": "/ðə ˈflaɪt dɪˈpɑːrɾəd ˈraɪt ɑːnˈtaɪm/"
+      }
+    },
+    {
+      "id": "p_078",
+      "type": "phrase",
+      "text": "for sure",
+      "pos": "phrase",
+      "meaning": "確かに / もちろん",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/fɔːr ʃʊr/",
+        "standard": "/fər ʃʊr/",
+        "fast": "/fəʃɜːr/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "for free",
+        "for fun",
+        "for now"
+      ],
+      "hint": "for が弱形 /fər/ になり、速い会話では /r/ が落ちて /fəˈʃɜːr/ のように発音されます。",
+      "example": {
+        "sentence": "We will finish the project by Friday for sure.",
+        "translation": "金曜日までには確実にプロジェクトを終わらせます。",
+        "ipa": "/wi wɪl ˈfɪnɪʃ ðə ˈprɑːdʒekt baɪ ˈfraɪdeɪ fər ˈʃʊr/"
+      }
+    },
+    {
+      "id": "p_079",
+      "type": "phrase",
+      "text": "at home",
+      "pos": "phrase",
+      "meaning": "家に / 在宅で",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/æt hoʊm/",
+        "standard": "/ət hoʊm/",
+        "fast": "/əɾoʊm/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "elision",
+        "flapping",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "at work",
+        "at school",
+        "go home"
+      ],
+      "hint": "at が弱形 /ət/ になり、早口では home の /h/ が落ちて /t/ が弾き音 /ɾ/ に変わります。",
+      "example": {
+        "sentence": "I stayed at home all day on Sunday.",
+        "translation": "日曜日は一日中家にいました。",
+        "ipa": "/aɪ ˈsteɪd ət ˈhoʊm ˈɔːl ˈdeɪ ɑːn ˈsʌndeɪ/"
+      }
+    },
+    {
+      "id": "p_080",
+      "type": "phrase",
+      "text": "a bit of",
+      "pos": "phrase",
+      "meaning": "少しの〜",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/eɪ bɪt ɑːv/",
+        "standard": "/ə bɪɾəv/",
+        "fast": "/ə bɪɾə/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "flapping",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "a lot of",
+        "a cup of",
+        "a piece of"
+      ],
+      "hint": "bit の /t/ が of と連結して弾き音 /ɾ/ になり、高速では /v/ が落ちます。",
+      "example": {
+        "sentence": "We had a bit of trouble with the printer.",
+        "translation": "プリンターで少しトラブルがありました。",
+        "ipa": "/wi ˈhæd ə ˈbɪɾəv ˈtrʌbəl wɪθ ðə ˈprɪntər/"
+      }
+    },
+    {
+      "id": "p_081",
+      "type": "phrase",
+      "text": "lots of",
+      "pos": "phrase",
+      "meaning": "たくさんの〜",
+      "level": 1,
+      "ipa": {
+        "dictionary": "/lɑːts ɑːv/",
+        "standard": "/lɑːtsəv/",
+        "fast": "/lɑːtsə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "a lot of",
+        "none of",
+        "some of"
+      ],
+      "hint": "lots の /ts/ と of の弱形 /əv/ が連結し、高速では /v/ が脱落します。",
+      "example": {
+        "sentence": "There are lots of great restaurants nearby.",
+        "translation": "近くに素敵なレストランがたくさんあります。",
+        "ipa": "/ðer ɑːr ˈlɑːtsəv ˈɡreɪt ˈrestərɑːnts ˌnɪrˈbaɪ/"
+      }
+    },
+    {
+      "id": "p_082",
+      "type": "phrase",
+      "text": "get out of",
+      "pos": "verb phrase",
+      "meaning": "〜から出る / 抜け出す",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/ɡet aʊt ɑːv/",
+        "standard": "/ɡeɾaʊɾəv/",
+        "fast": "/ɡeɾaʊɾə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "run out of",
+        "go out of",
+        "stay out of"
+      ],
+      "hint": "get と out の両方の /t/ が弾き音 /ɾ/ になり「ゲラウラ（ヴ）」と滑らかにつながります。",
+      "example": {
+        "sentence": "Let's get out of the office for lunch.",
+        "translation": "ランチにオフィスの外へ出ましょう。",
+        "ipa": "/ˈlets ˈɡeɾaʊɾəv ði ˈɔːfəs fər ˈlʌntʃ/"
+      }
+    },
+    {
+      "id": "p_083",
+      "type": "phrase",
+      "text": "run out of",
+      "pos": "verb phrase",
+      "meaning": "〜を使い果たす / 切らす",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/rʌn aʊt ɑːv/",
+        "standard": "/rʌnaʊɾəv/",
+        "fast": "/rʌnaʊɾə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "get out of",
+        "find out",
+        "work out"
+      ],
+      "hint": "run の /n/ と out がつながり、out の /t/ が弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "We are about to run out of milk.",
+        "translation": "もうすぐ牛乳を切らしそうです。",
+        "ipa": "/wi ɑːr əˈbaʊt tə ˈrʌnaʊɾəv ˈmɪlk/"
+      }
+    },
+    {
+      "id": "p_084",
+      "type": "phrase",
+      "text": "find out",
+      "pos": "verb phrase",
+      "meaning": "見つけ出す / 突き止める",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/faɪnd aʊt/",
+        "standard": "/faɪndaʊt/",
+        "fast": "/faɪnaʊt/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "figure out",
+        "check out",
+        "point out"
+      ],
+      "hint": "find の /d/ と out の /aʊ/ が連結し、速い会話では /d/ が落ちて「ファイナウト」になります。",
+      "example": {
+        "sentence": "We need to find out what happened yesterday.",
+        "translation": "昨日何が起きたのか突き止める必要があります。",
+        "ipa": "/wi ˈniːd tə ˈfaɪndaʊt ˈwʌt ˈhæpənd ˈjestərdeɪ/"
+      }
+    },
+    {
+      "id": "p_085",
+      "type": "phrase",
+      "text": "figure out",
+      "pos": "verb phrase",
+      "meaning": "理解する / 解決する",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/fɪɡjər aʊt/",
+        "standard": "/fɪɡjəraʊt/",
+        "fast": "/fɪɡjəraʊ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "find out",
+        "work out",
+        "sort out"
+      ],
+      "hint": "figure の語末 /r/ と out の /aʊ/ が連結し、語末の /t/ は弱まります。",
+      "example": {
+        "sentence": "I can't figure out how this app works.",
+        "translation": "このアプリの使い方が分かりません。",
+        "ipa": "/aɪ ˈkænt ˈfɪɡjəraʊt ˈhaʊ ðɪs ˈæp ˈwɜːrks/"
+      }
+    },
+    {
+      "id": "p_086",
+      "type": "phrase",
+      "text": "work out",
+      "pos": "verb phrase",
+      "meaning": "運動する / うまくいく",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/wɜːrk aʊt/",
+        "standard": "/wɜːrkaʊt/",
+        "fast": "/wɜːrkaʊʔ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "figure out",
+        "find out",
+        "watch out"
+      ],
+      "hint": "work の /k/ と out の /aʊ/ が連結して「ワーカウト」のようになります。",
+      "example": {
+        "sentence": "I hope everything will work out fine.",
+        "translation": "すべてうまくいくことを願っています。",
+        "ipa": "/aɪ ˈhoʊp ˈevriθɪŋ wɪl ˈwɜːrkaʊt ˈfaɪn/"
+      }
+    },
+    {
+      "id": "p_087",
+      "type": "phrase",
+      "text": "watch out",
+      "pos": "verb phrase",
+      "meaning": "気をつける / 注意する",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/wɑːtʃ aʊt/",
+        "standard": "/wɑːtʃaʊt/",
+        "fast": "/wɑːtʃaʊʔ/"
+      },
+      "phonetic_changes": [
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "look out",
+        "check out",
+        "work out"
+      ],
+      "hint": "watch の /tʃ/ と out の /aʊ/ が連結して「ウォッチャウト」とつながります。",
+      "example": {
+        "sentence": "Watch out for bicycles on the sidewalk.",
+        "translation": "歩道の自転車に気をつけてください。",
+        "ipa": "/ˈwɑːtʃaʊt fər ˈbaɪsɪkəlz ɑːn ðə ˈsaɪdwɔːk/"
+      }
+    },
+    {
+      "id": "p_088",
+      "type": "phrase",
+      "text": "make it",
+      "pos": "verb phrase",
+      "meaning": "間に合う / 成功する",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/meɪk ɪt/",
+        "standard": "/meɪkɪt/",
+        "fast": "/meɪkɪʔ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "take it",
+        "get it",
+        "keep it"
+      ],
+      "hint": "make の /k/ と it の /ɪ/ が連結して「メイキッ」のようになり、語末の /t/ は声門閉鎖音になります。",
+      "example": {
+        "sentence": "Do you think we can make it on time?",
+        "translation": "時間通りに間に合うと思いますか。",
+        "ipa": "/du ju ˈθɪŋk wi kæn ˈmeɪkɪt ɑːn ˈtaɪm/"
+      }
+    },
+    {
+      "id": "p_089",
+      "type": "phrase",
+      "text": "take care of",
+      "pos": "verb phrase",
+      "meaning": "〜の世話をする / 対処する",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/teɪk ker ɑːv/",
+        "standard": "/teɪk kerəv/",
+        "fast": "/teɪk kerə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "take part in",
+        "take place",
+        "take advantage of"
+      ],
+      "hint": "care の /r/ と of の弱形 /əv/ が連結し、高速会話では /v/ が落ちます。",
+      "example": {
+        "sentence": "She offered to take care of our dog.",
+        "translation": "彼女は私たちの犬の世話をすると申し出てくれました。",
+        "ipa": "/ʃi ˈɔːfərd tə ˈteɪk ˈkerəv ˈaʊər ˈdɔːɡ/"
+      }
+    },
+    {
+      "id": "p_090",
+      "type": "phrase",
+      "text": "because of",
+      "pos": "phrase",
+      "meaning": "〜が原因で / 〜のために",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/bɪkɔːz ɑːv/",
+        "standard": "/bɪkʌzəv/",
+        "fast": "/kʌzə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "instead of",
+        "in spite of",
+        "ahead of"
+      ],
+      "hint": "because の /z/ と of が連結し、くだけた会話では cuz of (/kʌzə/) まで短縮されます。",
+      "example": {
+        "sentence": "The game was canceled because of the rain.",
+        "translation": "雨のために試合は中止になりました。",
+        "ipa": "/ðə ˈɡeɪm wəz ˈkænsəld bɪˈkʌzəv ðə ˈreɪn/"
+      }
+    },
+    {
+      "id": "p_091",
+      "type": "phrase",
+      "text": "instead of",
+      "pos": "phrase",
+      "meaning": "〜の代わりに",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/ɪnsted ɑːv/",
+        "standard": "/ɪnsteɾəv/",
+        "fast": "/ɪnsteɾə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "because of",
+        "in front of",
+        "on behalf of"
+      ],
+      "hint": "instead の /d/ が of と連結して弾き音 /ɾ/ に近づき、高速では /v/ が落ちます。",
+      "example": {
+        "sentence": "Let's walk instead of taking a taxi.",
+        "translation": "タクシーに乗る代わりに歩きましょう。",
+        "ipa": "/ˈlets ˈwɔːk ɪnˈsteɾəv ˈteɪkɪŋ ə ˈtæksi/"
+      }
+    },
+    {
+      "id": "p_092",
+      "type": "phrase",
+      "text": "ahead of",
+      "pos": "phrase",
+      "meaning": "〜より先に / 前方に",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/əhed ɑːv/",
+        "standard": "/əheɾəv/",
+        "fast": "/əheɾə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "flapping",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "in front of",
+        "instead of",
+        "outside of"
+      ],
+      "hint": "ahead の /d/ と of の弱形 /əv/ が連結して /əˈheɾəv/ のように聞こえます。",
+      "example": {
+        "sentence": "We finished the task ahead of schedule.",
+        "translation": "私たちは予定より早くその作業を終えました。",
+        "ipa": "/wi ˈfɪnɪʃt ðə ˈtæsk əˈheɾəv ˈskedʒuːl/"
+      }
+    },
+    {
+      "id": "p_093",
+      "type": "phrase",
+      "text": "couple of",
+      "pos": "phrase",
+      "meaning": "2〜3の / いくつかの",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/kʌpəl ɑːv/",
+        "standard": "/kʌpələv/",
+        "fast": "/kʌpələ/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "plenty of",
+        "a lot of",
+        "a bunch of"
+      ],
+      "hint": "couple の /l/ と of が連結し、高速会話では of の /v/ が脱落して /ˈkʌpələ/ になります。",
+      "example": {
+        "sentence": "I'll be ready in a couple of minutes.",
+        "translation": "あと2〜3分で準備ができます。",
+        "ipa": "/aɪl bi ˈredi ɪn ə ˈkʌpələv ˈmɪnəts/"
+      }
+    },
+    {
+      "id": "p_094",
+      "type": "phrase",
+      "text": "bunch of",
+      "pos": "phrase",
+      "meaning": "たくさんの〜 / ひと束の",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/bʌntʃ ɑːv/",
+        "standard": "/bʌntʃəv/",
+        "fast": "/bʌntʃə/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "couple of",
+        "group of",
+        "lot of"
+      ],
+      "hint": "bunch の /tʃ/ と of がつながり「バンチャ（ヴ）」のように発音されます。",
+      "example": {
+        "sentence": "I got a bunch of emails this morning.",
+        "translation": "今朝たくさんのメールを受け取りました。",
+        "ipa": "/aɪ ˈɡɑːt ə ˈbʌntʃəv ˈiːmeɪlz ðɪs ˈmɔːrnɪŋ/"
+      }
+    },
+    {
+      "id": "p_095",
+      "type": "phrase",
+      "text": "get together",
+      "pos": "verb phrase",
+      "meaning": "集まる / 一緒になる",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/ɡet təɡeðər/",
+        "standard": "/ɡetəɡeðər/",
+        "fast": "/ɡeʔtəɡeðər/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "put together",
+        "come together",
+        "work together"
+      ],
+      "hint": "get の /t/ と together の /t/ が連続するため、1つに融合して発音されます。",
+      "example": {
+        "sentence": "Let's get together for dinner next week.",
+        "translation": "来週みんなで夕食に集まりましょう。",
+        "ipa": "/ˈlets ˈɡetəɡeðər fər ˈdɪnər ˈnekst ˈwiːk/"
+      }
+    },
+    {
+      "id": "p_096",
+      "type": "phrase",
+      "text": "give up",
+      "pos": "verb phrase",
+      "meaning": "諦める / やめる",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/ɡɪv ʌp/",
+        "standard": "/ɡɪvʌp/",
+        "fast": "/ɡɪvəp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "get up",
+        "keep up",
+        "bring up"
+      ],
+      "hint": "give の /v/ と up の /ʌ/ が連結して「ギヴァップ」と1語のように発音されます。",
+      "example": {
+        "sentence": "Don't give up on your dream so easily.",
+        "translation": "そんなに簡単に夢を諦めないでください。",
+        "ipa": "/ˈdoʊnt ˈɡɪvʌp ɑːn jər ˈdriːm ˈsoʊ ˈiːzəli/"
+      }
+    },
+    {
+      "id": "p_097",
+      "type": "phrase",
+      "text": "keep up",
+      "pos": "verb phrase",
+      "meaning": "遅れずについていく / 続ける",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/kiːp ʌp/",
+        "standard": "/kiːpʌp/",
+        "fast": "/kiːpəp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "give up",
+        "catch up",
+        "make up"
+      ],
+      "hint": "keep の /p/ と up の /ʌ/ が連結して「キーパップ」のように聞こえます。",
+      "example": {
+        "sentence": "Keep up the good work!",
+        "translation": "その調子で頑張ってください！",
+        "ipa": "/ˈkiːpʌp ðə ˈɡʊd ˈwɜːrk/"
+      }
+    },
+    {
+      "id": "p_098",
+      "type": "phrase",
+      "text": "make up",
+      "pos": "verb phrase",
+      "meaning": "作り上げる / 仲直りする",
+      "level": 2,
+      "ipa": {
+        "dictionary": "/meɪk ʌp/",
+        "standard": "/meɪkʌp/",
+        "fast": "/meɪkəp/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "wake up",
+        "take up",
+        "break up"
+      ],
+      "hint": "make の /k/ と up の /ʌ/ が連結して「メイカップ」となります。",
+      "example": {
+        "sentence": "You need to make up your mind soon.",
+        "translation": "そろそろ決心する必要があります。",
+        "ipa": "/ju ˈniːd tə ˈmeɪkʌp jər ˈmaɪnd ˈsuːn/"
+      }
+    },
+    {
+      "id": "p_099",
+      "type": "phrase",
+      "text": "couldn't have",
+      "pos": "verb phrase",
+      "meaning": "〜したはずがない",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/kʊdənt hæv/",
+        "standard": "/kʊdənəv/",
+        "fast": "/kʊʔnə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "shouldn't have",
+        "wouldn't have",
+        "must have"
+      ],
+      "hint": "couldn't の /t/ と have の /h/ が脱落し、速い会話では /ˈkʊʔnə/ のように縮みます。",
+      "example": {
+        "sentence": "He couldn't have said something like that.",
+        "translation": "彼がそんなことを言ったはずがありません。",
+        "ipa": "/hi ˈkʊdənəv ˈsed ˈsʌmθɪŋ ˈlaɪk ˈðæt/"
+      }
+    },
+    {
+      "id": "p_100",
+      "type": "phrase",
+      "text": "shouldn't have",
+      "pos": "verb phrase",
+      "meaning": "〜すべきではなかったのに",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ʃʊdənt hæv/",
+        "standard": "/ʃʊdənəv/",
+        "fast": "/ʃʊʔnə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "couldn't have",
+        "wouldn't have",
+        "should have"
+      ],
+      "hint": "/t/ と /h/ が脱落して「シュドゥナヴ」/「シュッナ」のように発音されます。",
+      "example": {
+        "sentence": "I shouldn't have eaten so much cake.",
+        "translation": "あんなにたくさんケーキを食べるべきではなかった。",
+        "ipa": "/aɪ ˈʃʊdənəv ˈiːʔən ˈsoʊ ˈmʌtʃ ˈkeɪk/"
+      }
+    },
+    {
+      "id": "p_101",
+      "type": "phrase",
+      "text": "wouldn't have",
+      "pos": "verb phrase",
+      "meaning": "〜しなかっただろうに",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/wʊdənt hæv/",
+        "standard": "/wʊdənəv/",
+        "fast": "/wʊʔnə/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "weak_form",
+        "linking"
+      ],
+      "homophones": [],
+      "distractors": [
+        "couldn't have",
+        "shouldn't have",
+        "would have"
+      ],
+      "hint": "t と h が落ちて /ˈwʊdənəv/ になり、さらに高速では /ˈwʊʔnə/ まで縮みます。",
+      "example": {
+        "sentence": "Without your help, we wouldn't have succeeded.",
+        "translation": "あなたの助けがなければ成功しなかったでしょう。",
+        "ipa": "/wɪˈðaʊt jər ˈhelp wi ˈwʊdənəv səkˈsiːdəd/"
+      }
+    },
+    {
+      "id": "p_102",
+      "type": "phrase",
+      "text": "give it to me",
+      "pos": "verb phrase",
+      "meaning": "それを私にください / 渡して",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ɡɪv ɪt tuː miː/",
+        "standard": "/ɡɪvɪtə mi/",
+        "fast": "/ɡɪvɪɾəmi/"
+      },
+      "phonetic_changes": [
+        "linking",
+        "elision",
+        "weak_form",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "send it to me",
+        "show it to me",
+        "hand it to me"
+      ],
+      "hint": "give it が連結し、it の /t/ と to の /t/ が融合して1つの /t/（または /ɾ/）になります。",
+      "example": {
+        "sentence": "Please give it to me when you finish.",
+        "translation": "終わったらそれを私に渡してください。",
+        "ipa": "/ˈpliːz ˈɡɪvɪtə mi wen ju ˈfɪnɪʃ/"
+      }
+    },
+    {
+      "id": "p_103",
+      "type": "phrase",
+      "text": "tell me about it",
+      "pos": "clause",
+      "meaning": "それについて話して / 全くその通りだよ",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/tel miː əbaʊt ɪt/",
+        "standard": "/tel mi əbaʊɾɪt/",
+        "fast": "/temi əbaʊɾɪ/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "flapping",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "talk to me about it",
+        "think about it",
+        "forget about it"
+      ],
+      "hint": "about の /t/ が it と連結して弾き音 /ɾ/ になり「アバウリッ」と聞こえます。",
+      "example": {
+        "sentence": "That sounds exciting, tell me about it!",
+        "translation": "楽しそうですね、詳しく教えてください！",
+        "ipa": "/ðæt ˈsaʊndz ɪkˈsaɪɾɪŋ ˈtel mi əˈbaʊɾɪt/"
+      }
+    },
+    {
+      "id": "p_104",
+      "type": "phrase",
+      "text": "let me see",
+      "pos": "clause",
+      "meaning": "えーっと / ちょっと見せて",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/let miː siː/",
+        "standard": "/lemi siː/",
+        "fast": "/ləmi si/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "let me know",
+        "let me go",
+        "let me try"
+      ],
+      "hint": "let me が融合して lemme (/ˈlemi/) になり、t が脱落します。",
+      "example": {
+        "sentence": "Hmm, let me see if I can find it.",
+        "translation": "うーん、見つけられるか見てみますね。",
+        "ipa": "/ˈhm ˈlemi ˈsiː ɪf aɪ kæn ˈfaɪnd ɪt/"
+      }
+    },
+    {
+      "id": "p_105",
+      "type": "phrase",
+      "text": "give me a second",
+      "pos": "clause",
+      "meaning": "ちょっと待って",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ɡɪv miː eɪ sekənd/",
+        "standard": "/ɡɪmi ə sekənd/",
+        "fast": "/ɡɪmi ə sekən/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "assimilation",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "give me a hand",
+        "give me a break",
+        "give me a call"
+      ],
+      "hint": "give me が gimme (/ˈɡɪmi/) に縮み、語末の nd の /d/ も脱落しがちです。",
+      "example": {
+        "sentence": "Give me a second to save this file.",
+        "translation": "このファイルを保存するのでちょっと待ってください。",
+        "ipa": "/ˈɡɪmi ə ˈsekənd tə ˈseɪv ðɪs ˈfaɪl/"
+      }
+    },
+    {
+      "id": "p_106",
+      "type": "phrase",
+      "text": "where did you",
+      "pos": "phrase",
+      "meaning": "どこであなたは〜しましたか",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/wer dɪd juː/",
+        "standard": "/wer dɪdʒu/",
+        "fast": "/werdʒə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "when did you",
+        "what did you",
+        "why did you"
+      ],
+      "hint": "did + you が /dɪdʒu/ に同化し、高速では /ˈwerdʒə/ と1語のように縮みます。",
+      "example": {
+        "sentence": "Where did you buy that nice jacket?",
+        "translation": "その素敵なジャケットはどこで買いましたか。",
+        "ipa": "/ˈwer dɪdʒu ˈbaɪ ðæt ˈnaɪs ˈdʒækɪt/"
+      }
+    },
+    {
+      "id": "p_107",
+      "type": "phrase",
+      "text": "when did you",
+      "pos": "phrase",
+      "meaning": "いつあなたは〜しましたか",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/wen dɪd juː/",
+        "standard": "/wen dɪdʒu/",
+        "fast": "/wendʒə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "elision",
+        "weak_form"
+      ],
+      "homophones": [],
+      "distractors": [
+        "where did you",
+        "how did you",
+        "what did you"
+      ],
+      "hint": "did you の /dʒ/ 同化に加えて、高速会話では when と融合して /ˈwendʒə/ になります。",
+      "example": {
+        "sentence": "When did you get back from Tokyo?",
+        "translation": "東京からいつ戻ってきましたか。",
+        "ipa": "/ˈwen dɪdʒu ˈɡet ˈbæk frəm ˈtoʊkioʊ/"
+      }
+    },
+    {
+      "id": "p_108",
+      "type": "phrase",
+      "text": "why don't you",
+      "pos": "phrase",
+      "meaning": "〜したらどうですか",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/waɪ doʊnt juː/",
+        "standard": "/waɪ doʊntʃu/",
+        "fast": "/waɪɾəntʃə/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "why didn't you",
+        "why can't you",
+        "what don't you"
+      ],
+      "hint": "don't + you が /doʊntʃu/ に同化し、くだけた会話では do が弱まって /ˈwaɪɾəntʃə/ に近くなります。",
+      "example": {
+        "sentence": "Why don't you take a short rest?",
+        "translation": "少し休憩したらどうですか。",
+        "ipa": "/ˈwaɪ ˈdoʊntʃu ˈteɪk ə ˈʃɔːrt ˈrest/"
+      }
+    },
+    {
+      "id": "p_109",
+      "type": "phrase",
+      "text": "it doesn't matter",
+      "pos": "clause",
+      "meaning": "問題ありません / 構いません",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ɪt dʌzənt mætər/",
+        "standard": "/ɪʔ dʌzən mæɾər/",
+        "fast": "/dʌzəmæɾər/"
+      },
+      "phonetic_changes": [
+        "elision",
+        "flapping",
+        "assimilation"
+      ],
+      "homophones": [],
+      "distractors": [
+        "it makes sense",
+        "it takes time",
+        "it looks good"
+      ],
+      "hint": "it の /t/ と doesn't の /t/ が落ち、matter の tt が弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "It doesn't matter which color you choose.",
+        "translation": "どの色を選んでも構いませんよ。",
+        "ipa": "/ɪʔ ˈdʌzən ˈmæɾər ˈwɪtʃ ˈkʌlər ju ˈtʃuːz/"
+      }
+    },
+    {
+      "id": "p_110",
+      "type": "phrase",
+      "text": "I'll let you know",
+      "pos": "clause",
+      "meaning": "お知らせしますね",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/aɪl let juː noʊ/",
+        "standard": "/aɪl letʃu noʊ/",
+        "fast": "/aɪletʃənoʊ/"
+      },
+      "phonetic_changes": [
+        "assimilation",
+        "weak_form",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "let me know",
+        "I will tell you",
+        "I'll call you back"
+      ],
+      "hint": "let + you が同化して /letʃu/（レチュ）になり、高速では I'll の /l/ と融合します。",
+      "example": {
+        "sentence": "I'll let you know as soon as I hear back.",
+        "translation": "返事が来次第お知らせしますね。",
+        "ipa": "/aɪl ˈletʃu ˈnoʊ əz ˈsuːn əz aɪ ˈhɪr ˈbæk/"
+      }
+    },
+    {
+      "id": "p_111",
+      "type": "phrase",
+      "text": "as far as I know",
+      "pos": "clause",
+      "meaning": "私の知る限りでは",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/æz fɑːr æz aɪ noʊ/",
+        "standard": "/əz fɑːrəzaɪ noʊ/",
+        "fast": "/əzfɑːrzaɪ noʊ/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "as soon as possible",
+        "as long as I can",
+        "as well as I know"
+      ],
+      "hint": "2つの as が弱形 /əz/ になり、far as I が途切れず /ˈfɑːrəzaɪ/ と連結します。",
+      "example": {
+        "sentence": "As far as I know, the shop is still open.",
+        "translation": "私の知る限り、その店はまだ開いています。",
+        "ipa": "/əz ˈfɑːrəzaɪ ˈnoʊ ðə ˈʃɑːp ɪz ˈstɪl ˈoʊpən/"
+      }
+    },
+    {
+      "id": "p_112",
+      "type": "phrase",
+      "text": "sooner or later",
+      "pos": "phrase",
+      "meaning": "遅かれ早かれ",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/suːnər ɔːr leɪtər/",
+        "standard": "/suːnərər leɪɾər/",
+        "fast": "/suːnərə leɪɾər/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "flapping"
+      ],
+      "homophones": [],
+      "distractors": [
+        "more or less",
+        "now or never",
+        "time after time"
+      ],
+      "hint": "or が弱形 /ər/ になって sooner の /r/ と連結し、later は弾き音 /ɾ/ になります。",
+      "example": {
+        "sentence": "Sooner or later, we will have to decide.",
+        "translation": "遅かれ早かれ、決断しなければなりません。",
+        "ipa": "/ˈsuːnərər ˈleɪɾər wi wɪl ˈhæv tə dɪˈsaɪd/"
+      }
+    },
+    {
+      "id": "p_113",
+      "type": "phrase",
+      "text": "more or less",
+      "pos": "phrase",
+      "meaning": "多かれ少なかれ / だいたい",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/mɔːr ɔːr les/",
+        "standard": "/mɔːrər les/",
+        "fast": "/mɔːrəles/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "sooner or later",
+        "at least",
+        "more and more"
+      ],
+      "hint": "or が弱形 /ər/ になり more の /r/ とつながって「モーラレス」のように発音されます。",
+      "example": {
+        "sentence": "The report is more or less finished.",
+        "translation": "レポートはだいたい終わっています。",
+        "ipa": "/ðə rɪˈpɔːrt ɪz ˈmɔːrər ˈles ˈfɪnɪʃt/"
+      }
+    },
+    {
+      "id": "p_114",
+      "type": "phrase",
+      "text": "in the middle of",
+      "pos": "phrase",
+      "meaning": "〜の真っ最中に / 真ん中に",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ɪn ðiː mɪdəl ɑːv/",
+        "standard": "/ɪn ðə mɪɾələv/",
+        "fast": "/ɪnə mɪɾələ/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "flapping",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "at the end of",
+        "in front of",
+        "on top of"
+      ],
+      "hint": "the と of が弱形になり、middle の dd が軽い弾き音 /ɾ/ のように発音され、高速では /v/ も落ちます。",
+      "example": {
+        "sentence": "Sorry, I'm in the middle of a meeting.",
+        "translation": "すみません、今会議の真っ最中です。",
+        "ipa": "/ˈsɑːri aɪm ɪn ðə ˈmɪɾələv ə ˈmiːɾɪŋ/"
+      }
+    },
+    {
+      "id": "p_115",
+      "type": "phrase",
+      "text": "on the other hand",
+      "pos": "phrase",
+      "meaning": "一方で / 他方では",
+      "level": 3,
+      "ipa": {
+        "dictionary": "/ɑːn ðiː ʌðər hænd/",
+        "standard": "/ɑːn ði ˈʌðər hænd/",
+        "fast": "/ən ði ˈʌðəræn/"
+      },
+      "phonetic_changes": [
+        "weak_form",
+        "linking",
+        "elision"
+      ],
+      "homophones": [],
+      "distractors": [
+        "in the long run",
+        "by the way",
+        "at the same time"
+      ],
+      "hint": "other が母音始まりなので the は /ði/ になり、高速では hand の /h/ と /d/ が脱落します。",
+      "example": {
+        "sentence": "On the other hand, this option is much cheaper.",
+        "translation": "一方で、こちらの選択肢のほうがずっと安いです。",
+        "ipa": "/ɑːn ði ˈʌðər ˈhænd ðɪs ˈɑːpʃən ɪz ˈmʌtʃ ˈtʃiːpər/"
       }
     }
   ]
