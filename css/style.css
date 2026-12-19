@@ -66,13 +66,22 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+button,
+select,
+input {
+  touch-action: manipulation;
+}
+
 /* ==========================================================================
    2. Layout & Header
    ========================================================================== */
 .app-shell {
   max-width: 780px;
   margin: 0 auto;
-  padding: 24px 16px 48px;
+  padding: calc(24px + env(safe-area-inset-top, 0px))
+    calc(16px + env(safe-area-inset-right, 0px))
+    calc(48px + env(safe-area-inset-bottom, 0px))
+    calc(16px + env(safe-area-inset-left, 0px));
 }
 
 .app-header {
@@ -924,8 +933,19 @@ kbd {
    11. Responsive
    ========================================================================== */
 @media (max-width: 600px) {
+  .app-shell {
+    padding: calc(16px + env(safe-area-inset-top, 0px))
+      calc(12px + env(safe-area-inset-right, 0px))
+      calc(36px + env(safe-area-inset-bottom, 0px))
+      calc(12px + env(safe-area-inset-left, 0px));
+  }
+
   .card {
     padding: 18px 15px;
+  }
+
+  .level-select {
+    font-size: 1rem;
   }
 
   .choices-grid {
@@ -942,5 +962,12 @@ kbd {
 
   .btn-next {
     width: 100%;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  kbd,
+  .footer-shortcuts {
+    display: none;
   }
 }

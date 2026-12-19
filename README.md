@@ -24,6 +24,8 @@
 - **音声読み上げ & 復習モード**
   - Web Speech API（`window.speechSynthesis` / `en-US`）による単語・フレーズ・例文の音声再生
   - セッション終了後、間違えた問題だけを抽出して再挑戦可能
+- **スマホ対応・PWA（ホーム画面に追加 / オフライン動作）**
+  - GitHub Pages などの HTTPS 環境からスマホのホーム画面に追加可能（Network-First の Service Worker によりオフラインでも学習継続可能）
 
 ### キーボードショートカット
 
@@ -68,15 +70,36 @@ uv run pytest -v
 
 ---
 
+## GitHub Pages での公開・スマホからの利用
+
+`.github/workflows/deploy-pages.yml` により、`master` ブランチへプッシュすると自動でテスト（`uv run pytest`）を実行し、公開用ファイルのみを GitHub Pages にデプロイします。
+
+### 初回の公開設定（GitHub 側）
+1. リポジトリの公開設定を **Public** にする（**Settings → General → Danger Zone → Change visibility**）
+2. **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選択する
+3. `master` へのプッシュ（または **Actions → Deploy to GitHub Pages → Run workflow**）後、以下の URL で公開されます：
+   - `https://skr39.github.io/ipa-quiz-app/`
+
+### スマホのホーム画面に追加（PWA）
+- **iPhone (Safari)**: 公開 URL を開く → 共有ボタン（□↑）→「ホーム画面に追加」
+- **Android (Chrome)**: 公開 URL を開く → メニュー（⋮）→「ホーム画面に追加」または「アプリをインストール」
+
+---
+
 ## ディレクトリ構成
 
 ```text
 .
+├── .github/workflows/
+│   └── deploy-pages.yml            # テスト＆GitHub Pages自動デプロイ
 ├── index.html                      # メイン画面
+├── manifest.webmanifest            # PWAマニフェスト
+├── sw.js                           # オフライン対応 Service Worker (Network-First)
+├── icons/                          # PWA・ファビコン用アイコン (SVG / PNG)
 ├── css/
-│   └── style.css                   # レイアウト・IPAフォント設定
+│   └── style.css                   # レイアウト・IPAフォント・レスポンシブ設定
 ├── js/
-│   ├── app.js                      # エントリポイント・イベント制御
+│   ├── app.js                      # エントリポイント・イベント制御・SW登録
 │   ├── dom.js                      # DOM要素参照
 │   ├── quiz.js                     # 出題管理・正誤判定・ヒント生成ロジック
 │   ├── renderer.js                 # 画面描画・ボーナスステージ表示制御
@@ -87,7 +110,7 @@ uv run pytest -v
 │   ├── validator.py                # スキーマ・IPA記法・横断整合性バリデータ
 │   ├── test_words.py               # 実データ検証テスト
 │   ├── test_validator_unit.py      # バリデータ異常系・境界値テスト
-│   └── test_frontend_integrity.py  # HTML/CSS/JS/HTTP配信の静的契約テスト
+│   └── test_frontend_integrity.py  # HTML/CSS/JS/PWA/HTTP配信の静的契約テスト
 └── app_plan.md                     # アプリ仕様書・AI開発ガイドライン
 ```
 

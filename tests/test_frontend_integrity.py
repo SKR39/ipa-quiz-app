@@ -25,6 +25,8 @@ class _IndexHtmlInspector(HTMLParser):
         self.html_lang: str | None = None
         self.ids: list[str] = []
         self.stylesheets: list[str] = []
+        self.manifest_links: list[str] = []
+        self.icon_links: list[str] = []
         self.module_scripts: list[str] = []
         self.data_attrs: dict[str, set[str]] = {
             "data-mode": set(),
@@ -43,8 +45,15 @@ class _IndexHtmlInspector(HTMLParser):
         if "id" in attr_map and attr_map["id"]:
             self.ids.append(attr_map["id"])
 
-        if tag == "link" and attr_map.get("rel") == "stylesheet":
-            self.stylesheets.append(attr_map.get("href", ""))
+        if tag == "link":
+            rel_tokens = set(attr_map.get("rel", "").split())
+            href = attr_map.get("href", "")
+            if "stylesheet" in rel_tokens:
+                self.stylesheets.append(href)
+            if "manifest" in rel_tokens:
+                self.manifest_links.append(href)
+            if "icon" in rel_tokens or "apple-touch-icon" in rel_tokens:
+                self.icon_links.append(href)
 
         if tag == "script" and attr_map.get("type") == "module":
             self.module_scripts.append(attr_map.get("src", ""))
@@ -81,6 +90,8 @@ def _all_js_sources() -> dict[str, str]:
 def test_required_project_files_exist() -> None:
     expected = [
         "index.html",
+        "manifest.webmanifest",
+        "sw.js",
         "css/style.css",
         "js/app.js",
         "js/dom.js",
@@ -88,6 +99,11 @@ def test_required_project_files_exist() -> None:
         "js/renderer.js",
         "js/speech.js",
         "data/words.json",
+        "icons/icon.svg",
+        "icons/icon-192.png",
+        "icons/icon-512.png",
+        "icons/apple-touch-icon.png",
+        ".github/workflows/deploy-pages.yml",
     ]
     for rel_path in expected:
         full_path = ROOT_DIR / rel_path
@@ -100,9 +116,16 @@ def test_html_uses_github_pages_compatible_relative_paths(
 ) -> None:
     assert parsed_html.html_lang == "ja"
     assert parsed_html.stylesheets == ["./css/style.css"]
+    assert parsed_html.manifest_links == ["./manifest.webmanifest"]
+    assert len(parsed_html.icon_links) >= 2
     assert parsed_html.module_scripts == ["./js/app.js"]
 
-    for rel_ref in [*parsed_html.stylesheets, *parsed_html.module_scripts]:
+    for rel_ref in [
+        *parsed_html.stylesheets,
+        *parsed_html.manifest_links,
+        *parsed_html.icon_links,
+        *parsed_html.module_scripts,
+    ]:
         assert rel_ref.startswith("./"), (
             f"Asset path {rel_ref!r} should be relative ('./...') for GitHub Pages compatibility"
         )
@@ -112,6 +135,40 @@ def test_html_uses_github_pages_compatible_relative_paths(
     assert 'fetch("./data/words.json"' in app_js, (
         "js/app.js must fetch './data/words.json' using a relative path"
     )
+    assert 'register("./sw.js")' in app_js, (
+        "js/app.js must register './sw.js' using a relative path"
+    )
+
+
+def test_pwa_manifest_and_service_worker_integrity() -> None:
+    manifest_path = ROOT_DIR / "manifest.webmanifest"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+
+    assert manifest["start_url"] == "./"
+    assert manifest["scope"] == "./"
+    assert manifest["display"] == "standalone"
+    assert isinstance(manifest.get("icons"), list) and len(manifest["icons"]) >= 3
+
+    for icon in manifest["icons"]:
+        src = icon["src"]
+        assert src.startswith("./"), f"Manifest icon path must be relative: {src!r}"
+        assert (ROOT_DIR / src[2:]).is_file(), f"Missing manifest icon: {src}"
+
+    sw_source = (ROOT_DIR / "sw.js").read_text(encoding="utf-8")
+    precache_match = re.search(
+        r"const\s+PRECACHE_ASSETS\s*=\s*\[([^\]]+)\];",
+        sw_source,
+        flags=re.MULTILINE,
+    )
+    assert precache_match, "Could not find PRECACHE_ASSETS array in sw.js"
+    precache_entries = re.findall(r'"([^"]+)"', precache_match.group(1))
+    assert len(precache_entries) >= 8
+
+    for entry in precache_entries:
+        assert entry.startswith("./"), f"SW precache entry must be relative: {entry!r}"
+        if entry == "./":
+            continue
+        assert (ROOT_DIR / entry[2:]).is_file(), f"Missing SW precache asset: {entry}"
 
 
 def test_html_has_no_duplicate_ids_and_matches_all_js_dom_lookups(
@@ -272,6 +329,8 @@ def test_static_http_server_delivers_all_assets() -> None:
         endpoints = [
             ("/", "text/html"),
             ("/index.html", "text/html"),
+            ("/manifest.webmanifest", None),
+            ("/sw.js", "javascript"),
             ("/css/style.css", "text/css"),
             ("/js/app.js", "javascript"),
             ("/js/dom.js", "javascript"),
@@ -279,17 +338,24 @@ def test_static_http_server_delivers_all_assets() -> None:
             ("/js/renderer.js", "javascript"),
             ("/js/speech.js", "javascript"),
             ("/data/words.json", "application/json"),
+            ("/icons/icon.svg", "image/svg+xml"),
+            ("/icons/icon-192.png", "image/png"),
+            ("/icons/icon-512.png", "image/png"),
+            ("/icons/apple-touch-icon.png", "image/png"),
         ]
         for path, expected_mime_substr in endpoints:
             url = f"http://127.0.0.1:{port}{path}"
             with urllib.request.urlopen(url, timeout=3) as resp:
                 assert resp.status == 200
                 content_type = resp.headers.get("Content-Type", "").lower()
-                assert expected_mime_substr in content_type, (
-                    f"{path}: expected {expected_mime_substr!r} in Content-Type {content_type!r}"
-                )
-                body = resp.read().decode("utf-8")
-                assert len(body) > 0
+                if expected_mime_substr is not None:
+                    assert expected_mime_substr in content_type, (
+                        f"{path}: expected {expected_mime_substr!r} in Content-Type {content_type!r}"
+                    )
+                raw = resp.read()
+                assert len(raw) > 0
+                if path == "/manifest.webmanifest":
+                    json.loads(raw.decode("utf-8"))
     finally:
         server.shutdown()
         server.server_close()
