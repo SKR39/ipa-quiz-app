@@ -24,7 +24,83 @@
           <p class="app-subtitle">発音記号と音声変化（Connected Speech）で鍛える英語クイズ</p>
         </div>
       </div>
+      <button
+        type="button"
+        id="toggle-stats-btn"
+        class="btn-stats-toggle"
+        aria-expanded="false"
+        aria-controls="stats-panel"
+      >
+        <span>📊 学習記録</span>
+        <span id="header-due-badge" class="header-due-badge" hidden>0</span>
+      </button>
     </header>
+
+    <section id="study-summary-bar" class="study-summary-bar" aria-label="学習サマリー">
+      <div class="summary-metric">
+        <span class="summary-label">今日</span>
+        <strong id="stat-today" class="summary-value">0問</strong>
+      </div>
+      <div class="summary-metric">
+        <span class="summary-label">連続</span>
+        <strong id="stat-streak" class="summary-value">0日</strong>
+      </div>
+      <div class="summary-metric">
+        <span class="summary-label">復習待ち</span>
+        <strong id="stat-due" class="summary-value">0問</strong>
+      </div>
+      <div class="summary-metric">
+        <span class="summary-label">学習済み</span>
+        <strong id="stat-reviewed" class="summary-value">0 / 0</strong>
+      </div>
+    </section>
+
+    <section id="stats-panel" class="card stats-panel" aria-label="学習履歴と弱点分析" hidden>
+      <div class="stats-panel-header">
+        <h2 class="stats-panel-title">学習履歴・弱点分析</h2>
+        <button type="button" id="close-stats-btn" class="btn-ghost">✕ 閉じる</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stats-section">
+          <h3 class="stats-section-title">音声変化タグ別の正答率</h3>
+          <div id="phonetic-stats-list" class="phonetic-stats-list"></div>
+        </div>
+
+        <div class="stats-section">
+          <h3 class="stats-section-title">苦手な問題（トップ5）</h3>
+          <div id="weak-items-list" class="weak-items-list"></div>
+          <button type="button" id="start-weak-review-btn" class="btn-secondary" hidden>
+            苦手な問題を復習する
+          </button>
+        </div>
+      </div>
+
+      <div class="stats-section stats-backup-section">
+        <h3 class="stats-section-title">バックアップ / 復元</h3>
+        <p class="backup-note">
+          iOS Safari のデータ自動消去に備え、学習履歴を JSON ファイルで保存・復元できます。
+        </p>
+        <div class="backup-actions">
+          <button type="button" id="export-progress-btn" class="btn-secondary">
+            JSON を書き出す
+          </button>
+          <button type="button" id="import-progress-btn" class="btn-secondary">
+            JSON を読み込む
+          </button>
+          <input
+            type="file"
+            id="import-progress-input"
+            accept="application/json,.json"
+            hidden
+          />
+          <button type="button" id="reset-progress-btn" class="btn-danger-ghost">
+            学習記録を初期化
+          </button>
+        </div>
+        <p id="backup-status-msg" class="backup-status-msg" role="status" hidden></p>
+      </div>
+    </section>
 
     <section class="controls-panel" aria-label="出題設定">
       <div class="control-block">
@@ -71,6 +147,21 @@
           <option value="2">Lv.2 標準</option>
           <option value="3">Lv.3 応用</option>
         </select>
+      </div>
+
+      <div class="control-block">
+        <span class="control-label">出題範囲</span>
+        <div class="segmented" id="deck-mode-group" role="group" aria-label="出題範囲">
+          <button type="button" class="seg-btn is-active" data-deck-mode="all" aria-pressed="true">
+            すべて
+          </button>
+          <button type="button" class="seg-btn" data-deck-mode="due" aria-pressed="false">
+            今日の復習 <span id="due-count-pill" class="count-pill">0</span>
+          </button>
+          <button type="button" class="seg-btn" data-deck-mode="weak" aria-pressed="false">
+            苦手 <span id="weak-count-pill" class="count-pill">0</span>
+          </button>
+        </div>
       </div>
     </section>
 
@@ -145,6 +236,7 @@
           <div id="result-banner" class="result-banner">
             <strong id="result-status" class="result-status">正解！</strong>
             <span id="user-answer-note" class="user-answer-note"></span>
+            <span id="srs-next-review" class="srs-badge" hidden></span>
           </div>
 
           <div class="answer-summary">
