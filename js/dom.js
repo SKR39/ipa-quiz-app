@@ -89,4 +89,6 @@ export const dom = {
   finalScoreSummary: document.getElementById("final-score-summary"),
   retryMissedBtn: document.getElementById("retry-missed-btn"),
   restartBtn: document.getElementById("restart-btn"),
+
+  appVersion: document.getElementById("app-version"),
 };

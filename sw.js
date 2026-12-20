@@ -17,6 +17,7 @@ const PRECACHE_ASSETS = [
   "./js/speech.js",
   "./js/srs.js",
   "./js/storage.js",
+  "./js/version.js",
   "./data/words.json",
   "./manifest.webmanifest",
   "./icons/icon.svg",
