@@ -28,6 +28,7 @@ import {
   resetProgress,
   saveProgress,
 } from "./storage.js";
+import { APP_VERSION } from "./version.js";
 
 let session = null;
 let progressState = null;
@@ -358,6 +359,9 @@ function bindEvents() {
 }
 
 async function bootstrap() {
+  if (dom.appVersion) {
+    dom.appVersion.textContent = `v${APP_VERSION}`;
+  }
   initSpeech();
   syncAudioButtonsSupport();
 

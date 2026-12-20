@@ -101,6 +101,7 @@ def test_required_project_files_exist() -> None:
         "js/speech.js",
         "js/srs.js",
         "js/storage.js",
+        "js/version.js",
         "data/words.json",
         "icons/icon.svg",
         "icons/icon-192.png",
@@ -140,6 +141,23 @@ def test_html_uses_github_pages_compatible_relative_paths(
     )
     assert 'register("./sw.js")' in app_js, (
         "js/app.js must register './sw.js' using a relative path"
+    )
+
+
+def test_app_version_matches_pyproject_toml() -> None:
+    pyproject_text = (ROOT_DIR / "pyproject.toml").read_text(encoding="utf-8")
+    pyproject_match = re.search(r'^version\s*=\s*"([^"]+)"', pyproject_text, flags=re.MULTILINE)
+    assert pyproject_match, "Could not find version in pyproject.toml"
+
+    version_js = (JS_DIR / "version.js").read_text(encoding="utf-8")
+    js_match = re.search(
+        r'export\s+const\s+APP_VERSION\s*=\s*"([^"]+)"',
+        version_js,
+    )
+    assert js_match, "Could not find APP_VERSION export in js/version.js"
+    assert js_match.group(1) == pyproject_match.group(1), (
+        f"js/version.js ({js_match.group(1)!r}) does not match "
+        f"pyproject.toml ({pyproject_match.group(1)!r})"
     )
 
 
@@ -343,6 +361,7 @@ def test_static_http_server_delivers_all_assets() -> None:
             ("/js/speech.js", "javascript"),
             ("/js/srs.js", "javascript"),
             ("/js/storage.js", "javascript"),
+            ("/js/version.js", "javascript"),
             ("/data/words.json", "application/json"),
             ("/icons/icon.svg", "image/svg+xml"),
             ("/icons/icon-192.png", "image/png"),
