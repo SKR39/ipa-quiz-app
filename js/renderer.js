@@ -11,6 +11,12 @@ import {
   normalizeAnswer,
 } from "./quiz.js";
 import { isSpeechSupported } from "./speech.js";
+import {
+  WEAK_ACCURACY_THRESHOLD,
+  computeWeaknessStats,
+  formatIntervalLabel,
+  formatQualityLabel,
+} from "./srs.js";
 
 export function updateSegmentedActive(container, attrName, activeValue) {
   const buttons = container.querySelectorAll(`button[${attrName}]`);
@@ -19,6 +25,128 @@ export function updateSegmentedActive(container, attrName, activeValue) {
     btn.classList.toggle("is-active", isMatch);
     btn.setAttribute("aria-pressed", String(isMatch));
   });
+}
+
+export function syncControlsFromSession(session) {
+  updateSegmentedActive(dom.modeGroup, "data-mode", session.mode);
+  dom.ipaSpeedWrapper.hidden = session.mode !== "phrase";
+  updateSegmentedActive(dom.ipaSpeedGroup, "data-speed", session.phraseSpeed);
+  updateSegmentedActive(dom.answerModeGroup, "data-answer-mode", session.answerMode);
+  dom.levelSelect.value = session.levelFilter;
+  updateSegmentedActive(dom.deckModeGroup, "data-deck-mode", session.deckMode);
+}
+
+function buildPhoneticStatRow(entry) {
+  const row = document.createElement("div");
+  row.className = "phonetic-stat-row";
+
+  const header = document.createElement("div");
+  header.className = "phonetic-stat-header";
+
+  const name = document.createElement("span");
+  name.className = "phonetic-stat-name";
+  name.textContent = formatPhoneticChange(entry.tag);
+
+  const val = document.createElement("span");
+  val.className = "phonetic-stat-value";
+  const hasAttempts = entry.accuracy !== null;
+  const pct = hasAttempts ? Math.round(entry.accuracy * 100) : 0;
+  val.textContent = hasAttempts ? `${pct}% (${entry.correct}/${entry.attempts})` : "未学習";
+
+  header.append(name, val);
+
+  const track = document.createElement("div");
+  track.className = "phonetic-bar-track";
+
+  const fill = document.createElement("div");
+  fill.className = "phonetic-bar-fill";
+  if (!hasAttempts) {
+    fill.classList.add("is-unpracticed");
+    fill.style.width = "0%";
+  } else {
+    fill.style.width = `${pct}%`;
+    if (entry.accuracy < WEAK_ACCURACY_THRESHOLD) {
+      fill.classList.add("is-weak");
+    } else if (entry.accuracy >= 0.85) {
+      fill.classList.add("is-strong");
+    }
+  }
+
+  track.appendChild(fill);
+  row.append(header, track);
+  return row;
+}
+
+function buildWeakItemRow(entry) {
+  const row = document.createElement("div");
+  row.className = "weak-item-row";
+
+  const main = document.createElement("div");
+  main.className = "weak-item-main";
+
+  const text = document.createElement("span");
+  text.className = "weak-item-text";
+  text.lang = "en";
+  text.textContent = entry.item.text;
+
+  const ipa = document.createElement("span");
+  ipa.className = "weak-item-ipa";
+  ipa.lang = "en";
+  ipa.textContent = entry.item.ipa.standard;
+
+  main.append(text, ipa);
+
+  const meta = document.createElement("span");
+  meta.className = "weak-item-meta";
+  const pct = Math.round(entry.accuracy * 100);
+  meta.textContent = `正答率 ${pct}%・誤答 ${entry.card.wrongCount}回`;
+
+  row.append(main, meta);
+  return row;
+}
+
+export function renderLearningDashboard(session, progressState) {
+  if (!session || !progressState) return;
+
+  const stats = computeWeaknessStats(
+    session.allItems,
+    progressState.cards,
+    progressState.daily
+  );
+
+  dom.statToday.textContent =
+    stats.todayAnswered > 0
+      ? `${stats.todayAnswered}問 (正答${stats.todayCorrect})`
+      : "0問";
+  dom.statStreak.textContent = `${stats.streakDays}日`;
+  dom.statDue.textContent = `${stats.dueTotal}問`;
+  dom.statReviewed.textContent = `${stats.totalReviewedItems} / ${stats.totalItemsCount}`;
+
+  dom.headerDueBadge.hidden = stats.dueTotal === 0;
+  if (stats.dueTotal > 0) {
+    dom.headerDueBadge.textContent = `復習 ${stats.dueTotal}`;
+  }
+
+  const deckCounts = session.getDeckCounts();
+  dom.dueCountPill.textContent = String(deckCounts.due);
+  dom.weakCountPill.textContent = String(deckCounts.weak);
+
+  dom.phoneticStatsList.replaceChildren(
+    ...stats.phoneticStats.map((entry) => buildPhoneticStatRow(entry))
+  );
+
+  if (stats.topWeakItems.length === 0) {
+    const empty = document.createElement("p");
+    empty.className = "empty-stats-note";
+    empty.textContent = "苦手な問題はまだありません。";
+    dom.weakItemsList.replaceChildren(empty);
+  } else {
+    dom.weakItemsList.replaceChildren(
+      ...stats.topWeakItems.map((entry) => buildWeakItemRow(entry))
+    );
+  }
+
+  dom.startWeakReviewBtn.hidden = stats.weakTotal === 0;
 }
 
 export function syncAudioButtonsSupport() {
@@ -277,6 +405,16 @@ export function renderResultPanel(session) {
       : "";
   }
 
+  if (answered.srsResult?.card) {
+    dom.srsNextReview.hidden = false;
+    dom.srsNextReview.textContent = `次回: ${formatIntervalLabel(
+      answered.srsResult.card.intervalDays
+    )}（${formatQualityLabel(answered.srsResult.quality)}）`;
+  } else {
+    dom.srsNextReview.hidden = true;
+    dom.srsNextReview.textContent = "";
+  }
+
   dom.answerText.textContent = item.text;
   dom.answerPos.textContent = formatPos(item.pos);
   dom.answerMeaning.textContent = item.meaning;
@@ -320,12 +458,27 @@ export function renderAnswerOutcome(session, onChoiceSelect) {
 
 export function renderQuestionView(session, onChoiceSelect) {
   dom.errorState.hidden = true;
+  dom.errorState.classList.remove("notice-info");
+  dom.errorState.classList.add("notice-error");
 
   if (session.deck.length === 0) {
     dom.quizCard.hidden = true;
     dom.completeCard.hidden = true;
     dom.errorState.hidden = false;
-    dom.errorState.textContent = "該当する条件の問題がありません。難易度フィルタを変更してください。";
+    if (session.deckMode === "due") {
+      dom.errorState.classList.remove("notice-error");
+      dom.errorState.classList.add("notice-info");
+      dom.errorState.textContent =
+        "この条件で今日復習すべき問題はありません！出題範囲を「すべて」に戻すと新しい問題を学習できます。";
+    } else if (session.deckMode === "weak") {
+      dom.errorState.classList.remove("notice-error");
+      dom.errorState.classList.add("notice-info");
+      dom.errorState.textContent =
+        "この条件で苦手な問題はありません。素晴らしい調子です！出題範囲を「すべて」に戻して学習を続けましょう。";
+    } else {
+      dom.errorState.textContent =
+        "該当する条件の問題がありません。難易度フィルタを変更してください。";
+    }
     renderStatusBar(session);
     return;
   }

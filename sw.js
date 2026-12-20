@@ -4,7 +4,7 @@
  * - Offline: falls back to cached app shell and words.json.
  */
 
-const CACHE_NAME = "ipa-quiz-app-v1";
+const CACHE_NAME = "ipa-quiz-app-v2";
 
 const PRECACHE_ASSETS = [
   "./",
@@ -15,6 +15,8 @@ const PRECACHE_ASSETS = [
   "./js/quiz.js",
   "./js/renderer.js",
   "./js/speech.js",
+  "./js/srs.js",
+  "./js/storage.js",
   "./data/words.json",
   "./manifest.webmanifest",
   "./icons/icon.svg",

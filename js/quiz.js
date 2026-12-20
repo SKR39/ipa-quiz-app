@@ -2,6 +2,8 @@
  * Core quiz domain logic: shuffling, normalization, answer evaluation, and progressive hints.
  */
 
+import { sortDueItems, sortWeakItems } from "./srs.js";
+
 export const PHONETIC_CHANGE_LABELS = {
   linking: "連結 (Linking)",
   elision: "脱落 (Elision)",
@@ -148,12 +150,16 @@ export function buildHints(item) {
 }
 
 export class QuizSession {
-  constructor(allItems) {
+  constructor(allItems, progressState = null) {
     this.allItems = allItems;
-    this.mode = "word"; // "word" | "phrase"
-    this.phraseSpeed = "standard"; // "standard" | "fast"
-    this.answerMode = "choice"; // "choice" | "text"
-    this.levelFilter = "all"; // "all" | "1" | "2" | "3"
+    this.progressState = progressState;
+
+    const prefs = progressState?.prefs || {};
+    this.mode = prefs.mode || "word"; // "word" | "phrase"
+    this.phraseSpeed = prefs.phraseSpeed || "standard"; // "standard" | "fast"
+    this.answerMode = prefs.answerMode || "choice"; // "choice" | "text"
+    this.levelFilter = prefs.levelFilter || "all"; // "all" | "1" | "2" | "3"
+    this.deckMode = prefs.deckMode || "all"; // "all" | "due" | "weak"
 
     this.deck = [];
     this.currentIndex = 0;
@@ -164,14 +170,14 @@ export class QuizSession {
     this.currentChoices = [];
     this.currentHints = [];
     this.revealedHintCount = 0;
-    this.answeredState = null; // null | { isCorrect, userAnswer, gaveUp }
+    this.answeredState = null; // null | { isCorrect, userAnswer, gaveUp, srsResult }
     this.isBonusStage = false;
     this.exampleRevealed = true;
 
     this.resetDeck();
   }
 
-  getFilteredItems() {
+  getBaseFilteredItems() {
     return this.allItems.filter((item) => {
       if (item.type !== this.mode) return false;
       if (this.levelFilter !== "all" && String(item.level) !== String(this.levelFilter)) {
@@ -181,9 +187,36 @@ export class QuizSession {
     });
   }
 
+  getDeckCounts(nowMs = Date.now()) {
+    const base = this.getBaseFilteredItems();
+    const cards = this.progressState?.cards || {};
+    return {
+      all: base.length,
+      due: sortDueItems(base, cards, nowMs).length,
+      weak: sortWeakItems(base, cards).length,
+    };
+  }
+
+  getFilteredItems(nowMs = Date.now()) {
+    const base = this.getBaseFilteredItems();
+    const cards = this.progressState?.cards || {};
+    if (this.deckMode === "due") {
+      return sortDueItems(base, cards, nowMs);
+    }
+    if (this.deckMode === "weak") {
+      return sortWeakItems(base, cards);
+    }
+    return base;
+  }
+
   resetDeck(customItems = null) {
-    const source = customItems ?? this.getFilteredItems();
-    this.deck = shuffleArray(source);
+    if (customItems) {
+      this.deck = shuffleArray(customItems);
+    } else if (this.deckMode === "all") {
+      this.deck = shuffleArray(this.getFilteredItems());
+    } else {
+      this.deck = this.getFilteredItems();
+    }
     this.currentIndex = 0;
     this.answeredCount = 0;
     this.correctCount = 0;
@@ -225,7 +258,7 @@ export class QuizSession {
     return this.currentHints[this.revealedHintCount - 1];
   }
 
-  recordAnswer({ isCorrect, userAnswer = "", gaveUp = false }) {
+  recordAnswer({ isCorrect, userAnswer = "", gaveUp = false, srsResult = null }) {
     if (this.answeredState || !this.currentItem) return this.answeredState;
 
     this.answeredCount += 1;
@@ -245,6 +278,7 @@ export class QuizSession {
       isCorrect,
       userAnswer,
       gaveUp,
+      srsResult,
     };
     return this.answeredState;
   }

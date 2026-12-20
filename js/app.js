@@ -11,19 +11,64 @@ import {
   renderExampleBox,
   renderHintButtonState,
   renderIpaComparison,
+  renderLearningDashboard,
   renderPrompt,
   renderQuestionView,
   syncAudioButtonsSupport,
+  syncControlsFromSession,
   updateSegmentedActive,
 } from "./renderer.js";
 import { initSpeech, speakText, stopSpeech } from "./speech.js";
+import { computeWeaknessStats, getLocalDateKey } from "./srs.js";
+import {
+  exportProgressJson,
+  loadProgress,
+  parseImportedProgress,
+  recordItemReview,
+  resetProgress,
+  saveProgress,
+} from "./storage.js";
 
 let session = null;
+let progressState = null;
+
+function syncAndSavePrefs() {
+  if (!session || !progressState) return;
+  progressState.prefs = {
+    mode: session.mode,
+    phraseSpeed: session.phraseSpeed,
+    answerMode: session.answerMode,
+    levelFilter: session.levelFilter,
+    deckMode: session.deckMode,
+  };
+  saveProgress(progressState);
+}
+
+function showBackupStatus(message, isError = false) {
+  dom.backupStatusMsg.hidden = false;
+  dom.backupStatusMsg.textContent = message;
+  dom.backupStatusMsg.classList.toggle("is-error", isError);
+  dom.backupStatusMsg.classList.toggle("is-success", !isError);
+}
+
+function setStatsPanelOpen(isOpen) {
+  dom.statsPanel.hidden = !isOpen;
+  dom.toggleStatsBtn.setAttribute("aria-expanded", String(isOpen));
+  if (isOpen) {
+    renderLearningDashboard(session, progressState);
+  }
+}
 
 function commitAnswer({ isCorrect, userAnswer = "", gaveUp = false }) {
   dom.homophoneNotice.hidden = true;
-  session.recordAnswer({ isCorrect, userAnswer, gaveUp });
+  const srsResult = recordItemReview(progressState, session.currentItem.id, {
+    isCorrect,
+    gaveUp,
+    revealedHintCount: session.revealedHintCount,
+  });
+  session.recordAnswer({ isCorrect, userAnswer, gaveUp, srsResult });
   renderAnswerOutcome(session, handleChoiceSelect);
+  renderLearningDashboard(session, progressState);
 }
 
 function resetDeckAndRender(customItems = null) {
@@ -100,6 +145,8 @@ function bindEvents() {
     session.mode = newMode;
     updateSegmentedActive(dom.modeGroup, "data-mode", newMode);
     dom.ipaSpeedWrapper.hidden = newMode !== "phrase";
+    syncAndSavePrefs();
+    renderLearningDashboard(session, progressState);
     resetDeckAndRender();
   });
 
@@ -107,6 +154,7 @@ function bindEvents() {
     if (newSpeed === session.phraseSpeed) return;
     session.phraseSpeed = newSpeed;
     updateSegmentedActive(dom.ipaSpeedGroup, "data-speed", newSpeed);
+    syncAndSavePrefs();
     renderPrompt(session);
     if (session.answeredState && session.currentItem) {
       renderIpaComparison(session, session.currentItem);
@@ -117,12 +165,113 @@ function bindEvents() {
     if (newAnswerMode === session.answerMode) return;
     session.answerMode = newAnswerMode;
     updateSegmentedActive(dom.answerModeGroup, "data-answer-mode", newAnswerMode);
+    syncAndSavePrefs();
     renderAnswerInputs(session, handleChoiceSelect);
+  });
+
+  bindSegmentedGroup(dom.deckModeGroup, "data-deck-mode", (newDeckMode) => {
+    if (newDeckMode === session.deckMode) return;
+    session.deckMode = newDeckMode;
+    updateSegmentedActive(dom.deckModeGroup, "data-deck-mode", newDeckMode);
+    syncAndSavePrefs();
+    renderLearningDashboard(session, progressState);
+    resetDeckAndRender();
   });
 
   dom.levelSelect.addEventListener("change", () => {
     session.levelFilter = dom.levelSelect.value;
+    syncAndSavePrefs();
+    renderLearningDashboard(session, progressState);
     resetDeckAndRender();
+  });
+
+  dom.toggleStatsBtn.addEventListener("click", () => {
+    setStatsPanelOpen(dom.statsPanel.hidden);
+  });
+  dom.closeStatsBtn.addEventListener("click", () => setStatsPanelOpen(false));
+
+  dom.startWeakReviewBtn.addEventListener("click", () => {
+    const stats = computeWeaknessStats(
+      session.allItems,
+      progressState.cards,
+      progressState.daily
+    );
+    if (stats.weakTotal === 0) return;
+
+    const currentCounts = session.getDeckCounts();
+    if (currentCounts.weak === 0) {
+      if (session.mode === "word" && stats.weakWords === 0 && stats.weakPhrases > 0) {
+        session.mode = "phrase";
+      } else if (session.mode === "phrase" && stats.weakPhrases === 0 && stats.weakWords > 0) {
+        session.mode = "word";
+      }
+      session.levelFilter = "all";
+    }
+    session.deckMode = "weak";
+    setStatsPanelOpen(false);
+    syncControlsFromSession(session);
+    syncAndSavePrefs();
+    renderLearningDashboard(session, progressState);
+    resetDeckAndRender();
+  });
+
+  dom.exportProgressBtn.addEventListener("click", () => {
+    const jsonText = exportProgressJson(progressState);
+    const blob = new Blob([jsonText], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `ipa-quiz-progress-${getLocalDateKey()}.json`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+    showBackupStatus("学習データを JSON ファイルに書き出しました。");
+  });
+
+  dom.importProgressBtn.addEventListener("click", () => {
+    dom.importProgressInput.click();
+  });
+
+  dom.importProgressInput.addEventListener("change", async () => {
+    const file = dom.importProgressInput.files?.[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const imported = parseImportedProgress(text);
+      progressState = imported;
+      saveProgress(progressState);
+      session.progressState = progressState;
+      session.mode = progressState.prefs.mode;
+      session.phraseSpeed = progressState.prefs.phraseSpeed;
+      session.answerMode = progressState.prefs.answerMode;
+      session.levelFilter = progressState.prefs.levelFilter;
+      session.deckMode = progressState.prefs.deckMode;
+      syncControlsFromSession(session);
+      renderLearningDashboard(session, progressState);
+      resetDeckAndRender();
+      showBackupStatus("学習データを読み込みました。");
+    } catch (err) {
+      showBackupStatus(`読み込みに失敗しました: ${err.message}`, true);
+    } finally {
+      dom.importProgressInput.value = "";
+    }
+  });
+
+  dom.resetProgressBtn.addEventListener("click", () => {
+    const confirmed = window.confirm(
+      "すべての学習履歴・SRSデータを初期化しますか？この操作は取り消せません。"
+    );
+    if (!confirmed) return;
+
+    progressState = resetProgress();
+    session.progressState = progressState;
+    session.deckMode = "all";
+    syncControlsFromSession(session);
+    syncAndSavePrefs();
+    renderLearningDashboard(session, progressState);
+    resetDeckAndRender();
+    showBackupStatus("学習履歴を初期化しました。");
   });
 
   dom.resetDeckBtn.addEventListener("click", () => resetDeckAndRender());
@@ -158,6 +307,14 @@ function bindEvents() {
   });
 
   document.addEventListener("keydown", (e) => {
+    if (!dom.statsPanel.hidden) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        setStatsPanelOpen(false);
+      }
+      return;
+    }
+
     if (!session || session.isComplete || e.isComposing) return;
     if (e.metaKey || e.ctrlKey || e.altKey) return;
 
@@ -214,11 +371,14 @@ async function bootstrap() {
       throw new Error("問題データが空か、不正な形式です。");
     }
 
-    session = new QuizSession(payload.items);
+    progressState = loadProgress();
+    session = new QuizSession(payload.items, progressState);
     dom.loadingState.hidden = true;
     dom.quizContainer.hidden = false;
 
+    syncControlsFromSession(session);
     bindEvents();
+    renderLearningDashboard(session, progressState);
     renderQuestionView(session, handleChoiceSelect);
   } catch (err) {
     dom.loadingState.hidden = true;
