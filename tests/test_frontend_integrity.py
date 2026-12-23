@@ -36,6 +36,8 @@ class _IndexHtmlInspector(HTMLParser):
         }
         self._inside_level_select = False
         self.level_option_values: set[str] = set()
+        self._inside_session_limit_select = False
+        self.session_limit_option_values: set[str] = set()
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attr_map = {k: (v or "") for k, v in attrs}
@@ -65,12 +67,22 @@ class _IndexHtmlInspector(HTMLParser):
 
         if tag == "select" and attr_map.get("id") == "level-select":
             self._inside_level_select = True
+        elif tag == "select" and attr_map.get("id") == "session-limit-select":
+            self._inside_session_limit_select = True
         elif tag == "option" and self._inside_level_select and "value" in attr_map:
             self.level_option_values.add(attr_map["value"])
+        elif (
+            tag == "option"
+            and self._inside_session_limit_select
+            and "value" in attr_map
+        ):
+            self.session_limit_option_values.add(attr_map["value"])
 
     def handle_endtag(self, tag: str) -> None:
         if tag == "select" and self._inside_level_select:
             self._inside_level_select = False
+        elif tag == "select" and self._inside_session_limit_select:
+            self._inside_session_limit_select = False
 
 
 @pytest.fixture(scope="module")
@@ -218,6 +230,7 @@ def test_control_data_attributes_and_level_options(
     assert parsed_html.data_attrs["data-answer-mode"] == {"choice", "text"}
     assert parsed_html.data_attrs["data-deck-mode"] == {"all", "due", "weak"}
     assert parsed_html.level_option_values == {"all", "1", "2", "3"}
+    assert parsed_html.session_limit_option_values == {"10", "20", "all"}
 
 
 def _extract_js_exports(js_source: str) -> set[str]:

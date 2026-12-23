@@ -150,6 +150,15 @@
       </div>
 
       <div class="control-block">
+        <label class="control-label" for="session-limit-select">問題数</label>
+        <select id="session-limit-select" class="level-select">
+          <option value="10">10問</option>
+          <option value="20" selected>20問</option>
+          <option value="all">全問</option>
+        </select>
+      </div>
+
+      <div class="control-block">
         <span class="control-label">出題範囲</span>
         <div class="segmented" id="deck-mode-group" role="group" aria-label="出題範囲">
           <button type="button" class="seg-btn is-active" data-deck-mode="all" aria-pressed="true">
@@ -304,7 +313,7 @@
             間違えた問題だけ復習する
           </button>
           <button type="button" id="restart-btn" class="btn-secondary">
-            全問シャッフルしてもう一度
+            シャッフルしてもう一度
           </button>
         </div>
       </section>

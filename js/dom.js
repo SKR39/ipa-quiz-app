@@ -14,6 +14,7 @@ export const dom = {
   ipaSpeedGroup: document.getElementById("ipa-speed-group"),
   answerModeGroup: document.getElementById("answer-mode-group"),
   levelSelect: document.getElementById("level-select"),
+  sessionLimitSelect: document.getElementById("session-limit-select"),
   deckModeGroup: document.getElementById("deck-mode-group"),
   dueCountPill: document.getElementById("due-count-pill"),
   weakCountPill: document.getElementById("weak-count-pill"),

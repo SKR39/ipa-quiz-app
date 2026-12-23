@@ -159,6 +159,7 @@ export class QuizSession {
     this.phraseSpeed = prefs.phraseSpeed || "standard"; // "standard" | "fast"
     this.answerMode = prefs.answerMode || "choice"; // "choice" | "text"
     this.levelFilter = prefs.levelFilter || "all"; // "all" | "1" | "2" | "3"
+    this.sessionLimit = prefs.sessionLimit || "20"; // "10" | "20" | "all"
     this.deckMode = prefs.deckMode || "all"; // "all" | "due" | "weak"
 
     this.deck = [];
@@ -212,10 +213,21 @@ export class QuizSession {
   resetDeck(customItems = null) {
     if (customItems) {
       this.deck = shuffleArray(customItems);
-    } else if (this.deckMode === "all") {
-      this.deck = shuffleArray(this.getFilteredItems());
     } else {
-      this.deck = this.getFilteredItems();
+      const candidates =
+        this.deckMode === "all"
+          ? shuffleArray(this.getFilteredItems())
+          : this.getFilteredItems();
+      const limit = Number(this.sessionLimit);
+      if (
+        this.sessionLimit !== "all" &&
+        Number.isInteger(limit) &&
+        limit > 0
+      ) {
+        this.deck = candidates.slice(0, limit);
+      } else {
+        this.deck = candidates;
+      }
     }
     this.currentIndex = 0;
     this.answeredCount = 0;

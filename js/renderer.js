@@ -33,6 +33,7 @@ export function syncControlsFromSession(session) {
   updateSegmentedActive(dom.ipaSpeedGroup, "data-speed", session.phraseSpeed);
   updateSegmentedActive(dom.answerModeGroup, "data-answer-mode", session.answerMode);
   dom.levelSelect.value = session.levelFilter;
+  dom.sessionLimitSelect.value = session.sessionLimit;
   updateSegmentedActive(dom.deckModeGroup, "data-deck-mode", session.deckMode);
 }
 

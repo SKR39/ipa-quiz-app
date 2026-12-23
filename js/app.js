@@ -40,6 +40,7 @@ function syncAndSavePrefs() {
     phraseSpeed: session.phraseSpeed,
     answerMode: session.answerMode,
     levelFilter: session.levelFilter,
+    sessionLimit: session.sessionLimit,
     deckMode: session.deckMode,
   };
   saveProgress(progressState);
@@ -186,6 +187,13 @@ function bindEvents() {
     resetDeckAndRender();
   });
 
+  dom.sessionLimitSelect.addEventListener("change", () => {
+    session.sessionLimit = dom.sessionLimitSelect.value;
+    syncAndSavePrefs();
+    renderLearningDashboard(session, progressState);
+    resetDeckAndRender();
+  });
+
   dom.toggleStatsBtn.addEventListener("click", () => {
     setStatsPanelOpen(dom.statsPanel.hidden);
   });
@@ -247,6 +255,7 @@ function bindEvents() {
       session.phraseSpeed = progressState.prefs.phraseSpeed;
       session.answerMode = progressState.prefs.answerMode;
       session.levelFilter = progressState.prefs.levelFilter;
+      session.sessionLimit = progressState.prefs.sessionLimit;
       session.deckMode = progressState.prefs.deckMode;
       syncControlsFromSession(session);
       renderLearningDashboard(session, progressState);
@@ -267,6 +276,7 @@ function bindEvents() {
 
     progressState = resetProgress();
     session.progressState = progressState;
+    session.sessionLimit = progressState.prefs.sessionLimit;
     session.deckMode = "all";
     syncControlsFromSession(session);
     syncAndSavePrefs();

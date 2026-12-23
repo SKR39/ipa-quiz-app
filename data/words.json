@@ -6121,6 +6121,1116 @@
         "translation": "一方で、こちらの選択肢のほうがずっと安いです。",
         "ipa": "/ɑːn ði ˈʌðər ˈhænd ðɪs ˈɑːpʃən ɪz ˈmʌtʃ ˈtʃiːpər/"
       }
+    },
+    {
+      "id": "w_116",
+      "type": "word",
+      "text": "library",
+      "pos": "noun",
+      "meaning": "図書館",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈlaɪbreri/"
+      },
+      "homophones": [],
+      "distractors": [
+        "laboratory",
+        "liberty",
+        "bakery"
+      ],
+      "hint": "「ライブラリー」のように第2音節を強く伸ばさず、第1音節 /laɪ/ に強勢を置いて /ˈlaɪbreri/ と発音します。1つ目の r を落とさないよう注意。",
+      "example": {
+        "sentence": "I studied at the library until evening.",
+        "translation": "私は夕方まで図書館で勉強しました。",
+        "ipa": "/aɪ ˈstʌdid æt ðə ˈlaɪbreri ənˈtɪl ˈiːvnɪŋ/"
+      }
+    },
+    {
+      "id": "w_117",
+      "type": "word",
+      "text": "calendar",
+      "pos": "noun",
+      "meaning": "カレンダー / 暦",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈkæləndər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "colander",
+        "cylinder",
+        "commander"
+      ],
+      "hint": "「カレンダー」ではなく第1音節に強勢があり、後半の e と ar はどちらも弱まって曖昧母音 /ə/ を含みます。",
+      "example": {
+        "sentence": "Please mark the meeting date on your calendar.",
+        "translation": "会議の日付をカレンダーに記入してください。",
+        "ipa": "/ˈpliːz ˈmɑːrk ðə ˈmiːɾɪŋ ˈdeɪt ɑːn jər ˈkæləndər/"
+      }
+    },
+    {
+      "id": "w_118",
+      "type": "word",
+      "text": "favorite",
+      "pos": "adjective",
+      "meaning": "一番好きな / お気に入りの",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈfeɪvrət/"
+      },
+      "homophones": [],
+      "distractors": [
+        "flavor",
+        "famous",
+        "fever"
+      ],
+      "hint": "「フェイバリット」の4音節ではなく、アメリカ英語では真ん中の o が落ちやすく /ˈfeɪvrət/ の2〜3音節で軽やかに読みます。",
+      "example": {
+        "sentence": "Autumn is my favorite season of the year.",
+        "translation": "秋は一年の中で私の一番好きな季節です。",
+        "ipa": "/ˈɔːɾəm ɪz maɪ ˈfeɪvrət ˈsiːzən əv ðə ˈjɪr/"
+      }
+    },
+    {
+      "id": "w_119",
+      "type": "word",
+      "text": "hospital",
+      "pos": "noun",
+      "meaning": "病院",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈhɑːspɪtəl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "hostel",
+        "hotel",
+        "capital"
+      ],
+      "hint": "アメリカ英語の o は口を縦に開く /ɑː/ で、「ホスピタル」よりも「ハスピトゥル」に近い響きになります。",
+      "example": {
+        "sentence": "The hospital is near the central station.",
+        "translation": "その病院は中央駅の近くにあります。",
+        "ipa": "/ðə ˈhɑːspɪtəl ɪz ˈnɪr ðə ˈsentrəl ˈsteɪʃən/"
+      }
+    },
+    {
+      "id": "w_120",
+      "type": "word",
+      "text": "dictionary",
+      "pos": "noun",
+      "meaning": "辞書",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈdɪkʃəneri/"
+      },
+      "homophones": [],
+      "distractors": [
+        "directory",
+        "documentary",
+        "diary"
+      ],
+      "hint": "tio は /ʃə/ と弱く読み、アメリカ英語では後半の -ary が /eri/（辞書によってはやや弱めた音）になります。",
+      "example": {
+        "sentence": "Use a dictionary to check new words.",
+        "translation": "新しい単語を調べるために辞書を使ってください。",
+        "ipa": "/ˈjuːz ə ˈdɪkʃəneri tə ˈtʃek ˈnuː ˈwɜːrdz/"
+      }
+    },
+    {
+      "id": "w_121",
+      "type": "word",
+      "text": "festival",
+      "pos": "noun",
+      "meaning": "祭り / フェスティバル",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈfestəvəl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "funeral",
+        "federal",
+        "hospital"
+      ],
+      "hint": "第1音節 /fest/ に主強勢を置き、i と a はどちらも弱い曖昧母音 /ə/ になります。",
+      "example": {
+        "sentence": "Our town holds a music festival every summer.",
+        "translation": "私たちの町では毎夏音楽フェスティバルを開きます。",
+        "ipa": "/ˈaʊər ˈtaʊn ˈhoʊldz ə ˈmjuːzɪk ˈfestəvəl ˈevri ˈsʌmər/"
+      }
+    },
+    {
+      "id": "w_122",
+      "type": "word",
+      "text": "doctor",
+      "pos": "noun",
+      "meaning": "医者 / 博士",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈdɑːktər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "daughter",
+        "dollar",
+        "director"
+      ],
+      "hint": "アメリカ英語では第1音節の o が /ɑː/ になり、語末の -or は「ター」と伸ばさず弱い /tər/ で終わります。",
+      "example": {
+        "sentence": "You should see a doctor about that cough.",
+        "translation": "その咳は医者に診てもらったほうがいいですよ。",
+        "ipa": "/ju ʃʊd ˈsiː ə ˈdɑːktər əˈbaʊt ðæt ˈkɔːf/"
+      }
+    },
+    {
+      "id": "w_123",
+      "type": "word",
+      "text": "minute",
+      "pos": "noun",
+      "meaning": "分 / ちょっとの間",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈmɪnɪt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "menu",
+        "money",
+        "moment"
+      ],
+      "hint": "名詞「分」では u を /juː/ ではなく /ɪ/ と短く弱めて /ˈmɪnɪt/ と発音します（形容詞「微小な」の時は /maɪˈnuːt/）。",
+      "example": {
+        "sentence": "Please wait a minute outside the door.",
+        "translation": "ドアの外で少し待ってください。",
+        "ipa": "/ˈpliːz ˈweɪt ə ˈmɪnɪt ˌaʊtˈsaɪd ðə ˈdɔːr/"
+      }
+    },
+    {
+      "id": "w_124",
+      "type": "word",
+      "text": "museum",
+      "pos": "noun",
+      "meaning": "博物館 / 美術館",
+      "level": 2,
+      "ipa": {
+        "standard": "/mjuˈziːəm/"
+      },
+      "homophones": [],
+      "distractors": [
+        "music",
+        "musician",
+        "stadium"
+      ],
+      "hint": "第2音節 /ziː/ に強勢があり、語頭の mu は /mju/、語末の um は /əm/ と弱まります。s は濁って /z/ です。",
+      "example": {
+        "sentence": "We visited an art museum downtown yesterday.",
+        "translation": "私たちは昨日、市街地の美術館を訪れました。",
+        "ipa": "/wi ˈvɪzɪɾəd ən ˈɑːrt mjuˈziːəm ˌdaʊnˈtaʊn ˈjestərdeɪ/"
+      }
+    },
+    {
+      "id": "w_125",
+      "type": "word",
+      "text": "restaurant",
+      "pos": "noun",
+      "meaning": "レストラン",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈrestərɑːnt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "resident",
+        "apartment",
+        "argument"
+      ],
+      "hint": "カタカナの「レストラン」とは違い、第1音節 /rest/ に主強勢があり、後半の -rant はアメリカ英語では /rɑːnt/ と響きます。",
+      "example": {
+        "sentence": "That Italian restaurant is always very busy.",
+        "translation": "あのイタリアンレストランはいつもとても混んでいます。",
+        "ipa": "/ðæt ɪˈtæljən ˈrestərɑːnt ɪz ˈɔːlweɪz ˈveri ˈbɪzi/"
+      }
+    },
+    {
+      "id": "w_126",
+      "type": "word",
+      "text": "temperature",
+      "pos": "noun",
+      "meaning": "温度 / 体温",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈtemprətʃər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "adventure",
+        "furniture",
+        "signature"
+      ],
+      "hint": "真ん中の e が落ちて /ˈtemprətʃər/ の3音節になりやすく、-ture は /tʃər/ と発音します。",
+      "example": {
+        "sentence": "The temperature dropped sharply after sunset.",
+        "translation": "日没後、気温が急激に下がりました。",
+        "ipa": "/ðə ˈtemprətʃər ˈdrɑːpt ˈʃɑːrpli ˈæftər ˈsʌnset/"
+      }
+    },
+    {
+      "id": "w_127",
+      "type": "word",
+      "text": "important",
+      "pos": "adjective",
+      "meaning": "重要な / 大切な",
+      "level": 2,
+      "ipa": {
+        "standard": "/ɪmˈpɔːrtənt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "impatient",
+        "dependent",
+        "apartment"
+      ],
+      "hint": "第2音節 /pɔːr/ に強勢があり、語頭は /ɪm/、語末の -ant は「タント」ではなく弱い /tənt/ になります。",
+      "example": {
+        "sentence": "Sleep is important for your health.",
+        "translation": "睡眠は健康にとって大切です。",
+        "ipa": "/ˈsliːp ɪz ɪmˈpɔːrtənt fər jər ˈhelθ/"
+      }
+    },
+    {
+      "id": "w_128",
+      "type": "word",
+      "text": "delicious",
+      "pos": "adjective",
+      "meaning": "おいしい",
+      "level": 2,
+      "ipa": {
+        "standard": "/dɪˈlɪʃəs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "delicate",
+        "jealous",
+        "serious"
+      ],
+      "hint": "第2音節 /lɪ/ に強勢があり、ci は /ʃ/、語末の ous は弱い /əs/ になります。",
+      "example": {
+        "sentence": "My grandmother made a delicious apple pie.",
+        "translation": "祖母がおいしいアップルパイを作ってくれました。",
+        "ipa": "/maɪ ˈɡrænmʌðər ˈmeɪd ə dɪˈlɪʃəs ˈæpəl ˈpaɪ/"
+      }
+    },
+    {
+      "id": "w_129",
+      "type": "word",
+      "text": "musician",
+      "pos": "noun",
+      "meaning": "音楽家 / ミュージシャン",
+      "level": 2,
+      "ipa": {
+        "standard": "/mjuˈzɪʃən/"
+      },
+      "homophones": [],
+      "distractors": [
+        "magician",
+        "physician",
+        "museum"
+      ],
+      "hint": "「ミュージシャン」と語頭を強く読まず、第2音節 /zɪ/ に主強勢を置きます。music (/ˈmjuːzɪk/) との強勢位置の移動に注意。",
+      "example": {
+        "sentence": "Her dream is to become a famous musician.",
+        "translation": "彼女の夢は有名な音楽家になることです。",
+        "ipa": "/hər ˈdriːm ɪz tə bɪˈkʌm ə ˈfeɪməs mjuˈzɪʃən/"
+      }
+    },
+    {
+      "id": "w_130",
+      "type": "word",
+      "text": "magazine",
+      "pos": "noun",
+      "meaning": "雑誌",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈmæɡəziːn/"
+      },
+      "homophones": [],
+      "distractors": [
+        "machine",
+        "medicine",
+        "manager"
+      ],
+      "hint": "「マガジン」ではなく第1音節 /mæɡ/ と語末 /ziːn/ の響きが対照的で、真ん中の a は弱母音 /ə/ になります。",
+      "example": {
+        "sentence": "I read this fashion magazine every month.",
+        "translation": "私は毎月このファッション雑誌を読んでいます。",
+        "ipa": "/aɪ ˈriːd ðɪs ˈfæʃən ˈmæɡəziːn ˈevri ˈmʌnθ/"
+      }
+    },
+    {
+      "id": "w_131",
+      "type": "word",
+      "text": "national",
+      "pos": "adjective",
+      "meaning": "国の / 国民の / 国立の",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈnæʃənəl/"
+      },
+      "homophones": [],
+      "distractors": [
+        "natural",
+        "rational",
+        "personal"
+      ],
+      "hint": "nation (/ˈneɪʃən/) は /eɪ/ ですが、national では第1音節の a が /æ/ に短く変化します。",
+      "example": {
+        "sentence": "We drove to a national park last weekend.",
+        "translation": "私たちは先週末、国立公園まで車で出かけました。",
+        "ipa": "/wi ˈdroʊv tu ə ˈnæʃənəl ˈpɑːrk ˈlæst ˈwiːkend/"
+      }
+    },
+    {
+      "id": "w_132",
+      "type": "word",
+      "text": "knock",
+      "pos": "verb",
+      "meaning": "ノックする / たたく",
+      "level": 1,
+      "ipa": {
+        "standard": "/nɑːk/"
+      },
+      "homophones": [],
+      "distractors": [
+        "lock",
+        "rock",
+        "clock"
+      ],
+      "hint": "語頭の k は発音しない黙字で、know や knife と同じパターンです。アメリカ英語の o は /ɑː/。",
+      "example": {
+        "sentence": "Please knock before you enter the room.",
+        "translation": "部屋に入る前にノックしてください。",
+        "ipa": "/ˈpliːz ˈnɑːk bɪˈfɔːr ju ˈentər ðə ˈruːm/"
+      }
+    },
+    {
+      "id": "w_133",
+      "type": "word",
+      "text": "knee",
+      "pos": "noun",
+      "meaning": "ひざ",
+      "level": 1,
+      "ipa": {
+        "standard": "/niː/"
+      },
+      "homophones": [],
+      "distractors": [
+        "need",
+        "near",
+        "key"
+      ],
+      "hint": "語頭の k は黙字なので /niː/ と発音します。ee は長母音 /iː/ です。",
+      "example": {
+        "sentence": "He hurt his left knee while playing soccer.",
+        "translation": "彼はサッカーをしているときに左ひざを痛めました。",
+        "ipa": "/hi ˈhɜːrt hɪz ˈleft ˈniː waɪl ˈpleɪɪŋ ˈsɑːkər/"
+      }
+    },
+    {
+      "id": "w_134",
+      "type": "word",
+      "text": "wrong",
+      "pos": "adjective",
+      "meaning": "間違った / 悪い",
+      "level": 1,
+      "ipa": {
+        "standard": "/rɔːŋ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "long",
+        "strong",
+        "ring"
+      ],
+      "hint": "語頭の w は黙字で write と同じパターンです。語末の ng は鼻音 /ŋ/ で、/ɡ/ の音は独立して出しません。",
+      "example": {
+        "sentence": "I think we took the wrong train.",
+        "translation": "私たちは間違った電車に乗ったと思います。",
+        "ipa": "/aɪ ˈθɪŋk wi ˈtʊk ðə ˈrɔːŋ ˈtreɪn/"
+      }
+    },
+    {
+      "id": "w_135",
+      "type": "word",
+      "text": "sign",
+      "pos": "noun",
+      "meaning": "標識 / 合図 / 署名",
+      "level": 1,
+      "ipa": {
+        "standard": "/saɪn/"
+      },
+      "homophones": [
+        "sine"
+      ],
+      "distractors": [
+        "shine",
+        "line",
+        "sing"
+      ],
+      "hint": "g は発音しない黙字で、i は二重母音 /aɪ/ と読みます。",
+      "example": {
+        "sentence": "Follow the green sign toward the exit.",
+        "translation": "出口に向かって緑の標識に従ってください。",
+        "ipa": "/ˈfɑːloʊ ðə ˈɡriːn ˈsaɪn tɔːrd ði ˈeksɪt/"
+      }
+    },
+    {
+      "id": "w_136",
+      "type": "word",
+      "text": "enough",
+      "pos": "adjective",
+      "meaning": "十分な",
+      "level": 1,
+      "ipa": {
+        "standard": "/ɪˈnʌf/"
+      },
+      "homophones": [],
+      "distractors": [
+        "though",
+        "tough",
+        "cough"
+      ],
+      "hint": "ough の発音が /ʌf/ になる代表的な単語です（tough と同じ型）。第2音節に強勢があります。",
+      "example": {
+        "sentence": "Do we have enough chairs for everyone?",
+        "translation": "全員分の椅子が十分にありますか？",
+        "ipa": "/du wi ˈhæv ɪˈnʌf ˈtʃerz fər ˈevriwʌn/"
+      }
+    },
+    {
+      "id": "w_137",
+      "type": "word",
+      "text": "machine",
+      "pos": "noun",
+      "meaning": "機械",
+      "level": 1,
+      "ipa": {
+        "standard": "/məˈʃiːn/"
+      },
+      "homophones": [],
+      "distractors": [
+        "magazine",
+        "kitchen",
+        "match"
+      ],
+      "hint": "フランス語由来のスペルのため ch は /tʃ/ ではなく /ʃ/（シュ）、i は /iː/ と読みます。",
+      "example": {
+        "sentence": "This washing machine is very quiet.",
+        "translation": "この洗濯機はとても静かです。",
+        "ipa": "/ðɪs ˈwɑːʃɪŋ məˈʃiːn ɪz ˈveri ˈkwaɪət/"
+      }
+    },
+    {
+      "id": "w_138",
+      "type": "word",
+      "text": "country",
+      "pos": "noun",
+      "meaning": "国 / 田舎",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈkʌntri/"
+      },
+      "homophones": [],
+      "distractors": [
+        "county",
+        "century",
+        "counter"
+      ],
+      "hint": "スペルに o が含まれますが、ou は「アウ」ではなく短母音 /ʌ/ と発音します。",
+      "example": {
+        "sentence": "Which country would you like to visit next?",
+        "translation": "次はどの国を訪れてみたいですか？",
+        "ipa": "/ˈwɪtʃ ˈkʌntri wʊd ju ˈlaɪk tə ˈvɪzɪt ˈnekst/"
+      }
+    },
+    {
+      "id": "w_139",
+      "type": "word",
+      "text": "touch",
+      "pos": "verb",
+      "meaning": "触れる / 感動させる",
+      "level": 1,
+      "ipa": {
+        "standard": "/tʌtʃ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "teach",
+        "catch",
+        "coach"
+      ],
+      "hint": "ou は /aʊ/ や /uː/ ではなく短母音 /ʌ/ です。country や young と同じ型と覚えましょう。",
+      "example": {
+        "sentence": "Do not touch the wet paint on the wall.",
+        "translation": "壁の乾いていないペンキに触らないでください。",
+        "ipa": "/du ˈnɑːt ˈtʌtʃ ðə ˈwet ˈpeɪnt ɑːn ðə ˈwɔːl/"
+      }
+    },
+    {
+      "id": "w_140",
+      "type": "word",
+      "text": "autumn",
+      "pos": "noun",
+      "meaning": "秋",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈɔːtəm/"
+      },
+      "homophones": [],
+      "distractors": [
+        "atom",
+        "author",
+        "album"
+      ],
+      "hint": "語末の n は発音しない黙字で、au は /ɔː/ と響きます。",
+      "example": {
+        "sentence": "The leaves turn bright red in autumn.",
+        "translation": "秋には葉が鮮やかな赤色に変わります。",
+        "ipa": "/ðə ˈliːvz ˈtɜːrn ˈbraɪt ˈred ɪn ˈɔːɾəm/"
+      }
+    },
+    {
+      "id": "w_141",
+      "type": "word",
+      "text": "design",
+      "pos": "noun",
+      "meaning": "デザイン / 設計",
+      "level": 2,
+      "ipa": {
+        "standard": "/dɪˈzaɪn/"
+      },
+      "homophones": [],
+      "distractors": [
+        "decide",
+        "desire",
+        "desert"
+      ],
+      "hint": "sign と同じく g は黙字です。さらに s は /s/ ではなく濁った /z/、強勢は第2音節 /zaɪn/ にあります。",
+      "example": {
+        "sentence": "I really like the simple design of this bag.",
+        "translation": "私はこのバッグのシンプルなデザインがとても好きです。",
+        "ipa": "/aɪ ˈrɪli ˈlaɪk ðə ˈsɪmpəl dɪˈzaɪn əv ðɪs ˈbæɡ/"
+      }
+    },
+    {
+      "id": "w_142",
+      "type": "word",
+      "text": "science",
+      "pos": "noun",
+      "meaning": "科学 / 理科",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈsaɪəns/"
+      },
+      "homophones": [],
+      "distractors": [
+        "silence",
+        "sense",
+        "scene"
+      ],
+      "hint": "語頭の sc は /s/ と発音し、c は黙字のように消えます。i は /aɪ/ に続いて弱い /əns/ が続きます。",
+      "example": {
+        "sentence": "Science was my best subject in middle school.",
+        "translation": "中学時代、理科は私の一番得意な教科でした。",
+        "ipa": "/ˈsaɪəns wəz maɪ ˈbest ˈsʌbdʒɪkt ɪn ˈmɪdəl ˈskuːl/"
+      }
+    },
+    {
+      "id": "w_143",
+      "type": "word",
+      "text": "scissors",
+      "pos": "noun",
+      "meaning": "はさみ",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈsɪzərz/"
+      },
+      "homophones": [],
+      "distractors": [
+        "sisters",
+        "seasons",
+        "slippers"
+      ],
+      "hint": "語頭の sc は /s/（c は黙字）、真ん中の ss と語末の s はどちらも濁った /z/ になります。",
+      "example": {
+        "sentence": "Pass me the scissors on the desk, please.",
+        "translation": "机の上のはさみを取ってくれますか。",
+        "ipa": "/ˈpæs mi ðə ˈsɪzərz ɑːn ðə ˈdesk ˈpliːz/"
+      }
+    },
+    {
+      "id": "w_144",
+      "type": "word",
+      "text": "daughter",
+      "pos": "noun",
+      "meaning": "娘",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈdɔːɾər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "doctor",
+        "dollar",
+        "danger"
+      ],
+      "hint": "gh は黙字で au が /ɔː/ になります。アメリカ英語では母音間の t が弾き音 /ɾ/ になり「ドーラー」に近づきます。",
+      "example": {
+        "sentence": "Their daughter plays the violin very well.",
+        "translation": "彼らの娘さんはバイオリンがとても上手です。",
+        "ipa": "/ðer ˈdɔːɾər ˈpleɪz ðə ˌvaɪəˈlɪn ˈveri ˈwel/"
+      }
+    },
+    {
+      "id": "w_145",
+      "type": "word",
+      "text": "neighbor",
+      "pos": "noun",
+      "meaning": "近所の人 / 隣人",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈneɪbər/"
+      },
+      "homophones": [],
+      "distractors": [
+        "nature",
+        "never",
+        "number"
+      ],
+      "hint": "gh は発音しない黙字で、ei は /eɪ/（「エイ」）と読みます。eight と同じスペル型です。",
+      "example": {
+        "sentence": "Our neighbor often shares fresh vegetables with us.",
+        "translation": "近所の人がよく新鮮な野菜を分けてくれます。",
+        "ipa": "/ˈaʊər ˈneɪbər ˈɔːfən ˈʃerz ˈfreʃ ˈvedʒtəbəlz wɪð ˈʌs/"
+      }
+    },
+    {
+      "id": "w_146",
+      "type": "word",
+      "text": "height",
+      "pos": "noun",
+      "meaning": "高さ / 身長",
+      "level": 2,
+      "ipa": {
+        "standard": "/haɪt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "weight",
+        "eight",
+        "heat"
+      ],
+      "hint": "weight (/weɪt/) や eight (/eɪt/) と同じ ei の綴りですが、height は /eɪ/ ではなく /aɪ/ と読み、gh は黙字です。",
+      "example": {
+        "sentence": "What is the height of that tall tower?",
+        "translation": "あの高い塔の高さはどれくらいですか？",
+        "ipa": "/ˈwʌt ɪz ðə ˈhaɪt əv ðæt ˈtɔːl ˈtaʊər/"
+      }
+    },
+    {
+      "id": "w_147",
+      "type": "word",
+      "text": "straight",
+      "pos": "adverb",
+      "meaning": "まっすぐに",
+      "level": 2,
+      "ipa": {
+        "standard": "/streɪt/"
+      },
+      "homophones": [
+        "strait"
+      ],
+      "distractors": [
+        "street",
+        "state",
+        "strong"
+      ],
+      "hint": "gh は黙字で ai が /eɪ/ です。street (/striːt/) や state (/steɪt/) と混同しないよう注意。",
+      "example": {
+        "sentence": "Walk straight for two blocks and turn left.",
+        "translation": "2ブロックまっすぐ歩いて左に曲がってください。",
+        "ipa": "/ˈwɔːk ˈstreɪt fər ˈtuː ˈblɑːks ənd ˈtɜːrn ˈleft/"
+      }
+    },
+    {
+      "id": "w_148",
+      "type": "word",
+      "text": "glass",
+      "pos": "noun",
+      "meaning": "ガラス / コップ",
+      "level": 1,
+      "ipa": {
+        "standard": "/ɡlæs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "grass",
+        "class",
+        "gas"
+      ],
+      "hint": "第2音は /l/ で、舌先を上の歯茎につけて発音します。grass (/r/) との違いを明確に聞き分けましょう。",
+      "example": {
+        "sentence": "May I have a glass of cold water?",
+        "translation": "冷たい水をコップ一杯いただけますか？",
+        "ipa": "/meɪ aɪ ˈhæv ə ˈɡlæs əv ˈkoʊld ˈwɔːɾər/"
+      }
+    },
+    {
+      "id": "w_149",
+      "type": "word",
+      "text": "grass",
+      "pos": "noun",
+      "meaning": "草 / 芝生",
+      "level": 1,
+      "ipa": {
+        "standard": "/ɡræs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "glass",
+        "class",
+        "cross"
+      ],
+      "hint": "第2音は /r/ なので、舌先をどこにも触れさせずに少し引いて発音します。glass (/l/) と対になるペアです。",
+      "example": {
+        "sentence": "The children sat on the soft grass.",
+        "translation": "子どもたちは柔らかい芝生の上に座りました。",
+        "ipa": "/ðə ˈtʃɪldrən ˈsæt ɑːn ðə ˈsɔːft ˈɡræs/"
+      }
+    },
+    {
+      "id": "w_150",
+      "type": "word",
+      "text": "collect",
+      "pos": "verb",
+      "meaning": "集める / 収集する",
+      "level": 1,
+      "ipa": {
+        "standard": "/kəˈlekt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "correct",
+        "connect",
+        "protect"
+      ],
+      "hint": "母音はどちらも /ə/ と /e/ で同じ、違いは /l/ か /r/ かだけです。collect は舌先を歯茎に当てる /l/。",
+      "example": {
+        "sentence": "We collect old stamps from different countries.",
+        "translation": "私たちはいろいろな国の古い切手を集めています。",
+        "ipa": "/wi kəˈlekt ˈoʊld ˈstæmps frəm ˈdɪfrənt ˈkʌntriz/"
+      }
+    },
+    {
+      "id": "w_151",
+      "type": "word",
+      "text": "correct",
+      "pos": "adjective",
+      "meaning": "正しい / 正確な",
+      "level": 1,
+      "ipa": {
+        "standard": "/kəˈrekt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "collect",
+        "connect",
+        "direct"
+      ],
+      "hint": "collect (/kəˈlekt/) と 1 子音違いのペアです。r は舌先を口蓋につけずに丸めるか引いて発音します。",
+      "example": {
+        "sentence": "Please choose the correct answer for each question.",
+        "translation": "各質問について正しい答えを選んでください。",
+        "ipa": "/ˈpliːz ˈtʃuːz ðə kəˈrekt ˈænsər fər ˈiːtʃ ˈkwestʃən/"
+      }
+    },
+    {
+      "id": "w_152",
+      "type": "word",
+      "text": "quiet",
+      "pos": "adjective",
+      "meaning": "静かな",
+      "level": 1,
+      "ipa": {
+        "standard": "/ˈkwaɪət/"
+      },
+      "homophones": [],
+      "distractors": [
+        "quite",
+        "quick",
+        "quit"
+      ],
+      "hint": "スペルが似ている quite (/kwaɪt/, 1音節) と違い、quiet は /ˈkwaɪ-ət/ の2音節です。",
+      "example": {
+        "sentence": "The park is very quiet early in the morning.",
+        "translation": "朝早い時間の公園はとても静かです。",
+        "ipa": "/ðə ˈpɑːrk ɪz ˈveri ˈkwaɪət ˈɜːrli ɪn ðə ˈmɔːrnɪŋ/"
+      }
+    },
+    {
+      "id": "w_153",
+      "type": "word",
+      "text": "quite",
+      "pos": "adverb",
+      "meaning": "かなり / とても",
+      "level": 1,
+      "ipa": {
+        "standard": "/kwaɪt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "quiet",
+        "white",
+        "quit"
+      ],
+      "hint": "e が最後に来るため「クワイアット」ではなく1音節で /kwaɪt/ とスパッと終わります。quiet (2音節) に注意。",
+      "example": {
+        "sentence": "Today is quite warm for December.",
+        "translation": "今日は12月にしてはかなり暖かいです。",
+        "ipa": "/təˈdeɪ ɪz ˈkwaɪt ˈwɔːrm fər dɪˈsembər/"
+      }
+    },
+    {
+      "id": "w_154",
+      "type": "word",
+      "text": "choose",
+      "pos": "verb",
+      "meaning": "選ぶ",
+      "level": 1,
+      "ipa": {
+        "standard": "/tʃuːz/"
+      },
+      "homophones": [
+        "chews"
+      ],
+      "distractors": [
+        "chose",
+        "shoes",
+        "cheese"
+      ],
+      "hint": "現在形 choose は oo = /uː/ で語末は濁音 /z/ です。過去形 chose (/tʃoʊz/) との母音の違いに注意。",
+      "example": {
+        "sentence": "You can choose any seat you like.",
+        "translation": "好きな席をどれでも選べます。",
+        "ipa": "/ju kən ˈtʃuːz ˈeni ˈsiːt ju ˈlaɪk/"
+      }
+    },
+    {
+      "id": "w_155",
+      "type": "word",
+      "text": "chose",
+      "pos": "verb",
+      "meaning": "選んだ（choose の過去形）",
+      "level": 1,
+      "ipa": {
+        "standard": "/tʃoʊz/"
+      },
+      "homophones": [],
+      "distractors": [
+        "choose",
+        "close",
+        "shows"
+      ],
+      "hint": "過去形 chose は o が1つで二重母音 /oʊ/ になります。現在形 choose (/tʃuːz/) と混同しやすいペアです。",
+      "example": {
+        "sentence": "She chose the blue jacket at the store.",
+        "translation": "彼女はお店で青いジャケットを選びました。",
+        "ipa": "/ʃi ˈtʃoʊz ðə ˈbluː ˈdʒækɪt æt ðə ˈstɔːr/"
+      }
+    },
+    {
+      "id": "w_156",
+      "type": "word",
+      "text": "desert",
+      "pos": "noun",
+      "meaning": "砂漠",
+      "level": 2,
+      "ipa": {
+        "standard": "/ˈdezərt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "dessert",
+        "design",
+        "detail"
+      ],
+      "hint": "名詞「砂漠」は第1音節 /dez/ に強勢があります。dessert（デザート /dɪˈzɜːrt/）とは強勢位置と母音が異なります。",
+      "example": {
+        "sentence": "Very few plants grow in a dry desert.",
+        "translation": "乾燥した砂漠では植物はほとんど育ちません。",
+        "ipa": "/ˈveri ˈfjuː ˈplænts ˈɡroʊ ɪn ə ˈdraɪ ˈdezərt/"
+      }
+    },
+    {
+      "id": "w_157",
+      "type": "word",
+      "text": "dessert",
+      "pos": "noun",
+      "meaning": "デザート",
+      "level": 2,
+      "ipa": {
+        "standard": "/dɪˈzɜːrt/"
+      },
+      "homophones": [],
+      "distractors": [
+        "desert",
+        "deposit",
+        "percent"
+      ],
+      "hint": "s が2つあり、第2音節 /zɜːrt/ に強勢を置きます。desert（砂漠 /ˈdezərt/）との違いを強勢で聞き分けましょう。",
+      "example": {
+        "sentence": "We ordered ice cream for dessert.",
+        "translation": "私たちはデザートにアイスクリームを注文しました。",
+        "ipa": "/wi ˈɔːrdərd ˈaɪs ˈkriːm fər dɪˈzɜːrt/"
+      }
+    },
+    {
+      "id": "w_158",
+      "type": "word",
+      "text": "lose",
+      "pos": "verb",
+      "meaning": "失う / 負ける",
+      "level": 2,
+      "ipa": {
+        "standard": "/luːz/"
+      },
+      "homophones": [],
+      "distractors": [
+        "loose",
+        "lost",
+        "close"
+      ],
+      "hint": "o は1つでも /uː/ と長く読み、語末の s は濁った /z/ です。形容詞 loose (/luːs/) との語末の子音に注意。",
+      "example": {
+        "sentence": "Be careful not to lose your train ticket.",
+        "translation": "電車の切符をなくさないように気をつけてください。",
+        "ipa": "/bi ˈkerfəl ˈnɑːt tə ˈluːz jər ˈtreɪn ˈtɪkɪt/"
+      }
+    },
+    {
+      "id": "w_159",
+      "type": "word",
+      "text": "loose",
+      "pos": "adjective",
+      "meaning": "ゆるい / ほどけた",
+      "level": 2,
+      "ipa": {
+        "standard": "/luːs/"
+      },
+      "homophones": [],
+      "distractors": [
+        "lose",
+        "juice",
+        "goose"
+      ],
+      "hint": "語末の s は濁らない無声音 /s/ です。動詞 lose (/luːz/) と濁りの有無だけで意味が変わります。",
+      "example": {
+        "sentence": "These jeans feel a little loose on me.",
+        "translation": "このジーンズは私には少しゆるいです。",
+        "ipa": "/ðiːz ˈdʒiːnz ˈfiːl ə ˈlɪɾəl ˈluːs ɑːn ˈmiː/"
+      }
+    },
+    {
+      "id": "w_160",
+      "type": "word",
+      "text": "breath",
+      "pos": "noun",
+      "meaning": "息 / 呼吸",
+      "level": 2,
+      "ipa": {
+        "standard": "/breθ/"
+      },
+      "homophones": [],
+      "distractors": [
+        "breathe",
+        "bread",
+        "break"
+      ],
+      "hint": "名詞 breath は短母音 /e/ に無声の /θ/ が続きます。動詞 breathe (/briːð/) とは母音も th も違います。",
+      "example": {
+        "sentence": "Take a deep breath and try again.",
+        "translation": "深呼吸をしてもう一度試してみてください。",
+        "ipa": "/ˈteɪk ə ˈdiːp ˈbreθ ənd ˈtraɪ əˈɡen/"
+      }
+    },
+    {
+      "id": "w_161",
+      "type": "word",
+      "text": "breathe",
+      "pos": "verb",
+      "meaning": "呼吸する / 息をする",
+      "level": 2,
+      "ipa": {
+        "standard": "/briːð/"
+      },
+      "homophones": [],
+      "distractors": [
+        "breath",
+        "breeze",
+        "beach"
+      ],
+      "hint": "語末に e がつくと、ea が長母音 /iː/ に、th が濁る有声音 /ð/ に変わります。",
+      "example": {
+        "sentence": "It is hard to breathe in thick smoke.",
+        "translation": "濃い煙の中では呼吸しにくいです。",
+        "ipa": "/ɪt ɪz ˈhɑːrd tə ˈbriːð ɪn ˈθɪk ˈsmoʊk/"
+      }
+    },
+    {
+      "id": "w_162",
+      "type": "word",
+      "text": "arrive",
+      "pos": "verb",
+      "meaning": "到着する",
+      "level": 2,
+      "ipa": {
+        "standard": "/əˈraɪv/"
+      },
+      "homophones": [],
+      "distractors": [
+        "alive",
+        "drive",
+        "advice"
+      ],
+      "hint": "第2音節の頭は /r/ なので舌先をどこにも当てません。alive (/əˈlaɪv/) との /r/ と /l/ の対比に注意。",
+      "example": {
+        "sentence": "Our flight will arrive around noon.",
+        "translation": "私たちの便は正午ごろ到着します。",
+        "ipa": "/ˈaʊər ˈflaɪt wɪl əˈraɪv əˈraʊnd ˈnuːn/"
+      }
+    },
+    {
+      "id": "w_163",
+      "type": "word",
+      "text": "alive",
+      "pos": "adjective",
+      "meaning": "生きている",
+      "level": 2,
+      "ipa": {
+        "standard": "/əˈlaɪv/"
+      },
+      "homophones": [],
+      "distractors": [
+        "arrive",
+        "leave",
+        "alone"
+      ],
+      "hint": "arrive (/əˈraɪv/) と /l/・/r/ 違いのペアです。/l/ は舌先を上の歯茎にしっかり当てて発音します。",
+      "example": {
+        "sentence": "The old tree in the garden is still alive.",
+        "translation": "庭の古い木はまだ生きています。",
+        "ipa": "/ði ˈoʊld ˈtriː ɪn ðə ˈɡɑːrdən ɪz ˈstɪl əˈlaɪv/"
+      }
     }
   ]
 }

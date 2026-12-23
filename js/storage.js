@@ -18,6 +18,7 @@ const ALLOWED_MODES = new Set(["word", "phrase"]);
 const ALLOWED_SPEEDS = new Set(["standard", "fast"]);
 const ALLOWED_ANSWER_MODES = new Set(["choice", "text"]);
 const ALLOWED_LEVELS = new Set(["all", "1", "2", "3"]);
+const ALLOWED_SESSION_LIMITS = new Set(["10", "20", "all"]);
 const ALLOWED_DECK_MODES = new Set(["all", "due", "weak"]);
 const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -48,6 +49,7 @@ export function createDefaultProgressState() {
       phraseSpeed: "standard",
       answerMode: "choice",
       levelFilter: "all",
+      sessionLimit: "20",
       deckMode: "all",
     },
   };
@@ -120,6 +122,7 @@ export function sanitizeProgressState(raw, { strict = false } = {}) {
 
   const rawPrefs = isPlainObject(raw.prefs) ? raw.prefs : {};
   const levelStr = String(rawPrefs.levelFilter ?? defaults.prefs.levelFilter);
+  const sessionLimitStr = String(rawPrefs.sessionLimit ?? defaults.prefs.sessionLimit);
   const prefs = {
     mode: ALLOWED_MODES.has(rawPrefs.mode) ? rawPrefs.mode : defaults.prefs.mode,
     phraseSpeed: ALLOWED_SPEEDS.has(rawPrefs.phraseSpeed)
@@ -129,6 +132,9 @@ export function sanitizeProgressState(raw, { strict = false } = {}) {
       ? rawPrefs.answerMode
       : defaults.prefs.answerMode,
     levelFilter: ALLOWED_LEVELS.has(levelStr) ? levelStr : defaults.prefs.levelFilter,
+    sessionLimit: ALLOWED_SESSION_LIMITS.has(sessionLimitStr)
+      ? sessionLimitStr
+      : defaults.prefs.sessionLimit,
     deckMode: ALLOWED_DECK_MODES.has(rawPrefs.deckMode)
       ? rawPrefs.deckMode
       : defaults.prefs.deckMode,
