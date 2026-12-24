@@ -42,6 +42,8 @@ export const dom = {
   levelBadge: document.getElementById("level-badge"),
   scoreText: document.getElementById("score-text"),
   resetDeckBtn: document.getElementById("reset-deck-btn"),
+  sessionProgress: document.getElementById("session-progress"),
+  sessionProgressFill: document.getElementById("session-progress-fill"),
 
   promptLabel: document.getElementById("prompt-label"),
   playPromptAudioBtn: document.getElementById("play-prompt-audio-btn"),

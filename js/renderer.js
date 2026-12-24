@@ -18,6 +18,37 @@ import {
   formatQualityLabel,
 } from "./srs.js";
 
+const retriggerCleanups = new WeakMap();
+let lastPromptKey = null;
+let dashboardInitialized = false;
+
+export function prefersReducedMotion() {
+  return Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches);
+}
+
+export function retriggerClass(el, className) {
+  if (!el) return;
+  const prev = retriggerCleanups.get(el);
+  if (prev) prev();
+  el.classList.remove(className);
+  if (prefersReducedMotion()) return;
+  void el.offsetWidth;
+  el.classList.add(className);
+  const done = (e) => {
+    if (e.target !== el) return;
+    cleanup();
+  };
+  function cleanup() {
+    el.classList.remove(className);
+    el.removeEventListener("animationend", done);
+    el.removeEventListener("animationcancel", done);
+    retriggerCleanups.delete(el);
+  }
+  el.addEventListener("animationend", done);
+  el.addEventListener("animationcancel", done);
+  retriggerCleanups.set(el, cleanup);
+}
+
 export function updateSegmentedActive(container, attrName, activeValue) {
   const buttons = container.querySelectorAll(`button[${attrName}]`);
   buttons.forEach((btn) => {
@@ -115,13 +146,25 @@ export function renderLearningDashboard(session, progressState) {
     progressState.daily
   );
 
-  dom.statToday.textContent =
+  const updateStat = (el, newText) => {
+    if (dashboardInitialized && el.textContent !== newText) {
+      el.textContent = newText;
+      retriggerClass(el, "is-updated");
+    } else if (el.textContent !== newText) {
+      el.textContent = newText;
+    }
+  };
+
+  updateStat(
+    dom.statToday,
     stats.todayAnswered > 0
       ? `${stats.todayAnswered}問 (正答${stats.todayCorrect})`
-      : "0問";
-  dom.statStreak.textContent = `${stats.streakDays}日`;
-  dom.statDue.textContent = `${stats.dueTotal}問`;
-  dom.statReviewed.textContent = `${stats.totalReviewedItems} / ${stats.totalItemsCount}`;
+      : "0問"
+  );
+  updateStat(dom.statStreak, `${stats.streakDays}日`);
+  updateStat(dom.statDue, `${stats.dueTotal}問`);
+  updateStat(dom.statReviewed, `${stats.totalReviewedItems} / ${stats.totalItemsCount}`);
+  dashboardInitialized = true;
 
   dom.headerDueBadge.hidden = stats.dueTotal === 0;
   if (stats.dueTotal > 0) {
@@ -165,6 +208,20 @@ export function syncAudioButtonsSupport() {
   });
 }
 
+function renderSessionProgress(session) {
+  const total = session.deck.length;
+  if (total === 0) {
+    dom.sessionProgress.hidden = true;
+    return;
+  }
+  const done = Math.min(session.answeredCount, total);
+  const pct = Math.round((done / total) * 100);
+  dom.sessionProgress.hidden = false;
+  dom.sessionProgress.setAttribute("aria-valuemax", String(total));
+  dom.sessionProgress.setAttribute("aria-valuenow", String(done));
+  dom.sessionProgressFill.style.width = `${pct}%`;
+}
+
 export function renderStatusBar(session) {
   const total = session.deck.length;
   const currentNum = Math.min(session.currentIndex + 1, Math.max(total, 1));
@@ -178,6 +235,8 @@ export function renderStatusBar(session) {
   } else {
     dom.levelBadge.hidden = true;
   }
+
+  renderSessionProgress(session);
 }
 
 export function renderPrompt(session) {
@@ -185,7 +244,12 @@ export function renderPrompt(session) {
   if (!item) return;
 
   const { ipa, stageKey } = getPromptIpa(item, session.phraseSpeed);
+  const promptKey = `${item.id}|${ipa}`;
   dom.ipaDisplay.textContent = ipa;
+  if (promptKey !== lastPromptKey) {
+    lastPromptKey = promptKey;
+    retriggerClass(dom.ipaDisplay, "is-swapping");
+  }
 
   if (item.type === "word") {
     dom.promptLabel.textContent = "この発音記号が表す英単語は？";
@@ -264,7 +328,11 @@ function buildChoiceButton(choiceText, idx, item, answered, onChoiceSelect) {
   return btn;
 }
 
-export function renderAnswerInputs(session, onChoiceSelect) {
+export function renderAnswerInputs(
+  session,
+  onChoiceSelect,
+  { animateEntrance = false, animateFeedback = false } = {}
+) {
   const isChoice = session.answerMode === "choice";
   dom.choiceArea.hidden = !isChoice;
   dom.textInputArea.hidden = isChoice;
@@ -275,11 +343,55 @@ export function renderAnswerInputs(session, onChoiceSelect) {
   const answered = session.answeredState;
 
   if (isChoice) {
-    dom.choicesGrid.replaceChildren(
-      ...session.currentChoices.map((choiceText, idx) =>
-        buildChoiceButton(choiceText, idx, item, answered, onChoiceSelect)
-      )
-    );
+    if (answered && animateFeedback) {
+      const existingButtons = Array.from(dom.choicesGrid.querySelectorAll(".choice-btn"));
+      if (existingButtons.length === session.currentChoices.length) {
+        existingButtons.forEach((btn, idx) => {
+          const choiceText = session.currentChoices[idx];
+          btn.disabled = true;
+          btn.classList.remove("is-entering");
+          btn.style.removeProperty("--stagger-index");
+          btn.classList.remove("is-correct", "is-wrong", "is-dimmed");
+
+          const isCorrectChoice =
+            normalizeAnswer(choiceText) === normalizeAnswer(item.text);
+          const isSelectedChoice =
+            !answered.gaveUp &&
+            normalizeAnswer(choiceText) === normalizeAnswer(answered.userAnswer);
+
+          if (isCorrectChoice) {
+            btn.classList.add("is-correct");
+            retriggerClass(btn, "is-feedback");
+          } else if (isSelectedChoice && !answered.isCorrect) {
+            btn.classList.add("is-wrong");
+            retriggerClass(btn, "is-feedback");
+          } else {
+            btn.classList.add("is-dimmed");
+          }
+        });
+        return;
+      }
+    }
+
+    const shouldStagger = animateEntrance && !answered && !prefersReducedMotion();
+    const buttons = session.currentChoices.map((choiceText, idx) => {
+      const btn = buildChoiceButton(choiceText, idx, item, answered, onChoiceSelect);
+      if (shouldStagger) {
+        btn.classList.add("is-entering");
+        btn.style.setProperty("--stagger-index", String(idx));
+        const clearEntering = (e) => {
+          if (e.target !== btn) return;
+          btn.classList.remove("is-entering");
+          btn.style.removeProperty("--stagger-index");
+          btn.removeEventListener("animationend", clearEntering);
+          btn.removeEventListener("animationcancel", clearEntering);
+        };
+        btn.addEventListener("animationend", clearEntering);
+        btn.addEventListener("animationcancel", clearEntering);
+      }
+      return btn;
+    });
+    dom.choicesGrid.replaceChildren(...buttons);
     return;
   }
 
@@ -453,7 +565,7 @@ export function renderResultPanel(session) {
 export function renderAnswerOutcome(session, onChoiceSelect) {
   renderStatusBar(session);
   renderHintButtonState(session);
-  renderAnswerInputs(session, onChoiceSelect);
+  renderAnswerInputs(session, onChoiceSelect, { animateFeedback: true });
   renderResultPanel(session);
 }
 
@@ -517,6 +629,6 @@ export function renderQuestionView(session, onChoiceSelect) {
   renderStatusBar(session);
   renderPrompt(session);
   renderHintButtonState(session);
-  renderAnswerInputs(session, onChoiceSelect);
+  renderAnswerInputs(session, onChoiceSelect, { animateEntrance: true });
   renderResultPanel(session);
 }
