@@ -33,6 +33,7 @@ class _IndexHtmlInspector(HTMLParser):
             "data-speed": set(),
             "data-answer-mode": set(),
             "data-deck-mode": set(),
+            "data-motion": set(),
         }
         self._inside_level_select = False
         self.level_option_values: set[str] = set()
@@ -108,6 +109,7 @@ def test_required_project_files_exist() -> None:
         "css/style.css",
         "js/app.js",
         "js/dom.js",
+        "js/effects.js",
         "js/quiz.js",
         "js/renderer.js",
         "js/speech.js",
@@ -229,6 +231,7 @@ def test_control_data_attributes_and_level_options(
     assert parsed_html.data_attrs["data-speed"] == {"standard", "fast"}
     assert parsed_html.data_attrs["data-answer-mode"] == {"choice", "text"}
     assert parsed_html.data_attrs["data-deck-mode"] == {"all", "due", "weak"}
+    assert parsed_html.data_attrs["data-motion"] == {"full", "reduced"}
     assert parsed_html.level_option_values == {"all", "1", "2", "3"}
     assert parsed_html.session_limit_option_values == {"10", "20", "all"}
 
@@ -369,6 +372,7 @@ def test_static_http_server_delivers_all_assets() -> None:
             ("/css/style.css", "text/css"),
             ("/js/app.js", "javascript"),
             ("/js/dom.js", "javascript"),
+            ("/js/effects.js", "javascript"),
             ("/js/quiz.js", "javascript"),
             ("/js/renderer.js", "javascript"),
             ("/js/speech.js", "javascript"),

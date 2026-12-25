@@ -20,6 +20,7 @@ const ALLOWED_ANSWER_MODES = new Set(["choice", "text"]);
 const ALLOWED_LEVELS = new Set(["all", "1", "2", "3"]);
 const ALLOWED_SESSION_LIMITS = new Set(["10", "20", "all"]);
 const ALLOWED_DECK_MODES = new Set(["all", "due", "weak"]);
+const ALLOWED_MOTION_MODES = new Set(["full", "reduced"]);
 const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 function isPlainObject(value) {
@@ -51,6 +52,7 @@ export function createDefaultProgressState() {
       levelFilter: "all",
       sessionLimit: "20",
       deckMode: "all",
+      motion: "full",
     },
   };
 }
@@ -138,6 +140,9 @@ export function sanitizeProgressState(raw, { strict = false } = {}) {
     deckMode: ALLOWED_DECK_MODES.has(rawPrefs.deckMode)
       ? rawPrefs.deckMode
       : defaults.prefs.deckMode,
+    motion: ALLOWED_MOTION_MODES.has(rawPrefs.motion)
+      ? rawPrefs.motion
+      : defaults.prefs.motion,
   };
 
   return {

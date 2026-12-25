@@ -161,11 +161,14 @@ export class QuizSession {
     this.levelFilter = prefs.levelFilter || "all"; // "all" | "1" | "2" | "3"
     this.sessionLimit = prefs.sessionLimit || "20"; // "10" | "20" | "all"
     this.deckMode = prefs.deckMode || "all"; // "all" | "due" | "weak"
+    this.motion = prefs.motion || "full"; // "full" | "reduced"
 
     this.deck = [];
     this.currentIndex = 0;
     this.answeredCount = 0;
     this.correctCount = 0;
+    this.currentStreak = 0;
+    this.maxStreak = 0;
     this.missedItems = [];
 
     this.currentChoices = [];
@@ -232,6 +235,8 @@ export class QuizSession {
     this.currentIndex = 0;
     this.answeredCount = 0;
     this.correctCount = 0;
+    this.currentStreak = 0;
+    this.maxStreak = 0;
     this.missedItems = [];
     this._prepareCurrentQuestion();
   }
@@ -276,7 +281,12 @@ export class QuizSession {
     this.answeredCount += 1;
     if (isCorrect) {
       this.correctCount += 1;
+      this.currentStreak += 1;
+      if (this.currentStreak > this.maxStreak) {
+        this.maxStreak = this.currentStreak;
+      }
     } else {
+      this.currentStreak = 0;
       this.missedItems.push(this.currentItem);
     }
 
@@ -291,6 +301,7 @@ export class QuizSession {
       userAnswer,
       gaveUp,
       srsResult,
+      streak: this.currentStreak,
     };
     return this.answeredState;
   }

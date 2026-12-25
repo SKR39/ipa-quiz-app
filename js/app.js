@@ -3,6 +3,11 @@
  */
 
 import { dom } from "./dom.js";
+import {
+  applyMotionPreference,
+  cancelCelebrationEffects,
+  isSystemReducedMotion,
+} from "./effects.js";
 import { QuizSession, evaluateTextAnswer, normalizeAnswer } from "./quiz.js";
 import {
   appendHintElement,
@@ -62,6 +67,7 @@ function syncAndSavePrefs() {
     levelFilter: session.levelFilter,
     sessionLimit: session.sessionLimit,
     deckMode: session.deckMode,
+    motion: session.motion,
   };
   saveProgress(progressState);
 }
@@ -78,6 +84,7 @@ function setStatsPanelOpen(isOpen) {
   dom.statsPanel.hidden = !isOpen;
   dom.toggleStatsBtn.setAttribute("aria-expanded", String(isOpen));
   if (isOpen) {
+    dom.motionSystemNote.hidden = !isSystemReducedMotion();
     renderLearningDashboard(session, progressState);
     retriggerClass(dom.statsPanel, "is-opening");
   }
@@ -252,6 +259,14 @@ function bindEvents() {
     resetDeckAndRender();
   });
 
+  bindSegmentedGroup(dom.motionGroup, "data-motion", (newMotion) => {
+    if (newMotion === session.motion) return;
+    session.motion = newMotion;
+    updateSegmentedActive(dom.motionGroup, "data-motion", newMotion);
+    applyMotionPreference(newMotion);
+    syncAndSavePrefs();
+  });
+
   dom.exportProgressBtn.addEventListener("click", () => {
     const jsonText = exportProgressJson(progressState);
     const blob = new Blob([jsonText], { type: "application/json" });
@@ -285,6 +300,8 @@ function bindEvents() {
       session.levelFilter = progressState.prefs.levelFilter;
       session.sessionLimit = progressState.prefs.sessionLimit;
       session.deckMode = progressState.prefs.deckMode;
+      session.motion = progressState.prefs.motion;
+      applyMotionPreference(session.motion);
       syncControlsFromSession(session);
       renderLearningDashboard(session, progressState);
       resetDeckAndRender();
@@ -306,6 +323,7 @@ function bindEvents() {
     session.progressState = progressState;
     session.sessionLimit = progressState.prefs.sessionLimit;
     session.deckMode = "all";
+    applyMotionPreference(session.motion);
     syncControlsFromSession(session);
     syncAndSavePrefs();
     renderLearningDashboard(session, progressState);
@@ -352,9 +370,23 @@ function bindEvents() {
   });
 
   document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stopSpeech();
+    if (document.hidden) {
+      stopSpeech();
+      cancelCelebrationEffects();
+    }
   });
-  window.addEventListener("pagehide", () => stopSpeech());
+  window.addEventListener("pagehide", () => {
+    stopSpeech();
+    cancelCelebrationEffects();
+  });
+
+  const reducedMotionQuery = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+  reducedMotionQuery?.addEventListener?.("change", () => {
+    dom.motionSystemNote.hidden = !isSystemReducedMotion();
+    if (isSystemReducedMotion()) {
+      cancelCelebrationEffects();
+    }
+  });
 
   document.addEventListener("keydown", (e) => {
     if (!dom.statsPanel.hidden) {
@@ -411,6 +443,8 @@ async function bootstrap() {
   if (dom.appVersion) {
     dom.appVersion.textContent = `v${APP_VERSION}`;
   }
+  progressState = loadProgress();
+  applyMotionPreference(progressState.prefs.motion);
   initSpeech();
   syncAudioButtonsSupport();
 
@@ -424,7 +458,6 @@ async function bootstrap() {
       throw new Error("問題データが空か、不正な形式です。");
     }
 
-    progressState = loadProgress();
     session = new QuizSession(payload.items, progressState);
     dom.loadingState.hidden = true;
     dom.quizContainer.hidden = false;

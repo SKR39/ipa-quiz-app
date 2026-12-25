@@ -4,6 +4,13 @@
 
 import { dom } from "./dom.js";
 import {
+  animateScoreRing,
+  cancelCelebrationEffects,
+  isReducedMotion,
+  isSystemReducedMotion,
+  launchConfetti,
+} from "./effects.js";
+import {
   LEVEL_LABELS,
   formatPhoneticChange,
   formatPos,
@@ -23,7 +30,7 @@ let lastPromptKey = null;
 let dashboardInitialized = false;
 
 export function prefersReducedMotion() {
-  return Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches);
+  return isReducedMotion();
 }
 
 export function retriggerClass(el, className) {
@@ -66,6 +73,8 @@ export function syncControlsFromSession(session) {
   dom.levelSelect.value = session.levelFilter;
   dom.sessionLimitSelect.value = session.sessionLimit;
   updateSegmentedActive(dom.deckModeGroup, "data-deck-mode", session.deckMode);
+  updateSegmentedActive(dom.motionGroup, "data-motion", session.motion);
+  dom.motionSystemNote.hidden = !isSystemReducedMotion();
 }
 
 function buildPhoneticStatRow(entry) {
@@ -483,6 +492,9 @@ export function renderExampleBox(session) {
   dom.exampleBox.classList.toggle("is-bonus", isBonus);
   dom.exampleLabel.hidden = isBonus;
   dom.exampleBonusBadge.hidden = !isBonus;
+  if (isBonus && !isRevealed) {
+    retriggerClass(dom.exampleBonusBadge, "is-shimmering");
+  }
 
   dom.exampleIpa.textContent = item.example.ipa || "";
   dom.exampleSentence.textContent = item.example.sentence;
@@ -516,6 +528,20 @@ export function renderResultPanel(session) {
     dom.userAnswerNote.textContent = answered.userAnswer
       ? `あなたの回答: "${answered.userAnswer}"`
       : "";
+  }
+  dom.userAnswerNote.hidden = !dom.userAnswerNote.textContent;
+
+  if (answered.isCorrect && session.currentStreak >= 2) {
+    dom.comboBadge.hidden = false;
+    dom.comboBadge.textContent = `🔥 ${session.currentStreak}連続`;
+    dom.comboBadge.setAttribute("aria-label", `${session.currentStreak}問連続正解`);
+    dom.comboBadge.classList.toggle("is-milestone", session.currentStreak >= 5);
+    retriggerClass(dom.comboBadge, "is-combo-pop");
+  } else {
+    dom.comboBadge.hidden = true;
+    dom.comboBadge.textContent = "";
+    dom.comboBadge.removeAttribute("aria-label");
+    dom.comboBadge.classList.remove("is-milestone");
   }
 
   if (answered.srsResult?.card) {
@@ -570,6 +596,8 @@ export function renderAnswerOutcome(session, onChoiceSelect) {
 }
 
 export function renderQuestionView(session, onChoiceSelect) {
+  cancelCelebrationEffects();
+
   dom.errorState.hidden = true;
   dom.errorState.classList.remove("notice-info");
   dom.errorState.classList.add("notice-error");
@@ -607,10 +635,23 @@ export function renderQuestionView(session, onChoiceSelect) {
     dom.finalScoreHeading.textContent =
       correct === total ? "パーフェクト！全問正解です！" : "セッション完了！";
     dom.finalScoreSummary.textContent = `${total}問中 ${correct}問正解（正答率 ${rate}%）`;
+    if (session.maxStreak >= 2) {
+      dom.finalStreakBadge.hidden = false;
+      dom.finalStreakBadge.textContent = `🔥 最大 ${session.maxStreak}問連続正解`;
+    } else {
+      dom.finalStreakBadge.hidden = true;
+      dom.finalStreakBadge.textContent = "";
+    }
     dom.retryMissedBtn.hidden = session.missedItems.length === 0;
     if (session.missedItems.length > 0) {
       dom.retryMissedBtn.textContent = `間違えた ${session.missedItems.length} 問だけ復習する`;
     }
+    animateScoreRing({
+      ringCircleEl: dom.completeRingProgress,
+      valueEl: dom.completeRingValue,
+      rate,
+    });
+    launchConfetti({ rate, total });
     return;
   }
 
