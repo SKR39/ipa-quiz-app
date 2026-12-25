@@ -37,6 +37,8 @@ export const dom = {
   importProgressInput: document.getElementById("import-progress-input"),
   resetProgressBtn: document.getElementById("reset-progress-btn"),
   backupStatusMsg: document.getElementById("backup-status-msg"),
+  motionGroup: document.getElementById("motion-group"),
+  motionSystemNote: document.getElementById("motion-system-note"),
 
   progressText: document.getElementById("progress-text"),
   levelBadge: document.getElementById("level-badge"),
@@ -65,6 +67,7 @@ export const dom = {
   resultPanel: document.getElementById("result-panel"),
   resultBanner: document.getElementById("result-banner"),
   resultStatus: document.getElementById("result-status"),
+  comboBadge: document.getElementById("combo-badge"),
   userAnswerNote: document.getElementById("user-answer-note"),
   srsNextReview: document.getElementById("srs-next-review"),
   answerText: document.getElementById("answer-text"),
@@ -88,8 +91,11 @@ export const dom = {
   playExampleBtn: document.getElementById("play-example-btn"),
   nextQuestionBtn: document.getElementById("next-question-btn"),
 
+  completeRingProgress: document.getElementById("complete-ring-progress"),
+  completeRingValue: document.getElementById("complete-ring-value"),
   finalScoreHeading: document.getElementById("final-score-heading"),
   finalScoreSummary: document.getElementById("final-score-summary"),
+  finalStreakBadge: document.getElementById("final-streak-badge"),
   retryMissedBtn: document.getElementById("retry-missed-btn"),
   restartBtn: document.getElementById("restart-btn"),
 

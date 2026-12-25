@@ -76,6 +76,24 @@
         </div>
       </div>
 
+      <div class="stats-section stats-prefs-section">
+        <h3 class="stats-section-title">表示・演出設定</h3>
+        <div class="motion-pref-row">
+          <span class="motion-pref-label">アニメーション演出</span>
+          <div class="segmented" id="motion-group" role="group" aria-label="アニメーション演出">
+            <button type="button" class="seg-btn is-active" data-motion="full" aria-pressed="true">
+              標準
+            </button>
+            <button type="button" class="seg-btn" data-motion="reduced" aria-pressed="false">
+              控えめ
+            </button>
+          </div>
+        </div>
+        <p id="motion-system-note" class="motion-system-note" hidden>
+          ※端末の「視差効果を減らす」設定が有効なため、演出は自動で控えめになります。
+        </p>
+      </div>
+
       <div class="stats-section stats-backup-section">
         <h3 class="stats-section-title">バックアップ / 復元</h3>
         <p class="backup-note">
@@ -248,6 +266,7 @@
         <section id="result-panel" class="result-panel" aria-live="polite" hidden>
           <div id="result-banner" class="result-banner">
             <strong id="result-status" class="result-status">正解！</strong>
+            <span id="combo-badge" class="combo-badge" hidden></span>
             <span id="user-answer-note" class="user-answer-note"></span>
             <span id="srs-next-review" class="srs-badge" hidden></span>
           </div>
@@ -309,9 +328,17 @@
       </article>
 
       <section id="complete-card" class="card complete-card" hidden>
+        <div class="complete-score-visual" aria-hidden="true">
+          <svg class="score-ring-svg" viewBox="0 0 120 120" width="120" height="120" focusable="false">
+            <circle class="score-ring-track" cx="60" cy="60" r="52"></circle>
+            <circle id="complete-ring-progress" class="score-ring-progress" cx="60" cy="60" r="52"></circle>
+          </svg>
+          <span id="complete-ring-value" class="score-ring-value">0%</span>
+        </div>
         <p class="complete-eyebrow">セッション完了</p>
         <h2 id="final-score-heading" class="complete-title">お疲れさまでした！</h2>
         <p id="final-score-summary" class="complete-summary"></p>
+        <p id="final-streak-badge" class="complete-streak-badge" hidden></p>
         <div class="complete-actions">
           <button type="button" id="retry-missed-btn" class="btn-primary" hidden>
             間違えた問題だけ復習する
