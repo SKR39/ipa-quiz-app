@@ -45,6 +45,11 @@
     "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-ipa: "Noto Sans", "Charis SIL", "Doulos SIL", "Gentium Plus", "Segoe UI",
     "Lucida Sans Unicode", "Arial Unicode MS", sans-serif;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 320ms;
 }
 
 *,
@@ -107,7 +112,8 @@ input {
   font-weight: 700;
   cursor: pointer;
   box-shadow: var(--shadow-sm);
-  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease,
+    transform 0.12s ease, box-shadow 0.15s ease;
 }
 
 .btn-stats-toggle:hover {
@@ -154,14 +160,27 @@ input {
 }
 
 .summary-value {
+  display: inline-block;
+  align-self: flex-start;
+  transform-origin: left center;
+  font-variant-numeric: tabular-nums;
+  border-radius: 4px;
   font-size: 1rem;
   font-weight: 700;
   color: var(--text);
 }
 
+.summary-value.is-updated {
+  animation: valueFlash 420ms var(--ease-out);
+}
+
 .stats-panel {
   margin-bottom: 16px;
   padding: 20px;
+}
+
+.stats-panel.is-opening {
+  animation: softPop var(--dur-base) var(--ease-out);
 }
 
 .stats-panel-header {
@@ -243,6 +262,8 @@ input {
   height: 100%;
   background: var(--primary);
   border-radius: 999px;
+  transform-origin: left center;
+  animation: barGrow 450ms var(--ease-out) backwards;
   transition: width 0.2s ease;
 }
 
@@ -358,6 +379,10 @@ input {
   border-radius: var(--radius-sm);
   font-size: 0.83rem;
   font-weight: 600;
+}
+
+.backup-status-msg.is-popping {
+  animation: softPop 200ms var(--ease-out);
 }
 
 .backup-status-msg.is-success {
@@ -578,6 +603,22 @@ input {
   font-weight: 600;
 }
 
+.session-progress {
+  height: 5px;
+  margin: 0 4px 12px;
+  background: var(--surface-accent);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.session-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--primary);
+  border-radius: 999px;
+  transition: width var(--dur-slow) var(--ease-out);
+}
+
 /* ==========================================================================
    5. Quiz Card & IPA Stage
    ========================================================================== */
@@ -623,6 +664,10 @@ input {
   word-break: break-word;
 }
 
+.ipa-display.is-swapping {
+  animation: ipaSwap 180ms var(--ease-out);
+}
+
 /* ==========================================================================
    6. Progressive Hints
    ========================================================================== */
@@ -648,7 +693,8 @@ input {
   padding: 6px 13px;
   border-radius: var(--radius-sm);
   cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease,
+    transform 0.12s ease, box-shadow 0.15s ease;
 }
 
 .btn-hint:hover:not(:disabled) {
@@ -682,6 +728,7 @@ input {
   border: 1px solid var(--warning-border);
   border-radius: var(--radius-sm);
   font-size: 0.9rem;
+  animation: softPop 200ms var(--ease-out);
 }
 
 .hint-step-tag {
@@ -722,7 +769,13 @@ input {
   font-weight: 600;
   text-align: left;
   cursor: pointer;
-  transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease;
+  transition: transform 0.08s ease, border-color 0.15s ease, background 0.15s ease,
+    opacity 0.2s ease;
+}
+
+.choice-btn.is-entering {
+  animation: choiceEnter 160ms var(--ease-out) backwards;
+  animation-delay: calc(var(--stagger-index, 0) * 20ms);
 }
 
 .choice-btn:hover:not(:disabled) {
@@ -753,10 +806,18 @@ input {
   color: var(--text-muted);
 }
 
+.choice-btn.is-feedback {
+  transform-origin: center;
+}
+
 .choice-btn.is-correct {
   background: var(--success-bg);
   border-color: var(--success);
   color: var(--success-text);
+}
+
+.choice-btn.is-correct.is-feedback {
+  animation: correctPop 240ms var(--ease-out);
 }
 
 .choice-btn.is-correct .choice-key {
@@ -769,6 +830,10 @@ input {
   background: var(--danger-bg);
   border-color: var(--danger);
   color: var(--danger);
+}
+
+.choice-btn.is-wrong.is-feedback {
+  animation: wrongShake 260ms ease-in-out;
 }
 
 .choice-btn.is-wrong .choice-key {
@@ -799,6 +864,10 @@ input {
   background: var(--surface);
 }
 
+.text-answer-input.is-shaking {
+  animation: wrongShake 260ms ease-in-out;
+}
+
 .text-answer-input:focus {
   outline: none;
   border-color: var(--primary);
@@ -826,6 +895,10 @@ input {
   font-weight: 600;
 }
 
+.homophone-notice.is-popping {
+  animation: softPop 200ms var(--ease-out);
+}
+
 /* ==========================================================================
    8. Buttons
    ========================================================================== */
@@ -837,7 +910,27 @@ input {
   font-weight: 600;
   cursor: pointer;
   border-radius: var(--radius-md);
-  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease,
+    transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:active:not(:disabled),
+.btn-secondary:active:not(:disabled),
+.btn-audio:active:not(:disabled),
+.btn-hint:active:not(:disabled),
+.btn-stats-toggle:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-primary:focus-visible,
+.btn-secondary:focus-visible,
+.btn-audio:focus-visible,
+.btn-hint:focus-visible,
+.btn-stats-toggle:focus-visible,
+.btn-bonus-reveal:focus-visible,
+.choice-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .btn-primary,
@@ -893,6 +986,13 @@ input {
   border-color: var(--primary);
 }
 
+.btn-audio.is-speaking {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  animation: speakPulse 1.2s ease-out infinite;
+}
+
 .btn-audio:disabled {
   opacity: 0.5;
   cursor: not-allowed;
@@ -939,6 +1039,116 @@ input {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes choiceEnter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes correctPop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes wrongShake {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-4px);
+  }
+  40% {
+    transform: translateX(4px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(3px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes ipaSwap {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes softPop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes valueFlash {
+  0% {
+    transform: scale(1);
+    background-color: var(--primary-soft);
+  }
+  40% {
+    transform: scale(1.03);
+    background-color: var(--primary-soft);
+  }
+  100% {
+    transform: scale(1);
+    background-color: transparent;
+  }
+}
+
+@keyframes barGrow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes speakPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(59, 91, 219, 0.35);
+  }
+  100% {
+    box-shadow: 0 0 0 8px rgba(59, 91, 219, 0);
+  }
+}
+
+@keyframes completeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98) translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
   }
 }
 
@@ -1158,7 +1368,8 @@ input {
   font-size: 0.9rem;
   font-weight: 700;
   cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease, transform 0.08s ease;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease,
+    transform 0.12s ease, box-shadow 0.15s ease;
 }
 
 .btn-bonus-reveal:hover {
@@ -1202,6 +1413,10 @@ input {
 .complete-card {
   text-align: center;
   padding: 40px 24px;
+}
+
+.complete-card:not([hidden]) {
+  animation: completeIn 280ms var(--ease-out);
 }
 
 .complete-eyebrow {
@@ -1307,9 +1522,36 @@ kbd {
   }
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover:not(:disabled),
+  .btn-secondary:hover:not(:disabled),
+  .btn-audio:hover:not(:disabled),
+  .btn-hint:hover:not(:disabled),
+  .btn-stats-toggle:hover:not(:disabled),
+  .btn-bonus-reveal:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+  }
+}
+
 @media (hover: none) and (pointer: coarse) {
   kbd,
   .footer-shortcuts {
     display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .btn-audio.is-speaking {
+    animation: none !important;
   }
 }

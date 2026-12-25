@@ -14,6 +14,7 @@ import {
   renderLearningDashboard,
   renderPrompt,
   renderQuestionView,
+  retriggerClass,
   syncAudioButtonsSupport,
   syncControlsFromSession,
   updateSegmentedActive,
@@ -32,6 +33,25 @@ import { APP_VERSION } from "./version.js";
 
 let session = null;
 let progressState = null;
+let speakingTimer = null;
+
+function playWithIndicator(btn, text) {
+  if (!text) return;
+  const clear = () => {
+    btn.classList.remove("is-speaking");
+    if (speakingTimer) {
+      clearTimeout(speakingTimer);
+      speakingTimer = null;
+    }
+  };
+  const started = speakText(text, { onEnd: clear });
+  if (!started) return;
+  btn.classList.add("is-speaking");
+  speakingTimer = setTimeout(
+    () => stopSpeech(),
+    Math.min(15000, Math.max(4000, text.length * 160))
+  );
+}
 
 function syncAndSavePrefs() {
   if (!session || !progressState) return;
@@ -51,6 +71,7 @@ function showBackupStatus(message, isError = false) {
   dom.backupStatusMsg.textContent = message;
   dom.backupStatusMsg.classList.toggle("is-error", isError);
   dom.backupStatusMsg.classList.toggle("is-success", !isError);
+  retriggerClass(dom.backupStatusMsg, "is-popping");
 }
 
 function setStatsPanelOpen(isOpen) {
@@ -58,6 +79,7 @@ function setStatsPanelOpen(isOpen) {
   dom.toggleStatsBtn.setAttribute("aria-expanded", String(isOpen));
   if (isOpen) {
     renderLearningDashboard(session, progressState);
+    retriggerClass(dom.statsPanel, "is-opening");
   }
 }
 
@@ -71,6 +93,9 @@ function commitAnswer({ isCorrect, userAnswer = "", gaveUp = false }) {
   session.recordAnswer({ isCorrect, userAnswer, gaveUp, srsResult });
   renderAnswerOutcome(session, handleChoiceSelect);
   renderLearningDashboard(session, progressState);
+  if (!isCorrect && !gaveUp && session.answerMode === "text") {
+    retriggerClass(dom.textAnswerInput, "is-shaking");
+  }
 }
 
 function resetDeckAndRender(customItems = null) {
@@ -97,12 +122,15 @@ function handleTextSubmit(event) {
 
   if (evaluation.status === "empty") {
     dom.textAnswerInput.focus();
+    retriggerClass(dom.textAnswerInput, "is-shaking");
     return;
   }
 
   if (evaluation.status === "homophone") {
     dom.homophoneNotice.hidden = false;
     dom.homophoneNotice.textContent = `「${evaluation.matched}」は同音異義語です！ヒントを確認して、この問題のスペルを入力してみてください。`;
+    retriggerClass(dom.homophoneNotice, "is-popping");
+    retriggerClass(dom.textAnswerInput, "is-shaking");
     dom.textAnswerInput.select();
     return;
   }
@@ -308,14 +336,25 @@ function bindEvents() {
   dom.nextQuestionBtn.addEventListener("click", handleNextQuestion);
 
   dom.playPromptAudioBtn.addEventListener("click", () => {
-    if (session.currentItem) speakText(session.currentItem.text);
+    if (session.currentItem) {
+      playWithIndicator(dom.playPromptAudioBtn, session.currentItem.text);
+    }
   });
   dom.playAnswerBtn.addEventListener("click", () => {
-    if (session.currentItem) speakText(session.currentItem.text);
+    if (session.currentItem) {
+      playWithIndicator(dom.playAnswerBtn, session.currentItem.text);
+    }
   });
   dom.playExampleBtn.addEventListener("click", () => {
-    if (session.currentItem) speakText(session.currentItem.example.sentence);
+    if (session.currentItem) {
+      playWithIndicator(dom.playExampleBtn, session.currentItem.example.sentence);
+    }
   });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stopSpeech();
+  });
+  window.addEventListener("pagehide", () => stopSpeech());
 
   document.addEventListener("keydown", (e) => {
     if (!dom.statsPanel.hidden) {

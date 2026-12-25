@@ -3,6 +3,17 @@
  */
 
 let cachedUsVoice = null;
+let activeUtterance = null;
+let speechRunId = 0;
+let activeCleanup = null;
+
+function finishRun(runId) {
+  if (runId !== speechRunId) return;
+  const cb = activeCleanup;
+  activeCleanup = null;
+  activeUtterance = null;
+  if (cb) cb();
+}
 
 export function isSpeechSupported() {
   return (
@@ -42,14 +53,21 @@ export function initSpeech() {
 }
 
 export function stopSpeech() {
-  if (!isSpeechSupported()) return;
-  window.speechSynthesis.cancel();
+  speechRunId += 1;
+  const cb = activeCleanup;
+  activeCleanup = null;
+  activeUtterance = null;
+  if (cb) cb();
+  if (isSpeechSupported()) {
+    window.speechSynthesis.cancel();
+  }
 }
 
-export function speakText(text, { rate = 1.0 } = {}) {
+export function speakText(text, { rate = 1.0, onEnd = null } = {}) {
   if (!isSpeechSupported() || !text) return false;
 
-  window.speechSynthesis.cancel();
+  stopSpeech();
+  const runId = speechRunId;
 
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = "en-US";
@@ -60,6 +78,11 @@ export function speakText(text, { rate = 1.0 } = {}) {
     cachedUsVoice = voice;
     utterance.voice = voice;
   }
+
+  activeUtterance = utterance;
+  activeCleanup = typeof onEnd === "function" ? onEnd : null;
+  utterance.onend = () => finishRun(runId);
+  utterance.onerror = () => finishRun(runId);
 
   window.speechSynthesis.speak(utterance);
   return true;
